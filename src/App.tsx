@@ -39,6 +39,7 @@ function App() {
   const [selected, setSelected] = useState<Hero | null>(null)
   const [activeIndex, setActiveIndex] = useState(0)
   const [copied, setCopied] = useState(false)
+  const [completionDismissed, setCompletionDismissed] = useState(false)
   const dayRecord = records[today] ?? { rounds: [emptyRound(),emptyRound(),emptyRound()] }
   const rounds = [0,1,2].map(i => dayRecord.rounds[i] ?? emptyRound())
   const record = rounds[roundIndex]
@@ -59,7 +60,8 @@ function App() {
   useEffect(() => { const refresh=()=>setToday(utcDateKey(new Date())); const timer=window.setInterval(refresh,60000); return()=>window.clearInterval(timer) },[])
 
   function chooseHero(hero:Hero) { setSelected(hero);setQuery(hero.name);setActiveIndex(0) }
-  function switchRound(index:number) { setRoundIndex(index);setSelected(null);setQuery('');setActiveIndex(0) }
+  function switchRound(index:number) { if(index>0&&!rounds.slice(0,index).every(round=>round.solved)) return; setRoundIndex(index);setSelected(null);setQuery('');setActiveIndex(0);setCompletionDismissed(false) }
+  function continueAfterWin() { if(roundIndex<2){switchRound(roundIndex+1);return} setCompletionDismissed(true);setSelected(null);setQuery(''); }
   function submitGuess() {
     if (!selected || record.solved || guessedIds.includes(selected.id)) return
     const nextGuesses=[...guessedIds,selected.id]
@@ -102,7 +104,7 @@ function App() {
     <section className="game-panel" aria-label="Гра Classic">
       <div className="game-panel-head"><div><span className="panel-kicker">CLASSIC MODE · 3 РАУНДИ</span><h2>Хто ці герої?</h2><p>У кожному раунді — окремий герой та власна історія спроб.</p></div><div className="attempt-count"><strong>{rounds.filter(r=>r.solved).length}/3</strong><span>ЗНАЙДЕНО</span></div></div>
       <div className="round-selector" role="tablist" aria-label="Вибір загадки">
-        {rounds.map((round,i)=><button key={i} type="button" role="tab" aria-selected={roundIndex===i} className={`round-tab ${roundIndex===i?'active':''} ${round.solved?'solved':''}`} onClick={()=>switchRound(i)}><span className="round-tab-number">{round.solved?'✓':String(i+1).padStart(2,'0')}</span><span>{roundNames[i]}</span><small>{round.solved?'Розгадано':`${round.guesses.length} спроб`}</small></button>)}
+        {rounds.map((round,i)=><button key={i} type="button" role="tab" aria-selected={roundIndex===i} className={`round-tab ${roundIndex===i?'active':''} ${round.solved?'solved':''} ${i>0&&!rounds.slice(0,i).every(item=>item.solved)?'locked':''}`} onClick={()=>switchRound(i)} disabled={i>0&&!rounds.slice(0,i).every(item=>item.solved)}><span className="round-tab-number">{round.solved?'✓':String(i+1).padStart(2,'0')}</span><span>{roundNames[i]}</span><small>{round.solved?'Розгадано':`${round.guesses.length} спроб`}</small></button>)}
       </div>
       <div className="round-heading"><div><span className="panel-kicker">ЗАГАДКА {roundIndex+1} З 3</span><h3>{roundNames[roundIndex]}</h3></div><div className="attempt-count"><strong>{guesses.length.toString().padStart(2,'0')}</strong><span>СПРОБ</span></div></div>
 
@@ -112,7 +114,7 @@ function App() {
       {selected&&!record.solved&&<div className="selected-hero"><img src={selected.image} alt=""/><span>Обрано: <b>{selected.name}</b></span><button type="button" onClick={()=>{setSelected(null);setQuery('')}} aria-label="Скасувати вибір">×</button></div>}
 
       {visibleHints.length>0&&<div className="hint-reveal"><div className="hint-reveal-title"><span>✧</span><div><b>Відкриті підказки</b><small>Допоміжна інформація з характеристик героя</small></div></div><div className="hint-reveal-grid">{visibleHints.map(h=><div className="hint-reveal-card" key={h.label}><span>{h.icon}</span><div><small>{h.label}</small><b>{h.value}</b></div></div>)}</div></div>}
-      {record.solved&&<div className="win-banner"><img src={answer.image} alt=""/><div><span className="panel-kicker">ЗАГАДКУ РОЗГАДАНО</span><h3>{answer.name}</h3><p>Знайдено за {guesses.length} {guesses.length===1?'спробу':'спроб'}.</p></div><button type="button" onClick={shareResult}>{copied?'Скопійовано ✓':'Поділитися результатом ↗'}</button></div>}
+      {record.solved&&!completionDismissed&&<div className="level-overlay" role="dialog" aria-modal="true" aria-labelledby="level-win-title"><div className="level-win-card"><div className="level-win-glow"/><div className="level-win-medal">✦</div><span className="panel-kicker">РІВЕНЬ {roundIndex+1} ПРОЙДЕНО</span><h2 id="level-win-title">Вітаємо!</h2><p className="level-win-subtitle">Ти правильно визначив героя</p><div className="level-win-hero"><img src={answer.image} alt=""/><div><small>ЗАГАДАНИЙ ГЕРОЙ</small><strong>{answer.name}</strong><span>{guesses.length} {guesses.length===1?'спроба':guesses.length<5?'спроби':'спроб'}</span></div></div><div className="level-win-progress"><span className="done"/><span className={roundIndex>=1?'done':''}/><span className={roundIndex>=2?'done':''}/></div><div className="level-win-progress-label">{roundIndex+1} з 3 рівнів завершено</div><button className="level-next-button" type="button" onClick={continueAfterWin}>{roundIndex<2?<>Далі — рівень {roundIndex+2} <span>→</span></>:'Завершити щоденний виклик ✓'}</button>{roundIndex===2&&<button className="level-share-button" type="button" onClick={shareResult}>{copied?'Скопійовано ✓':'Поділитися результатом'}</button>}</div></div>}
 
       {guesses.length>0&&<div className="results-wrap" aria-live="polite"><div className="table-scroll"><table className="guess-table"><thead><tr><th className="hero-column">ГЕРОЙ</th><th>СТАТЬ</th><th>ВИД</th><th>ПОЗИЦІЇ</th><th>АТРИБУТ</th><th>ТИП АТАКИ</th><th>СКЛАДНІСТЬ</th><th>РІК ВИХОДУ</th></tr></thead><tbody>{[...guesses].reverse().map(guess=>{const result=compareGuess(guess,answer);return <tr key={guess.id}><th className="hero-cell"><img src={guess.image} alt=""/><span>{guess.name}</span></th><td><Feedback status={result.cells.gender} label={guess.gender==='Male'?'Чоловіча':guess.gender==='Female'?'Жіноча':'Інша'}/></td><td><Feedback status={result.cells.species} label={guess.species.map(s=>speciesNames[s]??s).join(', ')}/></td><td><Feedback status={result.cells.positions} label={guess.positions.map(p=>positionNames[p]??p).join(', ')}/></td><td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]}/></td><td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map(t=>t==='Melee'?'Ближня':'Дальня').join(', ')}/></td><td><Feedback status={result.cells.complexity} label={guess.complexity==='Easy'?'Легка':guess.complexity==='Medium'?'Середня':'Важка'}/></td><td><Feedback status={result.cells.releaseYear} label={String(guess.releaseYear)}/></td></tr>})}</tbody></table></div><div className="legend"><span><i className="legend-box correct"/> Збіг</span><span><i className="legend-box partial"/> Частковий збіг</span><span><i className="legend-box wrong"/> Немає збігу</span><span>↑ / ↓ — більше або менше</span></div></div>}
       {!record.solved&&guesses.length===0&&<div className="empty-hint"><span>◈</span><p>Зроби першу спробу, щоб відкрити підказки.</p></div>}

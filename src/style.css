@@ -52,3 +52,30 @@ a{color:inherit;text-decoration:none}html,body,#root{width:100%;max-width:100%;o
 .all-rounds-done small{margin-top:4px;color:var(--muted);font-size:11px}
 .all-rounds-done button{margin-left:auto;padding:10px 13px;border:1px solid rgba(219,164,90,.4);border-radius:7px;background:#4a3825;color:#f1d8b3;font-size:12px}
 @media(max-width:650px){.round-selector{gap:6px;margin:18px 0 16px}.round-tab{grid-template-columns:1fr;justify-items:center;text-align:center;padding:10px 5px;gap:5px}.round-tab-number{grid-row:auto;width:31px;height:31px}.round-tab>span:nth-child(2){font-size:11px}.round-tab small{font-size:9px}.round-heading h3{font-size:18px}.hint-reveal{padding:12px}.hint-reveal-grid{grid-template-columns:1fr}.hint-reveal-card{padding:10px}.win-banner>img{width:82px;height:58px}.all-rounds-done{align-items:flex-start;flex-wrap:wrap}.all-rounds-done button{margin-left:40px}}
+
+/* Level-complete transition modal */
+.level-overlay{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:22px;background:rgba(5,6,9,.82);backdrop-filter:blur(9px);animation:levelFadeIn .24s ease-out}
+.level-win-card{position:relative;isolation:isolate;overflow:hidden;width:min(100%,470px);padding:34px 34px 29px;border:1px solid rgba(219,164,90,.42);border-radius:20px;background:linear-gradient(155deg,#27231f 0%,#1a1b21 48%,#15161c 100%);box-shadow:0 28px 100px #000b;text-align:center;animation:levelCardIn .32s cubic-bezier(.2,.8,.2,1)}
+.level-win-glow{position:absolute;z-index:-1;top:-155px;left:50%;width:300px;height:300px;transform:translateX(-50%);border-radius:50%;background:rgba(219,164,90,.19);filter:blur(65px)}
+.level-win-medal{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 17px;border:1px solid rgba(219,164,90,.5);border-radius:50%;background:rgba(219,164,90,.12);color:#f1c47f;font-size:29px;box-shadow:0 0 35px rgba(219,164,90,.15)}
+.level-win-card h2{margin:9px 0 4px;color:#fff4e3;font-size:36px;letter-spacing:-.045em}
+.level-win-subtitle{margin:0;color:#aaa39a;font-size:14px}
+.level-win-hero{display:flex;align-items:center;gap:16px;margin:24px 0 21px;padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.23);text-align:left}
+.level-win-hero img{width:112px;height:75px;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,.13)}
+.level-win-hero small,.level-win-hero strong,.level-win-hero span{display:block}
+.level-win-hero small{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.15em}
+.level-win-hero strong{margin:5px 0;color:#f5eee3;font-size:21px}
+.level-win-hero span{color:#9c9ca3;font-size:12px}
+.level-win-progress{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:0 2px}
+.level-win-progress span{height:5px;border-radius:10px;background:#3b3b42}
+.level-win-progress span.done{background:linear-gradient(90deg,#b17b40,#e6bd7c);box-shadow:0 0 10px rgba(219,164,90,.2)}
+.level-win-progress-label{margin:9px 0 19px;color:#9d9ca3;font-size:11px}
+.level-next-button{width:100%;display:flex;align-items:center;justify-content:center;gap:12px;min-height:53px;padding:12px 18px;border:1px solid #e0ae6c;border-radius:9px;background:linear-gradient(120deg,#e0b36f,#b77c3e);color:#17130f;font-size:15px;font-weight:850;box-shadow:0 8px 25px rgba(184,126,63,.2);transition:filter .2s,transform .2s}
+.level-next-button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.level-next-button span{font-size:21px}
+.level-share-button{margin-top:13px;border:0;background:transparent;color:#c6b08f;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.round-tab:disabled{cursor:not-allowed;opacity:.42;filter:saturate(.45)}
+@keyframes levelFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes levelCardIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:520px){.level-win-card{padding:27px 19px 22px}.level-win-card h2{font-size:32px}.level-win-hero img{width:92px;height:64px}.level-win-hero strong{font-size:18px}.level-next-button{min-height:51px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.level-overlay,.level-win-card{animation:none}}

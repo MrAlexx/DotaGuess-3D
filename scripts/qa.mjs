@@ -20,8 +20,12 @@ try {
   const today=await desktop.evaluate(()=>new Date().toISOString().slice(0,10))
   const answers=dailyAnswers(today)
   if(new Set(answers.map(hero=>hero.id)).size!==3) throw new Error('Daily answers are not unique')
+  if(!(await desktop.getByRole('tab',{name:'Другий герой'}).isDisabled())) throw new Error('Next level must stay locked before level one is solved')
   for(let round=0;round<3;round++){
-    if(round>0) await desktop.getByRole('tab',{name:new RegExp(round===1?'Другий герой':'Третій герой')}).click()
+    if(round>0) {
+      await desktop.getByRole('button',{name:new RegExp('Далі — рівень '+(round+1))}).click()
+      if(!(await desktop.getByRole('heading',{name:round===1?'Другий герой':'Третій герой'}).isVisible())) throw new Error('Next level transition failed')
+    }
     const answer=answers[round]
     const wrong=heroData.filter(hero=>hero.id!==answer.id).slice(round*2,round*2+2)
     const search=desktop.getByRole('searchbox',{name:'Обери героя Dota 2'})
@@ -34,8 +38,11 @@ try {
     await search.fill(answer.localized_name??answer.name)
     await desktop.getByRole('option',{name:new RegExp(answer.localized_name??answer.name)}).click()
     await desktop.getByRole('button',{name:/Зробити спробу/}).click()
-    if(!(await desktop.getByText('ЗАГАДКУ РОЗГАДАНО').isVisible())) throw new Error('Round was not completed')
+    if(!(await desktop.getByRole('dialog').getByRole('heading',{name:'Вітаємо!'}).isVisible())) throw new Error('Level completion banner did not appear')
+    if(round===0) await desktop.screenshot({path:resolve(output,'level-complete.png')})
+    if(!(await desktop.getByRole('button',{name:round<2?new RegExp('Далі — рівень '+(round+2)):'Завершити щоденний виклик'}).isVisible())) throw new Error('Level continuation button is missing')
   }
+  await desktop.getByRole('button',{name:'Завершити щоденний виклик'}).click()
   if(!(await desktop.getByText('Усі три герої знайдені!').isVisible())) throw new Error('Three-round daily completion missing')
   await desktop.screenshot({path:resolve(output,'desktop-after-win.png'),fullPage:true})
   const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,deviceScaleFactor:1})
