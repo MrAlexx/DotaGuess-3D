@@ -39,7 +39,15 @@ try {
     await desktop.getByRole('option',{name:new RegExp(answer.localized_name??answer.name)}).click()
     await desktop.getByRole('button',{name:/Зробити спробу/}).click()
     if(!(await desktop.getByRole('dialog').getByRole('heading',{name:'Вітаємо!'}).isVisible())) throw new Error('Level completion banner did not appear')
-    if(round===0) await desktop.screenshot({path:resolve(output,'level-complete.png')})
+    if(round===0) {
+      await desktop.locator('.hero-model-stage').waitFor()
+      await desktop.waitForTimeout(15000)
+      await desktop.screenshot({path:resolve(output,'level-complete.png')})
+      const modelState=await desktop.locator('.hero-model-stage').evaluate(el=>({canvas:!!el.querySelector('canvas'),loading:!!el.querySelector('.hero-model-status'),fallback:!!el.querySelector('.hero-model-fallback')}))
+      if(modelState.loading) throw new Error('3D model is still loading after 15 seconds')
+      if(!modelState.canvas) throw new Error('3D canvas is missing')
+      console.log('3D_MODEL_STATE '+JSON.stringify(modelState))
+    }
     if(!(await desktop.getByRole('button',{name:round<2?new RegExp('Далі — рівень '+(round+2)):'Завершити щоденний виклик'}).isVisible())) throw new Error('Level continuation button is missing')
   }
   await desktop.getByRole('button',{name:'Завершити щоденний виклик'}).click()
