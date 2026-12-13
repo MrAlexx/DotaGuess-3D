@@ -186,8 +186,8 @@ function App() {
         <div className="how-heading"><span className="panel-kicker">ЯК ГРАТИ</span><h2>Зчитуй підказки.</h2></div>
         <div className="hint-examples">
           <div className="hint-example"><span className="hint-swatch green">✓</span><div><b>Зелений</b><small>Характеристика збігається.</small></div></div>
-          <div className="hint-example"><span className="hint-swatch amber">◐</span><div><b>Жовтий</b><small>Є частковий збіг ролей.</small></div></div>
-          <div className="hint-example"><span className="hint-swatch red">↑</span><div><b>Стрілки</b><small>Показують напрямок числового значення.</small></div></div>
+          <div className="hint-example"><span className="hint-swatch amber">?</span><div><b>Жовтий</b><small>Ё частковий збіг виду або позицій</small></div></div>
+          <div className="hint-example"><span className="hint-swatch red">?</span><div><b>Стрілки</b><small>Показують, чи рік виходу ранішій або пізнішій</small></div></div>
         </div>
       </section>
 
