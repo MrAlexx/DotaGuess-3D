@@ -10,23 +10,13 @@ import type { DailyRecord, Hero } from './types'
 
 const heroes = heroData as Hero[]
 const heroModelMap = heroModelIds as Record<string, string | null>
-const storageKey = 'dotaguess.classic.v3'
-const legacyStorageKey = 'dotaguess.classic.v2'
+const storageKey = 'dotaguess.classic.v4'
 type RoundRecord = DailyRecord
 type DayRecord = { rounds: RoundRecord[] }
 type Records = Record<string, DayRecord>
 const emptyRound = (): RoundRecord => ({ guesses: [], solved: false })
 
 function loadRecords(): Records {
-  try {
-    const current = localStorage.getItem(storageKey)
-    if (current) return JSON.parse(current) as Records
-    const legacy = localStorage.getItem(legacyStorageKey)
-    if (legacy) {
-      const old = JSON.parse(legacy) as Record<string, DailyRecord>
-      return Object.fromEntries(Object.entries(old).map(([date, record]) => [date, { rounds: [record, emptyRound(), emptyRound()] }]))
-    }
-  } catch { /* start with a clean local record if storage is damaged */ }
   return {}
 }
 const positionNames: Record<string, string> = { Carry: 'Керрі', Midlane: 'Мід', Offlane: 'Оффлейн', Support: 'Сапорт', 'Hard Support': 'Хард-сапорт' }
@@ -62,7 +52,7 @@ function App() {
   const hintSpecies = record.guesses.length >= 4
   const hintPosition = record.guesses.length >= 6
 
-  useEffect(() => { try { localStorage.setItem(storageKey,JSON.stringify(records)) } catch { /* keep progress in memory */ } },[records])
+  useEffect(() => { try { localStorage.removeItem('dotaguess.classic.v2'); localStorage.removeItem('dotaguess.classic.v3'); localStorage.setItem(storageKey,JSON.stringify(records)) } catch { /* keep progress in memory */ } },[records,storageKey])
   useEffect(() => { const refresh=()=>setToday(utcDateKey(new Date())); const timer=window.setInterval(refresh,60000); return()=>window.clearInterval(timer) },[])
 
   function chooseHero(hero:Hero) { setSelected(hero);setQuery(hero.name);setActiveIndex(0) }
