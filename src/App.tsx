@@ -16,7 +16,8 @@ function loadRecords(): Records {
   }
 }
 
-const positionNames: Record<string, string> = { Carry: 'Керрі', Midlane: 'Мід', Offlane: 'Оффлейн', Support: 'Сапорт', 'Hard Support': 'Хардтапорт' }
+const positionNames: Record<string, string> = { Carry: 'Керрі', Midlane: 'Мід', Offlane: 'Оффлейн', Support: 'Сапорт', 'Hard Support': 'Хард-сапорт' }
+const speciesNames: Record<string, string> = { Ancient:'Прадавній', Automaton:'Автоматон', Celestial:'Небожитель', Centaur:'Кентавр', 'Creature of Darkness':'Створіння темряви', Demon:'Демон', Dragon:'Дракон', Druid:'Друїд', Elemental:'Елементаль', Fae:'Фея', Frog:'Жаба', Fundamental:'Фундаментальна сутність', Gargoyle:'Гаргулья', Giant:'Велетень', God:'Бог', Gorgon:'Горгона', Human:'Людина', Kazurai:'Казурай', Keen:'Кін', 'Magically altered':'Магічно змінений', Magicborn:'Народжений магією', Magnoceros:'Магноцерос', 'Masked One':'Носій маски', Meranth:'Мерант', Monkey:'Мавпа', ['Nature\x27s Prophet']:'Пророк природи', 'Nether Being':'Істота з Потобіччя', Oglodi:'Оглоді', Ogre:'Огр', 'Outer Being':'Позамежна істота', Pangolier:'Пангольєр', Revenant:'Привид', Satyr:'Сатир', Scarab:'Скарабей', Skywrath:'Небесний гнів', Spider:'Павук', Star:'Зоряна істота', Titan:'Титан', Treant:'Трент', Troll:'Троль', Tusk:'Морж', Undead:'Нежить', Unknown:'Невідомо', Ursa:'Урса', Venomancer:'Отруйник', Weaver:'Ткач', Wolf:'Вовк', Wraith:'Примара' };
 const attributeNames: Record<Hero['attribute'], string> = {
   str: 'Сила', agi: 'Спритність', int: 'Інтелект', all: 'Універсальний',
 }
@@ -152,18 +153,18 @@ function App() {
           </div>
         )}
 
-        {selected && !completed && <div className="selected-hero"><img src={selected.icon} alt="" /><span>Обрано: <b>{selected.name}</b></span><button type="button" onClick={() => { setSelected(null); setQuery('') }} aria-label="Скасувати вибір">×</button></div>}
+        {selected && !completed && <div className="selected-hero"><img src={selected.image} alt="" /><span>Обрано: <b>{selected.name}</b></span><button type="button" onClick={() => { setSelected(null); setQuery('') }} aria-label="Скасувати вибір">×</button></div>}
 
         {guesses.length > 0 && (
           <div className="results-wrap" aria-live="polite">
             <div className="table-scroll">
               <table className="guess-table">
-                <thead><tr><th className="hero-column">ГЕРОй</th><th>СТАТЬ</th><th>ВИД</th><th>ПОЗИЦІЇ</th><th>АТРИБУТ</th><th>ТИП АТАКИ</th><th>СКЛАДНІСТЬ</th><th>РІК ВИХОДУ</th></tr></thead>
+                <thead><tr><th className="hero-column">ГЕРОЙ</th><th>СТАТЬ</th><th>ВИД</th><th>ПОЗИЦІЇ</th><th>АТРИБУТ</th><th>ТИП АТАКИ</th><th>СКЛАДНІСТЬ</th><th>РІК ВИХОДУ</th></tr></thead>
                 <tbody>
                   {[...guesses].reverse().map((guess) => { const result = compareGuess(guess, answer); return <tr key={guess.id}>
-                    <th className="hero-cell"><img src={guess.icon} alt="" onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} /><span>{guess.name}</span></th>
+                    <th className="hero-cell"><img src={guess.image} alt="" onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} /><span>{guess.name}</span></th>
                     <td><Feedback status={result.cells.gender} label={guess.gender === 'Male' ? 'Чоловіча' : guess.gender === 'Female' ? 'Жіноча' : 'Інша'} /></td>
-                    <td><Feedback status={result.cells.species} label={guess.species.join(', ')} /></td>
+                    <td><Feedback status={result.cells.species} label={guess.species.map((species) => speciesNames[species] ?? species).join(', ')} /></td>
                     <td><Feedback status={result.cells.positions} label={guess.positions.map((position) => positionNames[position] ?? position).join(', ')} /></td>
                     <td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]} /></td>
                     <td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map((type) => type === 'Melee' ? 'Ближня' : 'Дальня').join(', ')} /></td>
@@ -186,8 +187,8 @@ function App() {
         <div className="how-heading"><span className="panel-kicker">ЯК ГРАТИ</span><h2>Зчитуй підказки.</h2></div>
         <div className="hint-examples">
           <div className="hint-example"><span className="hint-swatch green">✓</span><div><b>Зелений</b><small>Характеристика збігається.</small></div></div>
-          <div className="hint-example"><span className="hint-swatch amber">?</span><div><b>Жовтий</b><small>Ё частковий збіг виду або позицій</small></div></div>
-          <div className="hint-example"><span className="hint-swatch red">?</span><div><b>Стрілки</b><small>Показують, чи рік виходу ранішій або пізнішій</small></div></div>
+          <div className="hint-example"><span className="hint-swatch amber">?</span><div><b>Жовтий</b><small>Є частковий збіг виду або позицій</small></div></div>
+          <div className="hint-example"><span className="hint-swatch red">?</span><div><b>Стрілки</b><small>Показують, чи рік виходу раніший або пізніший</small></div></div>
         </div>
       </section>
 
