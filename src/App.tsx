@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { HeroViewer } from 'dota-loadout'
+import * as THREE from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import heroData from './data/heroes.json'
 import heroModelIds from './data/hero-models.json'
 import { compareGuess, getCurrentStreak, getDailyHeroes, searchHeroes, utcDateKey, type CellStatus } from './game/classic'
@@ -143,13 +146,50 @@ function HeroModelView({hero,modelId}:{hero:Hero;modelId:string|null}) {
     if (!modelId) { setLoading(false); setError(true); return }
     let alive = true
     let viewer: HeroViewer | undefined
+    let renderer: THREE.WebGLRenderer | undefined
+    let controls: OrbitControls | undefined
+    let frame = 0
+    let animationFrame = 0
+    let mixer: THREE.AnimationMixer | undefined
+    const abort = new AbortController()
+    setLoading(true); setError(false); setProgress(0)
+    if (modelId.startsWith('hf:')) {
+      const scene = new THREE.Scene()
+      const camera = new THREE.PerspectiveCamera(34,1,0.01,1000)
+      camera.position.set(0,1.25,4.2)
+      try {
+        renderer = new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'})
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5))
+        renderer.outputColorSpace = THREE.SRGBColorSpace
+        renderer.toneMapping = THREE.ACESFilmicToneMapping
+        renderer.toneMappingExposure = 1.25
+        scene.add(new THREE.HemisphereLight(0xe5efff,0x3a2630,2.1))
+        const key = new THREE.DirectionalLight(0xffe5c2,3.2); key.position.set(3,5,4); scene.add(key)
+        const fill = new THREE.DirectionalLight(0x7da8ff,1.6); fill.position.set(-4,2,-3); scene.add(fill)
+        controls = new OrbitControls(camera,canvas)
+        controls.enableDamping = true; controls.dampingFactor = 0.06; controls.enablePan = false; controls.minDistance = 1.5; controls.maxDistance = 9; controls.target.set(0,1,0)
+        const resize = () => { const w=Math.max(1,canvas.clientWidth),h=Math.max(1,canvas.clientHeight); renderer?.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix() }
+        const observer = new ResizeObserver(resize); observer.observe(canvas); resize()
+        const render = () => { if(!alive)return; frame=requestAnimationFrame(render); controls?.update(); renderer?.render(scene,camera) }; render()
+        const path = modelId.slice(3)
+        fetch(`https://huggingface.co/datasets/Sqls1/dota2-models/resolve/main/${path}`,{signal:abort.signal}).then(async response=>{if(!response.ok)throw new Error(`Model request failed: ${response.status}`);const compressed=await response.arrayBuffer();const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));return await new Response(stream).arrayBuffer()}).then(buffer=>new GLTFLoader().parseAsync(buffer,'')).then(gltf=>{
+          if(!alive)return
+          const model=gltf.scene; scene.add(model)
+          const bounds=new THREE.Box3().setFromObject(model); const size=bounds.getSize(new THREE.Vector3()); const center=bounds.getCenter(new THREE.Vector3()); const maxDim=Math.max(size.x,size.y,size.z)||1
+          const modelScale=2.35/maxDim; model.scale.setScalar(modelScale); model.position.set(-center.x*modelScale,-center.y*modelScale,-center.z*modelScale)
+          const sphere=new THREE.Sphere(); new THREE.Box3().setFromObject(model).getBoundingSphere(sphere); camera.position.set(sphere.center.x,sphere.center.y+ sphere.radius*0.18,sphere.center.z+sphere.radius*2.8); camera.near=Math.max(0.01,sphere.radius/100); camera.far=sphere.radius*30; camera.updateProjectionMatrix(); controls?.target.copy(sphere.center); controls?.update()
+          if(gltf.animations.length){mixer=new THREE.AnimationMixer(model);const idle=gltf.animations.find(clip=>/idle/i.test(clip.name))??gltf.animations[0];mixer.clipAction(idle).play()}
+          setProgress(1);setLoading(false)
+          const clock=new THREE.Clock(); const animate=()=>{if(!alive)return; if(mixer)mixer.update(Math.min(clock.getDelta(),0.05)); animationFrame=requestAnimationFrame(animate)}; animate()
+        }).catch(error=>{if(alive&&!abort.signal.aborted){setLoading(false);setError(true);console.warn('3D model load failed',error)}})
+        return () => {alive=false;abort.abort();cancelAnimationFrame(frame);cancelAnimationFrame(animationFrame);observer.disconnect();controls?.dispose();renderer?.dispose();scene.traverse(obj=>{if(obj instanceof THREE.Mesh){obj.geometry.dispose();const mats=Array.isArray(obj.material)?obj.material:[obj.material];mats.forEach(mat=>mat.dispose())}})}
+      } catch { setLoading(false);setError(true);return }
+    }
     try {
       viewer = new HeroViewer(canvas,{controls:true,wheel:'zoom',framing:'hero',pixelRatio:1.25,textureScale:0.5,bloom:0.22,onProgress:(loaded,total)=>{if(alive&&total>0)setProgress(loaded/total)}})
-      viewer.load(modelId).then(result => {
-        if (alive) { setLoading(false); if (!result) setError(true) }
-      }).catch(() => { if (alive) { setLoading(false); setError(true) } })
+      viewer.load(modelId).then(result => { if (alive) { setLoading(false); if (!result) setError(true) } }).catch(() => { if (alive) { setLoading(false); setError(true) } })
     } catch { setLoading(false); setError(true) }
-    return () => { alive=false; viewer?.dispose() }
+    return () => { alive=false;abort.abort();viewer?.dispose() }
   },[modelId])
   return <div className="hero-model-stage">
     <canvas ref={canvasRef} aria-label={`3D модель героя ${hero.name}`} />
