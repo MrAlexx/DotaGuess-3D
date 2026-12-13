@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { HeroViewer } from 'dota-loadout'
 import heroData from './data/heroes.json'
+import heroModelIds from './data/hero-models.json'
 import { compareGuess, getCurrentStreak, getDailyHeroes, searchHeroes, utcDateKey, type CellStatus } from './game/classic'
 import type { DailyRecord, Hero } from './types'
 
 const heroes = heroData as Hero[]
+const heroModelMap = heroModelIds as Record<string, string | null>
 const storageKey = 'dotaguess.classic.v3'
 const legacyStorageKey = 'dotaguess.classic.v2'
 type RoundRecord = DailyRecord
@@ -115,7 +117,7 @@ function App() {
       {selected&&!record.solved&&<div className="selected-hero"><img src={selected.image} alt=""/><span>Обрано: <b>{selected.name}</b></span><button type="button" onClick={()=>{setSelected(null);setQuery('')}} aria-label="Скасувати вибір">×</button></div>}
 
       {visibleHints.length>0&&<div className="hint-reveal"><div className="hint-reveal-title"><span>✧</span><div><b>Відкриті підказки</b><small>Допоміжна інформація з характеристик героя</small></div></div><div className="hint-reveal-grid">{visibleHints.map(h=><div className="hint-reveal-card" key={h.label}><span>{h.icon}</span><div><small>{h.label}</small><b>{h.value}</b></div></div>)}</div></div>}
-      {record.solved&&!completionDismissed&&<div className="level-overlay" role="dialog" aria-modal="true" aria-labelledby="level-win-title"><div className="level-win-card"><div className="level-win-glow"/><div className="level-win-medal">✦</div><span className="panel-kicker">РІВЕНЬ {roundIndex+1} ПРОЙДЕНО</span><h2 id="level-win-title">Вітаємо!</h2><p className="level-win-subtitle">Ти правильно визначив героя</p><HeroModelView hero={answer}/><div className="level-win-hero"><img src={answer.image} alt=""/><div><small>ЗАГАДАНИЙ ГЕРОЙ</small><strong>{answer.name}</strong><span>{guesses.length} {guesses.length===1?'спроба':guesses.length<5?'спроби':'спроб'}</span></div></div><div className="level-win-progress"><span className="done"/><span className={roundIndex>=1?'done':''}/><span className={roundIndex>=2?'done':''}/></div><div className="level-win-progress-label">{roundIndex+1} з 3 рівнів завершено</div><button className="level-next-button" type="button" onClick={continueAfterWin}>{roundIndex<2?<>Далі — рівень {roundIndex+2} <span>→</span></>:'Завершити щоденний виклик ✓'}</button>{roundIndex===2&&<button className="level-share-button" type="button" onClick={shareResult}>{copied?'Скопійовано ✓':'Поділитися результатом'}</button>}</div></div>}
+      {record.solved&&!completionDismissed&&<div className="level-overlay" role="dialog" aria-modal="true" aria-labelledby="level-win-title"><div className="level-win-card"><div className="level-win-glow"/><div className="level-win-medal">✦</div><span className="panel-kicker">РІВЕНЬ {roundIndex+1} ПРОЙДЕНО</span><h2 id="level-win-title">Вітаємо!</h2><p className="level-win-subtitle">Ти правильно визначив героя</p><HeroModelView hero={answer} modelId={heroModelMap[String(answer.id)]??null}/><div className="level-win-hero"><img src={answer.image} alt=""/><div><small>ЗАГАДАНИЙ ГЕРОЙ</small><strong>{answer.name}</strong><span>{guesses.length} {guesses.length===1?'спроба':guesses.length<5?'спроби':'спроб'}</span></div></div><div className="level-win-progress"><span className="done"/><span className={roundIndex>=1?'done':''}/><span className={roundIndex>=2?'done':''}/></div><div className="level-win-progress-label">{roundIndex+1} з 3 рівнів завершено</div><button className="level-next-button" type="button" onClick={continueAfterWin}>{roundIndex<2?<>Далі — рівень {roundIndex+2} <span>→</span></>:'Завершити щоденний виклик ✓'}</button>{roundIndex===2&&<button className="level-share-button" type="button" onClick={shareResult}>{copied?'Скопійовано ✓':'Поділитися результатом'}</button>}</div></div>}
 
       {guesses.length>0&&<div className="results-wrap" aria-live="polite"><div className="table-scroll"><table className="guess-table"><thead><tr><th className="hero-column">ГЕРОЙ</th><th>СТАТЬ</th><th>ВИД</th><th>ПОЗИЦІЇ</th><th>АТРИБУТ</th><th>ТИП АТАКИ</th><th>СКЛАДНІСТЬ</th><th>РІК ВИХОДУ</th></tr></thead><tbody>{[...guesses].reverse().map(guess=>{const result=compareGuess(guess,answer);return <tr key={guess.id}><th className="hero-cell"><img src={guess.image} alt=""/><span>{guess.name}</span></th><td><Feedback status={result.cells.gender} label={guess.gender==='Male'?'Чоловіча':guess.gender==='Female'?'Жіноча':'Інша'}/></td><td><Feedback status={result.cells.species} label={guess.species.map(s=>speciesNames[s]??s).join(', ')}/></td><td><Feedback status={result.cells.positions} label={guess.positions.map(p=>positionNames[p]??p).join(', ')}/></td><td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]}/></td><td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map(t=>t==='Melee'?'Ближня':'Дальня').join(', ')}/></td><td><Feedback status={result.cells.complexity} label={guess.complexity==='Easy'?'Легка':guess.complexity==='Medium'?'Середня':'Важка'}/></td><td><Feedback status={result.cells.releaseYear} label={String(guess.releaseYear)}/></td></tr>})}</tbody></table></div><div className="legend"><span><i className="legend-box correct"/> Збіг</span><span><i className="legend-box partial"/> Частковий збіг</span><span><i className="legend-box wrong"/> Немає збігу</span><span>↑ / ↓ — більше або менше</span></div></div>}
       {!record.solved&&guesses.length===0&&<div className="empty-hint"><span>◈</span><p>Зроби першу спробу, щоб відкрити підказки.</p></div>}
@@ -130,7 +132,7 @@ function App() {
   </main>
 }
 
-function HeroModelView({hero}:{hero:Hero}) {
+function HeroModelView({hero,modelId}:{hero:Hero;modelId:string|null}) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const [loading,setLoading] = useState(true)
   const [progress,setProgress] = useState(0)
@@ -138,20 +140,21 @@ function HeroModelView({hero}:{hero:Hero}) {
   useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
+    if (!modelId) { setLoading(false); setError(true); return }
     let alive = true
     let viewer: HeroViewer | undefined
     try {
       viewer = new HeroViewer(canvas,{controls:true,wheel:'zoom',framing:'hero',pixelRatio:1.25,textureScale:0.5,bloom:0.22,onProgress:(loaded,total)=>{if(alive&&total>0)setProgress(loaded/total)}})
-      viewer.load(hero.slug).then(result => {
+      viewer.load(modelId).then(result => {
         if (alive) { setLoading(false); if (!result) setError(true) }
       }).catch(() => { if (alive) { setLoading(false); setError(true) } })
     } catch { setLoading(false); setError(true) }
     return () => { alive=false; viewer?.dispose() }
-  },[hero.slug])
+  },[modelId])
   return <div className="hero-model-stage">
     <canvas ref={canvasRef} aria-label={`3D модель героя ${hero.name}`} />
     {loading&&!error&&<div className="hero-model-status"><span className="model-spinner"/><b>Завантаження 3D-моделі</b><small>{progress>0?`${Math.round(progress*100)}%`:'Підключення до бібліотеки моделей…'}</small></div>}
-    {error&&<div className="hero-model-fallback"><img src={hero.image} alt=""/><b>3D-модель тимчасово недоступна</b><small>Перевір підключення до інтернету.</small></div>}
+    {error&&<div className="hero-model-fallback"><img src={hero.image} alt=""/><b>{modelId?'3D-модель тимчасово недоступна':'3D-модель ще не додана до бібліотеки'}</b><small>{modelId?'Перевір підключення до інтернету.':'Для цього героя поки немає готових 3D-асетів.'}</small></div>}
     <div className="hero-model-hint">Перетягуй мишкою — обертання · Коліщатко — масштаб</div>
   </div>
 }
