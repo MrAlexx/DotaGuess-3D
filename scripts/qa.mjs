@@ -14,7 +14,7 @@ const browser = await chromium.launch({
 const errors = []
 function dailyAnswer(dateKey) {
   let hash = 2166136261
-  const seed = `dotaguess-classic-v1:${dateKey}`
+  const seed = `dotaguess-classic-v2:${dateKey}`
   for (let i = 0; i < seed.length; i += 1) {
     hash ^= seed.charCodeAt(i)
     hash = Math.imul(hash, 16777619)
@@ -28,7 +28,7 @@ try {
   await desktop.goto(baseURL, { waitUntil: 'networkidle' })
   await desktop.screenshot({ path: resolve(output, 'desktop.png'), fullPage: true })
   if (!(await desktop.getByRole('heading', { name: 'Впізнай героя.' }).isVisible())) throw new Error('Desktop heading is missing')
-  if (!(await desktop.getByText('128 ГЕРОЇВ У БАЗІ').isVisible())) throw new Error('Hero roster count is missing')
+  if (!(await desktop.getByText('127 ГЕРОЇВ У БАЗІ').isVisible())) throw new Error('Hero roster count is missing')
 
   const dateKey = await desktop.locator('.date-line b').textContent()
   const today = await desktop.evaluate(() => new Date().toISOString().slice(0, 10))

@@ -1,28 +1,26 @@
 # Data sources and asset provenance
 
-## Imported hero metadata
+## Hero identity and base metadata
 - Repository: https://github.com/odota/dotaconstants
-- Source file: `build/heroes.json`
-- License: MIT. The upstream license is included at `THIRD_PARTY_LICENSES/ODOTA-DOTACONSTANTS-MIT.txt`.
-- Imported 128 heroes on 2026-12-13.
-- Stored as `src/data/heroes.json`.
-- Used fields: hero ID, English localized name, internal name/slug, aliases, primary attribute, attack type, attack range, roles, leg count, movement speed, base armor.
-- Upstream values are patch-sensitive; update deliberately, review diffs, and re-run data validation/tests.
+- Source file: `build/heroes.json`; MIT license included at `THIRD_PARTY_LICENSES/ODOTA-DOTACONSTANTS-MIT.txt`.
+- Used for hero IDs, names, internal slugs, aliases and primary attributes.
 
-## Current Classic implementation
-The playable prototype uses only fields present in the imported dataset: attribute, attack type, attack range, roles, legs, movement speed and base armor. It intentionally does not fabricate Dotadle's release year, gender, species, complexity or position popularity.
+## Classic clue metadata
+- Reference: https://dotadle.net/
+- A snapshot of the public Classic roster data was inspected on 2026-12-13 and stored in `src/data/dotadle-heroes.json`. It supplies gender, species, positions, range type, complexity and release year for 127 heroes.
+- DotaGuess reproduces the factual clue categories and matching behavior, not Dotadle's code, UI, branding, artwork, audio, S3 bucket, cache endpoints or other hosted assets.
+- Multi-value species, positions and range types show partial overlap; release year shows an earlier/later arrow.
+- The reference snapshot does not contain Bex, so the playable Classic roster currently follows its 127 listed heroes.
 
-## Candidate media sources
-- Portraits/icons currently reference public Dota 2 CDN paths. They remain externally hosted; no image files are redistributed in this repository.
-- Valve/Dota 2 hero artwork, ability icons, loading screens and voice lines are copyrighted game assets. Do not bulk-copy or redistribute until a documented permission/usage basis is established.
-- Track source URL, owner and rights note per asset. Do not reuse Dotadle's S3 bucket, audio files, image crops, private/cache endpoints or bundled assets.
+## Media
+- Hero portraits/icons reference public Dota 2 CDN paths. No Dotadle-hosted images, audio or crops are reused. Valve/Dota 2 assets remain copyrighted; review rights and availability before public launch.
 
-## Puzzle content
-- Quotes must be short, correctly attributed and tracked by hero + source. Do not invent voice lines.
-- Ability-to-hero associations must come from verified game data.
-- Daily answers in this static prototype are derivable from the client bundle. Production daily play should move answer selection/checking to a small serverless endpoint if answer secrecy is important.
+## Maintenance
+- Dota 2 balance patches can change hero attributes, roles and positions. Re-check the data deliberately and run tests after updates.
+- Daily answers are currently derivable from the client bundle; move answer validation server-side before public competitive release.
 
 ## Sources
+- https://dotadle.net/
 - https://github.com/odota/dotaconstants
 - https://raw.githubusercontent.com/odota/dotaconstants/master/build/heroes.json
 - https://www.dota2.com/

@@ -4,7 +4,7 @@ import { compareGuess, getCurrentStreak, getDailyHero, searchHeroes, utcDateKey,
 import type { DailyRecord, Hero } from './types'
 
 const heroes = heroData as Hero[]
-const storageKey = 'dotaguess.classic.v1'
+const storageKey = 'dotaguess.classic.v2'
 type Records = Record<string, DailyRecord>
 
 function loadRecords(): Records {
@@ -16,7 +16,7 @@ function loadRecords(): Records {
   }
 }
 
-const roleNames: Record<string, string> = { Carry: 'Керрі', Support: 'Підтримка', Nuker: 'Нюкер', Disabler: 'Дизейблер', Jungler: 'Лісник', Durable: 'Танк', Escape: 'Ескейп', Pusher: 'Пушер', Initiator: 'Ініціатор' }
+const positionNames: Record<string, string> = { Carry: '?????', Midlane: '???', Offlane: '???????', Support: '??????', 'Hard Support': '????-??????' }
 const attributeNames: Record<Hero['attribute'], string> = {
   str: 'Сила', agi: 'Спритність', int: 'Інтелект', all: 'Універсальний',
 }
@@ -158,21 +158,18 @@ function App() {
           <div className="results-wrap" aria-live="polite">
             <div className="table-scroll">
               <table className="guess-table">
-                <thead><tr><th className="hero-column">ГЕРОЙ</th><th>АТРИБУТ</th><th>АТАКА</th><th>ДИСТАНЦІЯ</th><th>РОЛІ</th><th>КІЛЬКІСТЬ НІГ</th><th>ШВИДКІСТЬ</th><th>БРОНЯ</th></tr></thead>
+                <thead><tr><th className="hero-column">?????</th><th>?????</th><th>???</th><th>???????</th><th>???????</th><th>??? ?????</th><th>??????????</th><th>??? ??????</th></tr></thead>
                 <tbody>
-                  {[...guesses].reverse().map((guess) => {
-                    const result = compareGuess(guess, answer)
-                    return <tr key={guess.id}>
-                      <th className="hero-cell"><img src={guess.icon} alt="" onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} /><span>{guess.name}</span></th>
-                      <td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]} /></td>
-                      <td><Feedback status={result.cells.attackType} label={guess.attackType === 'Melee' ? 'Ближня' : 'Дальня'} /></td>
-                      <td><Feedback status={result.cells.attackRange} label={`${guess.attackRange}`} /></td>
-                      <td><Feedback status={result.cells.roles} label={guess.roles.map((role) => roleNames[role] ?? role).join(', ')} /></td>
-                      <td><Feedback status={result.cells.legs} label={`${guess.legs}`} /></td>
-                      <td><Feedback status={result.cells.moveSpeed} label={`${guess.moveSpeed}`} /></td>
-                      <td><Feedback status={result.cells.armor} label={`${guess.armor}`} /></td>
-                    </tr>
-                  })}
+                  {[...guesses].reverse().map((guess) => { const result = compareGuess(guess, answer); return <tr key={guess.id}>
+                    <th className="hero-cell"><img src={guess.icon} alt="" onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} /><span>{guess.name}</span></th>
+                    <td><Feedback status={result.cells.gender} label={guess.gender === 'Male' ? '????????' : guess.gender === 'Female' ? '??????' : '????'} /></td>
+                    <td><Feedback status={result.cells.species} label={guess.species.join(', ')} /></td>
+                    <td><Feedback status={result.cells.positions} label={guess.positions.map((position) => positionNames[position] ?? position).join(', ')} /></td>
+                    <td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]} /></td>
+                    <td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map((type) => type === 'Melee' ? '???????' : '???????').join(', ')} /></td>
+                    <td><Feedback status={result.cells.complexity} label={guess.complexity === 'Easy' ? '?????' : guess.complexity === 'Medium' ? '???????' : '?????'} /></td>
+                    <td><Feedback status={result.cells.releaseYear} label={String(guess.releaseYear)} /></td>
+                  </tr> })}
                 </tbody>
               </table>
             </div>
