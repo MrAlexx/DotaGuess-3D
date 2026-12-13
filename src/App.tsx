@@ -16,7 +16,7 @@ function loadRecords(): Records {
   }
 }
 
-const positionNames: Record<string, string> = { Carry: '?????', Midlane: '???', Offlane: '???????', Support: '??????', 'Hard Support': '????-??????' }
+const positionNames: Record<string, string> = { Carry: 'Керрі', Midlane: 'Мід', Offlane: 'Оффлейн', Support: 'Сапорт', 'Hard Support': 'Хардтапорт' }
 const attributeNames: Record<Hero['attribute'], string> = {
   str: 'Сила', agi: 'Спритність', int: 'Інтелект', all: 'Універсальний',
 }
@@ -158,16 +158,16 @@ function App() {
           <div className="results-wrap" aria-live="polite">
             <div className="table-scroll">
               <table className="guess-table">
-                <thead><tr><th className="hero-column">?????</th><th>?????</th><th>???</th><th>???????</th><th>???????</th><th>??? ?????</th><th>??????????</th><th>??? ??????</th></tr></thead>
+                <thead><tr><th className="hero-column">ГЕРОй</th><th>СТАТЬ</th><th>ВИД</th><th>ПОЗИЦІЇ</th><th>АТРИБУТ</th><th>ТИП АТАКИ</th><th>СКЛАДНІСТЬ</th><th>РІК ВИХОДУ</th></tr></thead>
                 <tbody>
                   {[...guesses].reverse().map((guess) => { const result = compareGuess(guess, answer); return <tr key={guess.id}>
                     <th className="hero-cell"><img src={guess.icon} alt="" onError={(event) => { event.currentTarget.style.visibility = 'hidden' }} /><span>{guess.name}</span></th>
-                    <td><Feedback status={result.cells.gender} label={guess.gender === 'Male' ? '????????' : guess.gender === 'Female' ? '??????' : '????'} /></td>
+                    <td><Feedback status={result.cells.gender} label={guess.gender === 'Male' ? 'Чоловіча' : guess.gender === 'Female' ? 'Жіноча' : 'Інша'} /></td>
                     <td><Feedback status={result.cells.species} label={guess.species.join(', ')} /></td>
                     <td><Feedback status={result.cells.positions} label={guess.positions.map((position) => positionNames[position] ?? position).join(', ')} /></td>
                     <td><Feedback status={result.cells.attribute} label={attributeNames[guess.attribute]} /></td>
-                    <td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map((type) => type === 'Melee' ? '???????' : '???????').join(', ')} /></td>
-                    <td><Feedback status={result.cells.complexity} label={guess.complexity === 'Easy' ? '?????' : guess.complexity === 'Medium' ? '???????' : '?????'} /></td>
+                    <td><Feedback status={result.cells.rangeTypes} label={guess.rangeTypes.map((type) => type === 'Melee' ? 'Ближня' : 'Дальня').join(', ')} /></td>
+                    <td><Feedback status={result.cells.complexity} label={guess.complexity === 'Easy' ? 'Легка' : guess.complexity === 'Medium' ? 'Середня' : 'Важка'} /></td>
                     <td><Feedback status={result.cells.releaseYear} label={String(guess.releaseYear)} /></td>
                   </tr> })}
                 </tbody>
