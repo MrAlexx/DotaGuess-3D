@@ -19,3 +19,36 @@ a{color:inherit;text-decoration:none}html,body,#root{width:100%;max-width:100%;o
 .app-shell{max-width:1240px;padding-left:34px;padding-right:34px}.topbar{height:82px}.topbar nav a{font-size:14px}.daily-heading{padding-top:62px;padding-bottom:42px}.eyebrow,.panel-kicker{font-size:11px;letter-spacing:.15em}.daily-heading>p{font-size:16px}.date-line{font-size:11px;padding:11px 16px}.game-panel{padding:30px 30px 24px;border-radius:18px}.game-panel-head h2{font-size:27px}.game-panel-head p{font-size:15px;line-height:1.5}.attempt-count strong{font-size:26px}.attempt-count span{font-size:10px}.search-wrap label{font-size:14px}.search-control{height:56px;border-radius:10px}.search-control input{font-size:16px}.search-control kbd{font-size:10px}.guess-submit{height:56px;font-size:15px;border-radius:10px}.suggestion{padding:10px}.suggestion img{width:42px;height:30px}.suggestion span{font-size:15px}.suggestion small{font-size:12px}.selected-hero{font-size:14px;padding:10px 14px}.selected-hero img{width:58px;height:38px;object-fit:cover;border-radius:5px}.results-wrap{margin-top:28px}.guess-table{font-size:13px}.guess-table thead th{padding:15px 10px;font-size:10px;letter-spacing:.08em}.guess-table tbody th,.guess-table tbody td{padding:9px 6px}.hero-cell{gap:10px;min-width:155px;font-size:13px;padding-left:14px!important}.hero-cell img{width:58px;height:39px;object-fit:cover;border-radius:5px}.feedback{min-height:42px;padding:7px 9px;font-size:12px;gap:6px;border-radius:7px}.feedback-mark{font-size:15px}.legend{font-size:12px;gap:18px;margin-top:15px}.progress-note{font-size:13px}.empty-hint{padding:23px}.empty-hint p{font-size:13px}.how-to{padding:24px 28px;border-radius:14px}.how-heading h2,.section-title h2{font-size:22px}.hint-swatch{width:34px;height:34px;font-size:16px}.hint-example b{font-size:13px}.hint-example small{font-size:12px}.stats-caption{font-size:10px}.stat-card{padding:20px 22px}.stat-card strong{font-size:30px}.stat-card span{font-size:10px}.mode-card{padding:20px}.mode-card-top,.coming-soon{font-size:10px}.mode-card h3{font-size:20px}.mode-card p{font-size:13px;line-height:1.5}.footer{font-size:11px}
 @media(max-width:900px){.app-shell{padding-left:20px;padding-right:20px}.game-panel{padding:23px}}
 @media(max-width:650px){.app-shell{padding-left:12px;padding-right:12px}.daily-heading{padding-top:44px;padding-bottom:27px}.daily-heading>p{font-size:14px}.game-panel{padding:18px 12px}.game-panel-head h2{font-size:23px}.game-panel-head p{font-size:13px}.guess-table{min-width:900px}.guess-table thead th{font-size:10px}.feedback{font-size:12px;min-height:40px}.hero-cell{font-size:13px}.hero-cell img{width:54px;height:36px}.legend{font-size:11px}.hint-example b{font-size:14px}.hint-example small{font-size:13px}.stat-card span{font-size:9px}}
+
+/* Three daily rounds, progressive clue cards and friendlier Classic layout */
+.round-selector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0 20px}
+.round-tab{display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto;align-items:center;gap:2px 10px;padding:13px 15px;border:1px solid var(--line);border-radius:11px;background:#15171d;color:#e9e4db;text-align:left;transition:border-color .18s,background .18s,transform .18s}
+.round-tab:hover{transform:translateY(-1px);border-color:#8f704a}
+.round-tab.active{border-color:rgba(219,164,90,.75);background:linear-gradient(135deg,rgba(219,164,90,.16),rgba(219,164,90,.04));box-shadow:inset 0 0 0 1px rgba(219,164,90,.12)}
+.round-tab.solved{border-color:rgba(75,160,112,.45)}
+.round-tab-number{grid-row:1/3;display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:#292a30;color:var(--gold);font-size:15px;font-weight:800}
+.round-tab.solved .round-tab-number{background:rgba(57,139,100,.2);color:#9ad5b4}
+.round-tab>span:nth-child(2){font-size:13px;font-weight:750}
+.round-tab small{color:var(--muted);font-size:11px}
+.round-heading{display:flex;align-items:center;justify-content:space-between;margin:5px 0 4px;padding-top:17px;border-top:1px solid var(--line)}
+.round-heading h3{margin:5px 0 0;font-size:20px}
+.hint-reveal{margin-top:20px;padding:16px;border:1px solid rgba(219,164,90,.23);border-radius:12px;background:linear-gradient(130deg,rgba(219,164,90,.09),rgba(255,255,255,.015))}
+.hint-reveal-title{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:var(--gold)}
+.hint-reveal-title>span{font-size:22px}
+.hint-reveal-title b,.hint-reveal-title small{display:block}
+.hint-reveal-title b{font-size:14px;color:#eee6d9}
+.hint-reveal-title small{margin-top:3px;color:var(--muted);font-size:11px}
+.hint-reveal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.hint-reveal-card{display:flex;align-items:center;gap:10px;min-width:0;padding:11px;border:1px solid var(--line);border-radius:9px;background:rgba(10,11,15,.35)}
+.hint-reveal-card>span{color:var(--gold);font-size:19px}
+.hint-reveal-card small,.hint-reveal-card b{display:block}
+.hint-reveal-card small{color:var(--muted);font-size:10px}
+.hint-reveal-card b{margin-top:3px;color:#eee8dd;font-size:13px;overflow-wrap:anywhere}
+.win-banner>img{width:104px;height:70px;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,.15)}
+.all-rounds-done{display:flex;align-items:center;gap:13px;margin-top:18px;padding:16px;border:1px solid rgba(219,164,90,.35);border-radius:11px;background:rgba(219,164,90,.08)}
+.all-rounds-done>span{font-size:28px}
+.all-rounds-done b,.all-rounds-done small{display:block}
+.all-rounds-done b{font-size:15px;color:#f2e5cf}
+.all-rounds-done small{margin-top:4px;color:var(--muted);font-size:11px}
+.all-rounds-done button{margin-left:auto;padding:10px 13px;border:1px solid rgba(219,164,90,.4);border-radius:7px;background:#4a3825;color:#f1d8b3;font-size:12px}
+@media(max-width:650px){.round-selector{gap:6px;margin:18px 0 16px}.round-tab{grid-template-columns:1fr;justify-items:center;text-align:center;padding:10px 5px;gap:5px}.round-tab-number{grid-row:auto;width:31px;height:31px}.round-tab>span:nth-child(2){font-size:11px}.round-tab small{font-size:9px}.round-heading h3{font-size:18px}.hint-reveal{padding:12px}.hint-reveal-grid{grid-template-columns:1fr}.hint-reveal-card{padding:10px}.win-banner>img{width:82px;height:58px}.all-rounds-done{align-items:flex-start;flex-wrap:wrap}.all-rounds-done button{margin-left:40px}}

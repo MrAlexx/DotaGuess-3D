@@ -6,54 +6,44 @@ import heroData from '../src/data/heroes.json' with { type: 'json' }
 const baseURL = process.env.DOTAGUESS_URL ?? 'http://127.0.0.1:5173/'
 const output = resolve('artifacts')
 await mkdir(output, { recursive: true })
-const browser = await chromium.launch({
-  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
-  headless: true,
-  args: ['--no-sandbox'],
-})
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, args: ['--no-sandbox'] })
 const errors = []
-function dailyAnswer(dateKey) {
-  let hash = 2166136261
-  const seed = `dotaguess-classic-v2:${dateKey}`
-  for (let i = 0; i < seed.length; i += 1) {
-    hash ^= seed.charCodeAt(i)
-    hash = Math.imul(hash, 16777619)
-  }
-  return heroData[(hash >>> 0) % heroData.length]
-}
-
+function hashSeed(value) { let hash=2166136261; for(let i=0;i<value.length;i++){hash^=value.charCodeAt(i);hash=Math.imul(hash,16777619)} return hash>>>0 }
+function dailyAnswers(dateKey) { const first=heroData[hashSeed('dotaguess-classic-v2:'+dateKey)%heroData.length]; const rest=heroData.filter(hero=>hero.id!==first.id).sort((a,b)=>hashSeed('dotaguess-classic-v3:'+dateKey+':'+a.id)-hashSeed('dotaguess-classic-v3:'+dateKey+':'+b.id)).slice(0,2); return [first,...rest] }
 try {
-  const desktop = await browser.newPage({ viewport: { width: 1440, height: 900 } })
-  desktop.on('pageerror', (error) => errors.push(error.message))
-  await desktop.goto(baseURL, { waitUntil: 'networkidle' })
-  await desktop.screenshot({ path: resolve(output, 'desktop.png'), fullPage: true })
-  if (!(await desktop.getByRole('heading', { name: 'Впізнай героя.' }).isVisible())) throw new Error('Desktop heading is missing')
-  if (!(await desktop.getByText('127 ГЕРОЇВ У БАЗІ').isVisible())) throw new Error('Hero roster count is missing')
-
-  const dateKey = await desktop.locator('.date-line b').textContent()
-  const today = await desktop.evaluate(() => new Date().toISOString().slice(0, 10))
-  const answer = dailyAnswer(today)
-  const firstGuess = heroData.find((hero) => hero.id !== answer.id)
-  const search = desktop.getByRole('searchbox', { name: 'Обери героя Dota 2' })
-  await search.fill(firstGuess.name)
-  await desktop.getByRole('option', { name: new RegExp(firstGuess.name) }).click()
-  await desktop.getByRole('button', { name: /Зробити спробу/ }).click()
-  if (await desktop.locator('.guess-table tbody tr').count() !== 1) throw new Error('First guess did not render')
-
-  await search.fill(answer.localized_name ?? answer.name)
-  await desktop.getByRole('option', { name: new RegExp(answer.localized_name ?? answer.name) }).click()
-  await desktop.getByRole('button', { name: /Зробити спробу/ }).click()
-  if (!(await desktop.getByText('ВИКЛИК ПРОЙДЕНО').isVisible())) throw new Error('Correct guess did not complete the daily game')
-  await desktop.screenshot({ path: resolve(output, 'desktop-after-win.png'), fullPage: true })
-
-  const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1 })
-  mobile.on('pageerror', (error) => errors.push(error.message))
-  await mobile.goto(baseURL, { waitUntil: 'networkidle' })
-  const dimensions = await mobile.evaluate(() => ({ viewport: document.documentElement.clientWidth, page: document.documentElement.scrollWidth }))
-  await mobile.screenshot({ path: resolve(output, 'mobile.png'), fullPage: true })
-  if (dimensions.page > dimensions.viewport) throw new Error(`Mobile horizontal overflow: ${JSON.stringify(dimensions)}`)
-  if (errors.length) throw new Error(`Browser errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ status: 'PASS', heroCount: heroData.length, guesses: 2, dailyCompletion: 'PASS', mobile: dimensions, pageErrors: errors.length, displayedDate: dateKey }, null, 2))
-} finally {
-  await browser.close()
-}
+  const desktop=await browser.newPage({viewport:{width:1440,height:900}})
+  desktop.on('pageerror',error=>errors.push(error.message))
+  await desktop.goto(baseURL,{waitUntil:'networkidle'})
+  await desktop.screenshot({path:resolve(output,'desktop.png'),fullPage:true})
+  if(!(await desktop.getByRole('heading',{name:'Впізнай героїв.'}).isVisible())) throw new Error('Desktop heading is missing')
+  if(!(await desktop.getByText('3 ГЕРОЇ ДЛЯ ВГАДУВАННЯ').isVisible())) throw new Error('Three daily heroes label is missing')
+  const today=await desktop.evaluate(()=>new Date().toISOString().slice(0,10))
+  const answers=dailyAnswers(today)
+  if(new Set(answers.map(hero=>hero.id)).size!==3) throw new Error('Daily answers are not unique')
+  for(let round=0;round<3;round++){
+    if(round>0) await desktop.getByRole('tab',{name:new RegExp(round===1?'Другий герой':'Третій герой')}).click()
+    const answer=answers[round]
+    const wrong=heroData.filter(hero=>hero.id!==answer.id).slice(round*2,round*2+2)
+    const search=desktop.getByRole('searchbox',{name:'Обери героя Dota 2'})
+    for(const guess of wrong){
+      await search.fill(guess.localized_name??guess.name)
+      await desktop.getByRole('option',{name:new RegExp(guess.localized_name??guess.name)}).click()
+      await desktop.getByRole('button',{name:/Зробити спробу/}).click()
+    }
+    if(!(await desktop.getByText('Відкриті підказки').isVisible())) throw new Error('Progressive hint did not unlock after two misses')
+    await search.fill(answer.localized_name??answer.name)
+    await desktop.getByRole('option',{name:new RegExp(answer.localized_name??answer.name)}).click()
+    await desktop.getByRole('button',{name:/Зробити спробу/}).click()
+    if(!(await desktop.getByText('ЗАГАДКУ РОЗГАДАНО').isVisible())) throw new Error('Round was not completed')
+  }
+  if(!(await desktop.getByText('Усі три герої знайдені!').isVisible())) throw new Error('Three-round daily completion missing')
+  await desktop.screenshot({path:resolve(output,'desktop-after-win.png'),fullPage:true})
+  const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,deviceScaleFactor:1})
+  mobile.on('pageerror',error=>errors.push(error.message))
+  await mobile.goto(baseURL,{waitUntil:'networkidle'})
+  const dimensions=await mobile.evaluate(()=>({viewport:document.documentElement.clientWidth,page:document.documentElement.scrollWidth}))
+  await mobile.screenshot({path:resolve(output,'mobile.png'),fullPage:true})
+  if(dimensions.page>dimensions.viewport) throw new Error('Mobile horizontal overflow: '+JSON.stringify(dimensions))
+  if(errors.length) throw new Error('Browser errors: '+errors.join('; '))
+  console.log(JSON.stringify({status:'PASS',heroCount:heroData.length,dailyPuzzles:3,progressiveHints:'PASS',allRoundsCompletion:'PASS',mobile:dimensions,pageErrors:errors.length},null,2))
+} finally { await browser.close() }
