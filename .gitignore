@@ -8,3 +8,7 @@ dist
 .vscode/*
 !.vscode/extensions.json
 artifacts/
+
+# Python-generated cache
+__pycache__/
+*.py[cod]
