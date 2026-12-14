@@ -1,42 +1,51 @@
-# DotaGuess
+﻿# DotaGuess-3D
 
-An original Ukrainian-first Dota 2 hero guessing game. Dotadle is the reference for the Classic clue set and daily puzzle format; DotaGuess keeps its own name, visual design, code and presentation.
+**DotaGuess** is a Ukrainian-first Dota 2 hero quiz portal with a cinematic, Dota-inspired interface.
 
-## Current playable build
-- Classic daily mode with a UTC reset.
-- 127-hero roster aligned with the current Dotadle Classic metadata snapshot (Bex is not in that reference roster).
-- Seven recognizable clues: gender, species, positions, primary attribute, attack type, complexity and release year.
-- Green exact matches, amber partial matches for multi-value species/positions/range type, and earlier/later arrows for release year.
-- Search by hero name, internal slug or aliases; keyboard-operable autocomplete.
-- Local daily history, solved count, streak, average guesses, one-shot rate and shareable results.
-- Responsive desktop and mobile layout.
-- Quote, Ability and Loading Screen are shown as future modes.
+## Game modes
+- **Classic** — daily hero guessing with attribute clues.
+- **Quotes** — identify a hero from voice lines.
+- **Abilities** — identify heroes from their abilities, with an optional grayscale presentation.
+- **Loading Screens** — identify a hero from a cropped loading screen; reveal the full artwork after a correct answer.
+- **Chronicles** — Dota lore quiz with difficulty selection, four answer choices, question artwork, XP and an archive.
+- **Comics Chronicles** — a separate lore experience focused on official comic material.
+- **Model Gallery** — browse available 3D hero models.
 
-## Run locally
+The Chronicles bank combines 27 original questions and 107 reviewed additions (134 total), with 107 corresponding local question images.
 
-```bash
-npm install
-npm run dev
-```
+## Tech stack
+- React 19 + TypeScript
+- Vite 8
+- Three.js
+- Vitest + jsdom
+- Playwright-based browser QA scripts
 
-Open http://127.0.0.1:5173/
+## Local development
+Requirements: Node.js 20.19+ or 22.12+.
+Install dependencies with npm ci, then start the dev server with npm run dev. Vite prints the local development URL in the terminal.
 
-## Verification
+## Quality checks
+- npm run typecheck
+- npm test
+- npm run build
+- npm run qa
 
-```bash
-npm run typecheck
-npm test
-npm run build
-npm run qa
-npm audit
-```
+GitHub Actions runs type checking, unit tests and a production build for pushes and pull requests targeting main.
 
-The browser QA script checks desktop rendering, a complete two-guess game, mobile overflow and page errors. Screenshots are saved to the ignored `artifacts/` directory.
+## Repository layout
+- src/ — application code, modes, data and tests
+- public/assets/ — runtime images, icons, models and media
+- scripts/ — QA and asset preparation utilities
+- tools/ — local helper scripts
+- docs/ — product, design, implementation and source notes
+- .agents/ — project coding-agent guidance
+- .opencode/ — OpenCode project configuration
+- .github/workflows/ — CI automation
 
-## Current limitations
-- Hero names and species labels are still primarily English; Ukrainian localization is a follow-up.
-- The daily answer is selected client-side and can be extracted from the bundle. Move answer checking to a serverless endpoint before public competitive release.
-- Portraits/icons use public Dota 2 CDN paths. Review media rights and availability before public launch.
+Generated output (dist/), dependencies (node_modules/), local artifacts, environment files and Python caches are not required in the deployed application.
 
-## Data and attribution
-See `docs/DATA_SOURCES.md`. OpenDota constants remain the source for hero IDs, names, aliases and primary attributes (MIT license included at `THIRD_PARTY_LICENSES/ODOTA-DOTACONSTANTS-MIT.txt`). The Classic clue metadata is a factual snapshot transcribed from Dotadle's public game data; no Dotadle code, UI assets, portraits, audio, S3 content or private endpoints are reused.
+## Deployment
+The production build is a static Vite application. The intended hosting target is Vercel, connected to this GitHub repository. Vercel should build with npm run build and publish dist.
+
+## Data, assets and attribution
+Review docs/DATA_SOURCES.md, THIRD_PARTY_LICENSES/ and THIRD_PARTY_NOTICES/ before redistributing third-party material. Dota 2 is a Valve property; this is an independent fan project and is not affiliated with or endorsed by Valve.

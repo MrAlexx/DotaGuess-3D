@@ -1,5 +1,5 @@
-node_modules
-dist
+﻿node_modules/
+dist/
 .env
 .env.*
 !.env.example
@@ -8,7 +8,7 @@ dist
 .vscode/*
 !.vscode/extensions.json
 artifacts/
-
-# Python-generated cache
 __pycache__/
 *.py[cod]
+
+tools/loading-screen-fullres/
