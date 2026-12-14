@@ -1,0 +1,55 @@
+
+/* CHRONICLES — first playable lore quiz */
+.chronicles-page{max-width:1120px;margin:0 auto;padding:38px 28px 70px;color:#e9e5dc}
+.chronicles-hero{padding:30px 34px 25px;background:linear-gradient(135deg,#282821,#171a1b 58%,#111518);border:1px solid #887452;box-shadow:inset 0 1px #d4bd8c22,0 18px 42px #0008;clip-path:polygon(1.5% 0,98% 1%,100% 8%,98.8% 94%,96% 100%,3% 99%,0 93%,1% 7%)}
+.chronicles-eyebrow,.chronicles-kicker{color:#c5a36e;font-size:10px;font-weight:800;letter-spacing:.18em}
+.chronicles-title-row{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:15px}
+.chronicles-title-row h1{margin:0;font:500 clamp(38px,6vw,64px)/1.05 Georgia,serif;letter-spacing:-.04em}
+.chronicles-title-row h1 em{font-style:normal;color:#d7b477}
+.chronicles-title-row p{margin:12px 0 0;color:#a9aaa5;font-size:14px}
+.chronicles-xp{min-width:105px;padding:12px 18px;text-align:center;border-left:1px solid #a88b5a66}
+.chronicles-xp strong{display:block;color:#e0c28b;font:30px Georgia,serif}
+.chronicles-xp span{color:#9d9b91;font-size:9px;letter-spacing:.18em}
+.chronicles-progress{height:4px;margin-top:26px;background:#ffffff16}.chronicles-progress span{display:block;height:100%;background:#c69d61;transition:width .25s}
+.chronicles-meta{display:flex;justify-content:space-between;gap:12px;margin-top:10px;color:#99968d;font-size:9px;letter-spacing:.13em}
+.chronicles-tabs{display:flex;gap:7px;margin:23px 0 14px;border-bottom:1px solid #ffffff20}
+.chronicles-tabs button{padding:12px 17px;border:0;border-bottom:2px solid transparent;background:transparent;color:#999a9a;font-size:13px}
+.chronicles-tabs button.active{border-color:#c49b62;color:#e7d3ad}
+.chronicles-tabs button span{margin-left:6px;color:#bda16f;font-size:10px}
+.chronicles-card,.chronicles-archive{padding:28px 32px;background:linear-gradient(145deg,#262721,#171a1b 60%,#111518);border:1px solid #74664e;box-shadow:0 18px 45px #0008;clip-path:polygon(1.5% 0,98.5% 1%,100% 5%,99% 95%,96.5% 100%,3% 99%,0 95%,1% 5%)}
+.chronicles-card-top,.chronicles-archive-head{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.chronicles-card-top h2,.chronicles-archive-head h2{margin:7px 0 0;font:24px Georgia,serif;color:#eee8dc}
+.chronicles-difficulty{padding:7px 12px;border:1px solid #9c8157;color:#d9bd8e;font-size:10px;letter-spacing:.08em}
+.chronicles-question-count{margin-top:28px;color:#a88d61;font-size:9px;font-weight:800;letter-spacing:.16em}
+.chronicles-question{max-width:850px;margin:12px 0 22px;font:500 clamp(21px,3vw,30px)/1.35 Georgia,serif;color:#f0ece4}
+.chronicles-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chronicles-options button{display:flex;align-items:center;gap:13px;min-height:64px;padding:12px 15px;border:1px solid #55564e;background:linear-gradient(110deg,#252722,#191d1e);color:#d8d7d0;text-align:left;font-size:13px;transition:border-color .15s,background .15s}
+.chronicles-options button:hover:not(:disabled){border-color:#c4a16b;background:linear-gradient(110deg,#393326,#202322)}
+.chronicles-options button>span{flex:0 0 27px;display:grid;place-items:center;width:27px;height:27px;border:1px solid #7f7158;color:#c9a66c;font:14px Georgia,serif}
+.chronicles-options button>b{margin-left:auto;color:#9bd0a9;font-size:19px}
+.chronicles-options button.correct{border-color:#5d9d76;background:#1e392d}
+.chronicles-options button.incorrect{border-color:#a85d57;background:#3a2524}
+.chronicles-options button.dimmed{opacity:.5}
+.chronicles-feedback{margin-top:18px;padding:17px 19px;border-left:3px solid #a67f4c;background:#111719}
+.chronicles-feedback.is-correct{border-color:#69a87e}.chronicles-feedback.is-wrong{border-color:#bd756b}
+.chronicles-feedback>b{color:#e2c99d;font-size:13px}
+.chronicles-feedback p{margin:8px 0 13px;color:#c0c0b8;font-size:13px;line-height:1.6}
+.chronicles-source{display:flex;justify-content:space-between;gap:12px;padding-top:11px;border-top:1px solid #ffffff18;color:#9b9a91;font-size:9px;letter-spacing:.1em}
+.chronicles-source a,.chronicles-fact>a{color:#d1b27e;text-decoration:underline;text-underline-offset:3px}
+.chronicles-next{margin-top:15px;padding:11px 17px;border:1px solid #c4a16b;background:linear-gradient(130deg,#c9a16a,#8d693e);color:#171511;font-weight:700;font-size:12px}
+.chronicles-card-foot{display:flex;justify-content:space-between;gap:10px;margin-top:24px;padding-top:13px;border-top:1px solid #ffffff16;color:#898b87;font-size:9px;letter-spacing:.1em}
+.chronicles-archive-head select{max-width:48%;padding:10px;border:1px solid #71634e;background:#171b1c;color:#e0d7c7;font-size:11px}
+.chronicles-fact{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:19px 0;border-bottom:1px solid #ffffff19}
+.chronicles-fact:last-child{border:0}
+.chronicles-fact>div>span{color:#b89b6a;font-size:9px;letter-spacing:.1em}
+.chronicles-fact h3{margin:7px 0;font:17px Georgia,serif;color:#e9e5dc}
+.chronicles-fact p{margin:0 0 9px;color:#aeb0aa;font-size:12px;line-height:1.5}
+.chronicles-fact small{color:#d7c49e;font-size:10px}
+.chronicles-fact>a{grid-column:2;grid-row:2;font-size:9px}
+.fact-unlocked,.fact-locked{align-self:start;font-size:8px;letter-spacing:.1em}.fact-unlocked{color:#8fca9f}.fact-locked{color:#88877f}
+.chronicles-note{margin:16px 4px 0;padding:14px 17px;border-left:2px solid #987c53;background:#ffffff08;color:#999c98;font-size:11px;line-height:1.6}
+.chronicles-note b{color:#d5bd91}
+@media(max-width:700px){.chronicles-page{padding:22px 13px 45px}.chronicles-hero{padding:23px 20px}.chronicles-title-row{align-items:flex-start}.chronicles-title-row h1{font-size:42px}.chronicles-title-row p{font-size:12px;line-height:1.5}.chronicles-xp{min-width:75px;padding:9px}.chronicles-xp strong{font-size:25px}.chronicles-meta{font-size:8px}.chronicles-card,.chronicles-archive{padding:22px 18px}.chronicles-options{grid-template-columns:1fr}.chronicles-options button{min-height:57px}.chronicles-source{flex-direction:column}.chronicles-fact{grid-template-columns:1fr;gap:8px}.chronicles-fact>a{grid-column:1;grid-row:auto}.chronicles-archive-head{align-items:flex-start;flex-direction:column}.chronicles-archive-head select{max-width:100%;width:100%}}
+.home-chronicles-cta{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin-top:16px}
+.home-chronicles-cta .home-primary{margin-top:0}
+.home-chronicles-cta .home-comics-link{background:linear-gradient(180deg,#4a4034,#252522 55%,#1d2021);border-color:#75664f}
