@@ -1,0 +1,366 @@
+{
+  "accepted": 107,
+  "rejected": [
+    {
+      "hero": "Alchemist",
+      "folder": "alchemist_convicts_trophy_loading_screen",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Alchemist",
+      "folder": "alchemist_jungle_chief_loadingscreen",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Alchemist",
+      "folder": "alchemist_minotaur_champion_ls_crimson",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Alchemist",
+      "folder": "alchemist_minotaur_champion_ls_regal",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Anti-Mage",
+      "folder": "anti_mage_dragon_fury_loading_screen",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Broodmother",
+      "folder": "araknarok_broodmother_araknarok_broodmother_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Pudge",
+      "folder": "arlekino_pudge_ls",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Axe",
+      "folder": "axe_blackthorn_loadingscreen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Bloodseeker",
+      "folder": "bloodseeker_relentless_hunter_loading_screen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Pudge",
+      "folder": "bogatyr_pudge_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Centaur Warrunner",
+      "folder": "centaur_relentless_warbringer_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Centaur Warrunner",
+      "folder": "chaos_champion_for_centaur_chaos_champion_loadingscreen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Chen",
+      "folder": "chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Ursa",
+      "folder": "circus_ursa_ls",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Clinkz",
+      "folder": "clinkz_the_faith_of_avengers_ls",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Doom",
+      "folder": "doom_the_fallen_ls",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Alchemist",
+      "folder": "dota_keyart_alchemist_loadingscreen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Slark",
+      "folder": "dota_keyart_slark_loadingscreen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Treant Protector",
+      "folder": "dota_keyart_treant_loadingscreen",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Elder Titan",
+      "folder": "eldertitan_worldforger",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Juggernaut",
+      "folder": "envisioning_juggernaut_loading_screen",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Legion Commander",
+      "folder": "envisioning_legion_commander_loading_screen",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Meepo",
+      "folder": "envisioning_meepo_loading_screen",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Treant Protector",
+      "folder": "envisioning_treant_protector_loading_screen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Weaver",
+      "folder": "envisioning_weaver_loading_screen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Keeper of the Light",
+      "folder": "frostivus2018_kotl_the_northern_wise_ls",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Kunkka",
+      "folder": "frostivus2018_kunkka_icebreaking_ls",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Lich",
+      "folder": "frostivus2018_lich_frozenworlds_ls",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Techies",
+      "folder": "frostivus2018_techies_squad_penguins_ls",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Rubick",
+      "folder": "gambling_mage_rubick_gambling_mage_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Invoker",
+      "folder": "invoker_wings_of_wisdom_loading_screen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Keeper of the Light",
+      "folder": "kotl_arcane_griffin_master_loading_screen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Lich",
+      "folder": "lich_lord_of_permafrost_lord_of_permafrost",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Lich",
+      "folder": "lich_rime_lord_loading_screen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Magnus",
+      "folder": "magnus_defender_matriarch_loading_screen",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Mars",
+      "folder": "mars_unchained_ls",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Medusa",
+      "folder": "medusa_the_goddess_nuwa_ls",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Sven",
+      "folder": "meranth_dragoon_sven_meranth_dragoon_loadingscreen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Monkey King",
+      "folder": "monkey_king_arcana_loadscreen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Beastmaster",
+      "folder": "mpgl_beastmaster_loadingscreen",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Disruptor",
+      "folder": "night_goblin_disruptor_night_goblin_loading_screen",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Omniknight",
+      "folder": "omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Pudge",
+      "folder": "pudge_dapper_disguise_ls",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Pudge",
+      "folder": "pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Pudge",
+      "folder": "pudge_frozen_pig_face_ls",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Queen of Pain",
+      "folder": "queen_of_pain_loadingscreen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Sand King",
+      "folder": "redbull_sandking_loadingscreen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Riki",
+      "folder": "riki_golden_saboteur_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Sand King",
+      "folder": "sandking_jungle_symbiosis_loading_screen",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Shadow Shaman",
+      "folder": "shadow_shaman_horned_ls",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Sven",
+      "folder": "sven_oni_samurai_ls",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Phantom Lancer",
+      "folder": "ti6_keyart_phantom_lancer",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Razor",
+      "folder": "ti6_keyart_razor",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Skywrath Mage",
+      "folder": "ti6_keyart_skywrath_mage",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Ursa",
+      "folder": "ti6_keyart_ursa",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Axe",
+      "folder": "ti8_axe_violent_prisoner_of_war_ls",
+      "reason": "face at zoom 2.0"
+    },
+    {
+      "hero": "Necrophos",
+      "folder": "ti8_necrophos_disaster_of_pestilence_loadingscreen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Oracle",
+      "folder": "ti8_oracle_riven_regalia_loading_screen",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Batrider",
+      "folder": "ti9_cache_batrider_exploerer_magic_jungle_ls",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Huskar",
+      "folder": "ti9_cache_huskar_baptism_of_melting_fire_ls",
+      "reason": "face at zoom 2.8"
+    },
+    {
+      "hero": "Slark",
+      "folder": "ti9_cache_slark_jungle_rule_ls",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Tinker",
+      "folder": "ti_9_cache_tinker_docto_tinker_ls",
+      "reason": "face at zoom 1.27"
+    },
+    {
+      "hero": "Tinker",
+      "folder": "tinker_vagrant_loading_screen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Tiny",
+      "folder": "tiny_astral_order_loading_screen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Ursa",
+      "folder": "ursa_cryogenic_embrace_loadscreen",
+      "reason": "face at zoom 1.72"
+    },
+    {
+      "hero": "Venomancer",
+      "folder": "venomancer_hydra_switch_color_venomancer_gahz_loadingscreen",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Void Spirit",
+      "folder": "void_spirit_ascetic_guardian_loading_screen",
+      "reason": "face at zoom 1.48"
+    },
+    {
+      "hero": "Warlock",
+      "folder": "warlock_tailor_of_burning_puppet_loading_screen",
+      "reason": "face at zoom 2.35"
+    },
+    {
+      "hero": "Windranger",
+      "folder": "windranger_wild_wind_loading",
+      "reason": "face at zoom 1.12"
+    },
+    {
+      "hero": "Zeus",
+      "folder": "zeus_the_olympus_champions_glory_ls",
+      "reason": "face at zoom 1.27"
+    }
+  ],
+  "zooms": [
+    3.4,
+    2.8,
+    2.35,
+    2.0,
+    1.72,
+    1.48,
+    1.27,
+    1.12,
+    1.0
+  ]
+}

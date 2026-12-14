@@ -7,13 +7,13 @@ export function utcDateKey(date: Date): string { return date.toISOString().slice
 function hashSeed(value: string): number { let hash = 2166136261; for (let i=0;i<value.length;i++){hash^=value.charCodeAt(i);hash=Math.imul(hash,16777619)} return hash>>>0 }
 export function getDailyHero(heroes: Hero[], dateKey: string): Hero {
   if (!heroes.length) throw new Error('Hero dataset is empty')
-  const index = hashSeed('dotaguess-classic-v2:'+dateKey) % heroes.length
+  const index = hashSeed('dotaguess-classic-reroll-02:2026-12-13:'+dateKey) % heroes.length
   return heroes[index]
 }
 export function getDailyHeroes(heroes: Hero[], dateKey: string, count = 3): Hero[] {
   if (heroes.length < count) throw new Error('Not enough heroes for daily puzzles')
   const first = getDailyHero(heroes,dateKey)
-  const rest = heroes.filter(hero=>hero.id!==first.id).sort((a,b)=>hashSeed('dotaguess-classic-v3:'+dateKey+':'+a.id)-hashSeed('dotaguess-classic-v3:'+dateKey+':'+b.id)).slice(0,count-1)
+  const rest = heroes.filter(hero=>hero.id!==first.id).sort((a,b)=>hashSeed('dotaguess-classic-reroll-02b:2026-12-13:'+dateKey+':'+a.id)-hashSeed('dotaguess-classic-reroll-02b:2026-12-13:'+dateKey+':'+b.id)).slice(0,count-1)
   return [first,...rest]
 }
 function compareSet(guess: string[], answer: string[]): CellStatus { const matches=guess.filter(x=>answer.includes(x)).length; if(matches===answer.length&&matches===guess.length)return 'correct'; return matches>0?'partial':'incorrect' }
