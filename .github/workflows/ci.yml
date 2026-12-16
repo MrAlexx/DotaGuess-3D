@@ -1,4 +1,4 @@
-﻿name: CI
+name: CI
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify:
-    name: Typecheck, test and build
+    name: Typecheck, tests, automation contract and build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -26,6 +26,8 @@ jobs:
         run: npm ci
       - name: Typecheck
         run: npm run typecheck
+      - name: Validate automation contract
+        run: node scripts/validate-automation.mjs
       - name: Unit tests
         run: npm test
       - name: Production build
