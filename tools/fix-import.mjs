@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='D:/DotaGuess-Workspace/Dota 3.0/src/components/HomePage.tsx';let s=fs.readFileSync(p,'utf8');s=s.replace(/^import \* as THREE from 'three'\r?\n/m,'');fs.writeFileSync(p,s,'utf8');console.log('Removed unused Three import')

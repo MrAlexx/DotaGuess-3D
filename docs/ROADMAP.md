@@ -1,42 +1,51 @@
-# Roadmap
+# DotaGuess 3.0 — Product Roadmap
 
-## Phase 0 — Foundation
-- [x] Isolated project directory and project instructions.
-- [x] Reference analysis and game-rule notes.
-- [x] React + TypeScript + Vite scaffold.
-- [x] OpenCode agents and selected skills installed locally.
-- [x] OpenDota hero constants imported (128 heroes); MIT attribution recorded.
-- [x] Original responsive visual identity and Classic game screen.
-- [x] Deterministic UTC daily puzzle selection and local persistence.
-- [x] Classic comparison engine, keyboard hero search, statistics and result sharing.
-- [x] Unit tests and production build verified.
-- [ ] Complete real-device visual QA and accessibility audit.
+Оновлено: 2026-12-15. Це актуальний план продукту. Старі MVP-документи збережені як історія, але не визначають поточний обсяг платформи.
 
-## Phase 1 — Classic MVP hardening
-- [ ] Verify imported hero dataset against current game patch and pin upstream commit.
-- [ ] Add Ukrainian hero names / localization.
-- [ ] Improve visual feedback and mobile table interaction after hands-on playtesting.
-- [ ] Add archive and practice mode.
-- [ ] Move answer checking to a free serverless endpoint before public launch.
+## Продуктовий напрям
 
-## Phase 2 — Remaining modes
-- [ ] Quote mode with progressive clues and verified content.
-- [ ] Ability mode with progressive image reveal.
-- [ ] Loading Screen mode with progressive crop reveal.
-- [ ] Independent daily puzzle selection per mode.
+DotaGuess — ігровий портал вікторин за всесвітом Dota 2 з напрямом Immersive Premium: темна кінематографічна атмосфера, виразна графіка, Dota-подібні деталі та доречна інтерактивність.
 
-## Phase 3 — Differentiators
-- [ ] Friend challenge links.
-- [ ] Advanced statistics and streak history.
-- [ ] Optional hints and difficulty.
-- [ ] Hero encyclopedia / learn mode.
+**Рішення щодо 3D-мапи:** від концепції 3D-мапи/ігрового поля повністю відмовилися. Не інтегрувати GLB-мапу, не розробляти геометрію мапи та не витрачати час на її текстури. Наявні файли не видаляти без окремого запиту.
 
-## Phase 4 — Release quality
-- [ ] Accessibility and responsive audit.
-- [ ] Performance and SEO audit.
-- [ ] Browser tests at desktop/tablet/mobile sizes.
-- [ ] Static hosting and serverless API decision.
-- [ ] Privacy and attribution pages.
+**Нова головна сторінка:** планується переосмислення головної з використанням 3D-моделей героїв. Це НЕ мапа. Композиція, навігація, сценарії взаємодії та технічна реалізація ще не затверджені. Спочатку спільне планування й погодження концепції; до цього розробку не починати.
 
-## Deferred until approved
-User accounts, online leaderboards, cloud sync, community puzzle submissions, analytics, ads and paid features.
+## Поточний стан продукту
+
+- Ігрові режими Classic, Quotes, Abilities, Loading Screens і Chronicles уже мають реалізації. Їхній статус не означає, що кожен режим пройшов фінальне продуктове полірування та повний release QA.
+- Потайна лавка та галерея 3D-моделей присутні в продукті; потрібна окрема перевірка повноти й якості.
+- Профіль — початкова реалізація. Не завершений і не затверджений як фінальний.
+- Досягнення / Зала слави — є каталог, логіка та початковий інтерфейс. Вкладка не завершена й не затверджена як фінальна.
+- Головна сторінка має наявну 3D-сцену, але її концепцію потрібно перепланувати під новий напрям із 3D-моделями героїв, без мапи.
+
+## Пріоритети
+
+### P0 — Цілісність і можливість стабільного релізу
+1. Перевірити поточну цілісність спільного стану: XP, статистика, прогрес між режимами, локальне збереження та відновлення після перезавантаження.
+2. Перевірити, чи production build досі блокується junction `public/community-map-test`. Оскільки маповий напрям скасовано, спочатку перевірити залежності й призначення junction; не відновлювати відсутню мапову папку автоматично.
+3. Отримати чисті результати typecheck, tests, production build і базового браузерного QA.
+4. Перевірити критичні помилки навігації та запуску режимів.
+
+### P1 — Завершення системи гравця
+1. Завершити «Досягнення / Залу слави» відповідно до затвердженого документа `docs/ACHIEVEMENTS_HALL_OF_FAME_PLAN.md`.
+2. Завершити профіль: рівень/XP, статистика за режимами, аватар, титули, рамки, емблеми, декорації та екіпірування.
+3. Забезпечити узгоджений цикл отримання, збереження й екіпірування нагород між досягненнями та профілем.
+4. Провести наскрізний QA обох вкладок. До проходження критеріїв приймання не позначати їх готовими.
+
+### P2 — Нова головна сторінка з 3D-моделями
+1. Спільно визначити концепцію головної сторінки: роль 3D-моделей, композицію, навігацію, інтерактивність і сценарії користувача.
+2. Оцінити наявні моделі та сцену, продуктивність і обмеження браузера.
+3. Погодити дизайн/прототип і критерії приймання.
+4. Лише після затвердження реалізувати й перевірити нову головну сторінку.
+
+Заборонений напрям: відновлення або інтеграція 3D-мапи. Нова головна — окремий простір/сцена з героями, не карта.
+
+### P3 — Загальне полірування та реліз
+- Візуальна узгодженість усіх режимів і сторінок.
+- Адаптивність desktop/tablet/mobile, доступність і reduced motion.
+- Оптимізація завантаження, 3D-моделей, текстур і пам'яті.
+- SEO, приватність, атрибуція, фінальна перевірка перед публічним релізом.
+
+## Принцип виконання
+
+Робота ведеться великими завершеними блоками. Кожен блок має мати перевірений результат і проходити відповідний QA перед наступним. Не починати нову головну сторінку до спільного погодження концепції. Не видаляти старі активи, резервні копії чи історичні матеріали без прямого запиту користувача.

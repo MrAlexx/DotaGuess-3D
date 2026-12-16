@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "source": "Valve official hero biographies; English wording reviewed and corrected for key questions, machine-translation draft for remaining entries",
+  "generatedAt": "2026-12-15T11:00:23.016Z",
+  "questionCount": 134,
+  "failures": [],
+  "translations": {
+    "jug-01": {
+      "prompt": "What is Juggernaut's real name?",
+      "options": [
+        "Yurnero",
+        "Traxex",
+        "Mogul Khan",
+        "Rylai"
+      ],
+      "explanation": "The official biography begins with the name Yurnero - Juggernaut.",
+      "imageAlt": "Juggernaut in his iconic mask, holding his curved blade."
+    },
+    "lina-01": {
+      "prompt": "How is Lina related to Crystal Maiden?",
+      "options": [
+        "Her mentor",
+        "Her younger sister",
+        "Her cousin",
+        "Her daughter"
+      ],
+      "explanation": "Lina and Rylai (Crystal Maiden) are sisters; Rylai is the younger one.",
+      "imageAlt": "Lina surrounded by the flames of her phoenix form."
+    },
+    "drow-01": {
+      "prompt": "What is a Drow Ranger's birth name?",
+      "options": [
+        "Lyralei",
+        "Rylai",
+        "Traxex",
+        "Aiushtha"
+      ],
+      "explanation": "Her bio clearly states that her given name is Traxex.",
+      "imageAlt": "Drow Ranger in a shadowed forest, bow ready."
+    },
+    "axe-01": {
+      "prompt": "What was Axe called before he declared himself the general of the Crimson Mist and took the title Axe?",
+      "options": [
+        "Yurnero",
+        "Nevermore",
+        "Kardel",
+        "Mogul Khan"
+      ],
+      "explanation": "His biography names him Mogul Khan, originally a humble infantryman in the army of the Red Mist.",
+      "imageAlt": "A battle-hardened warrior in a snowy mountain pass."
+    },
+    "alch-01": {
+      "prompt": "What was Razzil Darkbrew trying to turn into gold?",
+      "options": [
+        "A whole mountain",
+        "Sea",
+        "Ancient Temple",
+        "Royal Crown"
+      ],
+      "explanation": "Razzil announced that he would turn an entire mountain into gold. After two decades of preparation, the experiment ended in disaster.",
+      "imageAlt": "An alchemical champion surrounded by the spoils of a dangerous experiment."
+    },
+    "lyc-01": {
+      "prompt": "What is Lycan’s true name?",
+      "options": [
+        "Mogul Khan",
+        "Mangix",
+        "Razzil",
+        "Banehallow"
+      ],
+      "explanation": "The official biography identifies him as Banehallow, heir to the House of Ambry.",
+      "imageAlt": "A wolf-like warrior hunting through a dark forest."
+    },
+    "brew-01": {
+      "prompt": "What was the Brewmaster's name before he earned his title?",
+      "options": [
+        "Aurel",
+        "Mangix",
+        "Kaldr",
+        "Banehallow"
+      ],
+      "explanation": "The official biography calls him Mangix, the offspring of a mortal mother and a Heavenly father.",
+      "imageAlt": "An ogre traveler in a desert encampment."
+    },
+    "tide-01": {
+      "prompt": "What was Tidehunter's name when he was champion of the Sunken Isles?",
+      "options": [
+        "Leviathan",
+        "Kunkka",
+        "Maelrawn",
+        "Slardar"
+      ],
+      "explanation": "Valve directly refers to Tidehunter as Leviathan and mentions that it was once the champion of the Sunken Isles.",
+      "imageAlt": "A dark underwater trench beneath the surface of the sea."
+    },
+    "am-01": {
+      "prompt": "What was the name of the monastery whose destruction the future Anti-Mage witnessed?",
+      "options": [
+        "The Order of Silence",
+        "Eyrie",
+        "Turstarkurii",
+        "The Blue Heart"
+      ],
+      "explanation": "Anti-Mage’s biography tells of the monks of Turstarkurii and their mountain monastery.",
+      "imageAlt": "A monk and a temple guardian beneath a warm mountain sky."
+    },
+    "ursa-01": {
+      "prompt": "What is the true name of the warrior known as Ursa?",
+      "options": [
+        "Sylla",
+        "Barathrum",
+        "Ulfsaar",
+        "Harbinger"
+      ],
+      "explanation": "His name is Ulfsaar, the fiercest warrior of his tribe and the protector of his homeland and people.",
+      "imageAlt": "A fierce ursine warrior on a winter festival poster."
+    },
+    "shaman-01": {
+      "prompt": "What was the name of the young assistant taken in by a travelling charlatan who later became Shadow Shaman?",
+      "options": [
+        "Zharvakko",
+        "Rhasta",
+        "Leviathan",
+        "Lanaya"
+      ],
+      "explanation": "The official biography says a travelling rogue took in the young Rhasta. His gift later became the foundation of his identity as Shadow Shaman.",
+      "imageAlt": "A mysterious fortune-teller reading signs from an ancient ritual."
+    },
+    "drow-02": {
+      "prompt": "Was Traxex of Drow descent?",
+      "options": [
+        "No, her parents were travelers and she was sheltered by Drow",
+        "Yes, she was born among Drow",
+        "She was adopted by people from the caravan",
+        "She was created by Drow magic"
+      ],
+      "explanation": "Traxex was not Drow herself: her traveling parents were killed in a bandit attack, and the Drow people found and sheltered the girl.",
+      "imageAlt": "A Drow huntress beside a strange forest creature."
+    },
+    "mir-01": {
+      "prompt": "What did Mirana renounce when she devoted her life to Selemene?",
+      "options": [
+        "Her claim to worldly lands and titles",
+        "Her right to command the temple guard",
+        "Her status as a Moon Princess",
+        "Her right to own a bow"
+      ],
+      "explanation": "Mirana was heir to a royal dynasty, but renounced her claim to worldly lands and titles to serve the Moon Goddess.",
+      "imageAlt": "A moonlit princess riding beneath a bright full moon."
+    },
+    "pudge-01": {
+      "prompt": "Where does Pudge work at the beginning of his biography?",
+      "options": [
+        "On the Isle of Masks",
+        "In the Fields of Endless Carnage",
+        "In the Mizrul Desert",
+        "In Turstarkurii"
+      ],
+      "explanation": "Pudge’s biography places him working in the Fields of Endless Carnage, far to the south of Quoidge.",
+      "imageAlt": "A butcher at work in a dark slaughterhouse."
+    },
+    "cm-01": {
+      "prompt": "What realm was Rylai sent to when her ice magic started causing problems?",
+      "options": [
+        "Fields of Eternal Slaughter",
+        "Thousand Lakes",
+        "Mizrul Desert",
+        "Icewrack"
+      ],
+      "explanation": "After Lina was sent south, Rylai was banished to the cold northern edge of the Icewrack.",
+      "imageAlt": "A frost-clad guardian beneath a pale northern sky."
+    },
+    "inv-01": {
+      "prompt": "What trait set the young Invoker apart from most mages of his time?",
+      "options": [
+        "He could only use one spell",
+        "He only cast spells underwater",
+        "He could master at least ten spells",
+        "He didn't need memory for magic"
+      ],
+      "explanation": "The biography describes the Invoker's extraordinary memory: even in his youth, he mastered no less than ten spells, while other mages usually knew much less.",
+      "imageAlt": "A spellcaster manipulating several streams of arcane energy."
+    },
+    "sil-01": {
+      "prompt": "Why was Nortrom considered a failed disciple of the Order of Aeol Drias?",
+      "options": [
+        "He had no voice from birth",
+        "He couldn't read ancient books",
+        "He refused to learn martial arts",
+        "He couldn't cast spells, even though he was trained to become a great magician"
+      ],
+      "explanation": "Nortrom was intended to be the pinnacle of the order's years of training, but was unable to cast a single spell during his training. It was later revealed that his power lies in the ability to stop the magic of others.",
+      "imageAlt": "A silent mage wielding a radiant arcane blade."
+    },
+    "alch-02": {
+      "prompt": "Who became Razzil’s partner after the failed experiment and their escape from prison?",
+      "options": [
+        "An exiled mage from Icewrack",
+        "The ogre who helped him escape",
+        "The Royal Alchemist",
+        "A pirate captain"
+      ],
+      "explanation": "In his cell, Razzil met a fierce ogre. Razzil brewed a potion that helped them escape, and the two decided to work together.",
+      "imageAlt": "An ogre and his unlikely companion traveling together."
+    },
+    "gyro-01": {
+      "prompt": "What did Aurel discover after retiring that inspired him to build the Gyrocopter?",
+      "options": [
+        "A design for a battle golem",
+        "An ancient dragon engine",
+        "A forgotten, unfinished blueprint for an aircraft",
+        "A magic compass"
+      ],
+      "explanation": "A former engineer came across an unfinished diagram for a long-forgotten project: the world’s first manned, non-magical aircraft.",
+      "imageAlt": "A compact flying machine crossing a stormy sky."
+    },
+    "ld-01": {
+      "prompt": "What was the name of the wise druid entrusted with the Seed who became known as the Lone Druid?",
+      "options": [
+        "Nortrom",
+        "Sylla",
+        "Aurel",
+        "Ulfsaar"
+      ],
+      "explanation": "The biography tells the story of Sylla, an elder and seer of the Bear Clan who was entrusted with the Seed.",
+      "imageAlt": "An ancient seed glowing in the heart of a forest."
+    },
+    "slardar-01": {
+      "prompt": "To which people does Slardar belong?",
+      "options": [
+        "The Drow",
+        "The Centaur tribes",
+        "The Bear Clan",
+        "The Slithereen, one of the peoples of the Deep"
+      ],
+      "explanation": "The official biography identifies Slardar as a Slithereen, one of the Deep Ones and a guardian of the sunken cities.",
+      "imageAlt": "An ancient sea creature moving through the drowned depths."
+    },
+    "doom-01": {
+      "prompt": "Why was Lucifer banished from his kingdom?",
+      "options": [
+        "For disobedience — he refused to kneel",
+        "For betraying his army",
+        "For attempting to usurp the throne",
+        "For stealing fire"
+      ],
+      "explanation": "The official biography describes him as a once-favoured general who was cast out for refusing to kneel.",
+      "imageAlt": "A fallen infernal warrior surrounded by fire."
+    },
+    "am-02": {
+      "prompt": "Who was the sole survivor of the Legion of the Dead God’s attack on Turstarkurii?",
+      "options": [
+        "An apprentice of the Legion",
+        "A pilgrim who had not yet been admitted to the monastery",
+        "An accepted monk",
+        "The commander of the monastery’s defenders"
+      ],
+      "explanation": "He had arrived at the monastery as a pilgrim seeking wisdom, but had not yet been accepted into the brotherhood.",
+      "imageAlt": "A masked warrior associated with the Hazhadal magebreaker tradition."
+    },
+    "jug-02": {
+      "prompt": "What happened to the Isle of Masks after Yurnero was banished?",
+      "options": [
+        "It froze over and became part of Icewrack",
+        "It was seized by the Legion of the Dead God",
+        "It was moved to Eyrie",
+        "It vanished beneath the waves through magic"
+      ],
+      "explanation": "The biography says that shortly after Yurnero’s banishment, the island disappeared beneath the waves through the magic of vengeance.",
+      "imageAlt": "A pirate ship sailing across bright open water."
+    },
+    "axe-02": {
+      "prompt": "How many soldiers remained in Axe’s army when he declared himself its new general?",
+      "options": [
+        "None",
+        "Half of the original army",
+        "Seven",
+        "One hundred"
+      ],
+      "explanation": "His army had no soldiers left: some had died in battle, while many others had been killed by Axe himself.",
+      "imageAlt": "A red-armoured warrior charging into battle."
+    },
+    "qop-01": {
+      "prompt": "Who summoned Akasha into the mortal world?",
+      "options": [
+        "The Skywrath Queen",
+        "The Ecclesiast-King of Elze, who sought forbidden pleasures of pain",
+        "The Order of Oyo during a ritual",
+        "Invoker, to teach her magic"
+      ],
+      "explanation": "Her biography says the Ecclesiast-King of Elze ordered demonologists to summon a personal succubus. That ritual brought Akasha into the world.",
+      "imageAlt": "A demonic queen with wings spread against a dark sky."
+    },
+    "brew-02": {
+      "prompt": "What purpose does Brewmaster seek as he travels the world?",
+      "options": [
+        "To create the first golem",
+        "To claim the throne of Slom",
+        "To resolve the ancient spiritual schism between the spirit realm and the material world",
+        "To return to the Sunken Isles"
+      ],
+      "explanation": "His people sent him on a journey to seek enlightenment and an answer that could reunite the spiritual and material planes.",
+      "imageAlt": "A Brewmaster amid a chaotic clash of spirits and warriors."
+    },
+    "lore-a-001": {
+      "prompt": "What was the Legion of the Dead God’s goal when it attacked the Turstarkurii monastery?",
+      "options": [
+        "To replace all local religions with the teachings of its Undying Lord",
+        "To seize the monastery’s gold and valuables",
+        "To punish the monks for refusing to pay tribute",
+        "To destroy all knowledge of magic so no one could use it again"
+      ],
+      "explanation": "The Legion of the Dead God was a crusading force intent on replacing local worship with the teachings of its Undying Lord. The biography says nothing about gold, tribute, or destroying magic; it was the sole surviving youth, later known as Anti-Mage, who vowed to end magic.",
+      "imageAlt": "A monk and a temple guard on the background of a mountain monastery."
+    },
+    "lore-a-004": {
+      "prompt": "How did the young man who would become Batrider escape the giant bat that seized him?",
+      "options": [
+        "He put it to sleep with campfire smoke",
+        "He traded his harvest for his freedom",
+        "He knocked it down with a stone from his slingshot",
+        "He slipped free, climbed onto its back, and hacked at it with his tools"
+      ],
+      "explanation": "The boy was cutting stalks in his family’s field when the bat seized him. He slipped free, climbed onto its back, and hacked at it with the same tools. The sensation of flight during that struggle sparked his lifelong calling.",
+      "imageAlt": "A field with bundles of cut grass at the edge of the jungle"
+    },
+    "lore-a-003": {
+      "prompt": "Whose nightmares gave birth to Bane?",
+      "options": [
+        "The sea goddess, mother of the Gorgons",
+        "Selemene",
+        "Nyctasha",
+        "Verodicia"
+      ],
+      "explanation": "Bane, also known as Atropos, was born from the nightmares of the goddess Nyctasha. He broke free from her sleep and stole a mist-like form for himself. Selemene is the Moon Goddess in Mirana’s and Luna’s biographies; Verodicia is the forest goddess in Nature’s Prophet’s biography; and the sea goddess is Medusa’s mother.",
+      "imageAlt": "Night sky with inky clouds and a thin crescent moon over a rocky wasteland"
+    },
+    "lore-a-002": {
+      "prompt": "During which campaign did Mogul Khan earn fame for his bloody exploits before declaring himself a general?",
+      "options": [
+        "The Slaughter of the Apostates",
+        "The Seven-Year Campaign of the Thousand Lakes",
+        "The campaign to the Isle of Masks",
+        "The War of the Great Borders"
+      ],
+      "explanation": "The biography recounts the seven-year campaign of the Thousand Lakes, during which Axe’s fame grew while the number of his comrades steadily dwindled. The War of the Great Borders belongs to Dark Seer’s story, the Slaughter of the Apostates to the House of Ambry, and the Isle of Masks to Juggernaut’s exile.",
+      "imageAlt": "Hiking tent camp in the dry steppe, without people and flags"
+    },
+    "lore-a-005": {
+      "prompt": "What did the sentient creature, brought in chains before the Last King of Slom, beg for?",
+      "options": [
+        "Freedom",
+        "Gold for its children",
+        "The right to serve the king",
+        "Revenge for its people"
+      ],
+      "explanation": "The creature spoke without moving its lips and asked for only one thing: freedom. The king laughed, ordered it to entertain his court, and when it refused, struck it with the Mad Scepter and sent it to the enclosure.",
+      "imageAlt": "Stone courtyard of the royal palace under a gloomy sky"
+    },
+    "lore-a-006": {
+      "prompt": "What did Zet do to Radiant and Dire to end their conflict?",
+      "options": [
+        "He sealed them inside the heart of a young metal star",
+        "He fused them into a star sphere and hurled it into the darkness surrounding an unremarkable world",
+        "He scattered their fragments across different planes",
+        "He forced them to make their first pact"
+      ],
+      "explanation": "Zet, the third fragment of the primordial mind, gathered all his power, overcame the brothers in a single flash, and fused their warring aspects into a star sphere before hurling it into the darkness. Thus the prison that became the moon was created. The Light broke the first pact, while the heart of a young metal star was the material used to forge Dawnbreaker.",
+      "imageAlt": "A rocky plain under a starry sky, without figures"
+    },
+    "lore-a-007": {
+      "prompt": "Whom does Bloodseeker serve as a hunting Hound?",
+      "options": [
+        "The Legion of the Dead God",
+        "The Order of Oyo",
+        "The Flayed Twins",
+        "Mage-King Sutherex"
+      ],
+      "explanation": "The biography describes Strygwyr as a ritually sanctioned hunter and Hound of the Flayed Twins, who demand oceans of blood. The Legion of the Dead God belongs to Anti-Mage’s story, the Order of Oyo to Brewmaster’s, and Sutherex is the Mage-King from Clinkz’s biography.",
+      "imageAlt": "Stone altars on a high mountain plateau under a dry wind"
+    },
+    "lore-a-008": {
+      "prompt": "What crime was Soruq the Hunter convicted of?",
+      "options": [
+        "Helping the rebels in Haysith",
+        "Hunting heroes for bounty",
+        "Stealing King Goff’s treasures",
+        "Killing the prince’s favourite hell-snake"
+      ],
+      "explanation": "Among Gondar’s exploits, the biography mentions that he ended the career of Soruq the Hunter, who had been convicted of killing the prince’s favourite hell-snake. Gondar, not Soruq, brought back King Goff’s head and sceptre, and the rebel camps in Haysith were also his doing.",
+      "imageAlt": "A narrow path in a dry forest under the evening light"
+    },
+    "lore-a-010": {
+      "prompt": "What did Rigwarl discover about himself when he finally began training in earnest?",
+      "options": [
+        "That his strength depended on alcohol",
+        "That turning his back on a fight was exactly what he needed",
+        "That he could not fight without a weapon",
+        "That his quills only grew at night"
+      ],
+      "explanation": "After a brawl over an unpaid bill, Bristleback finally began training and realised that his quills made his back a weapon. For him, “never turn your back on a fight” was no longer a rule to follow.",
+      "imageAlt": "Empty tavern table with half-finished mugs under a dim lamp"
+    },
+    "lore-a-011": {
+      "prompt": "What finally drove Black Arachnia out of her tunnels and onto the surface?",
+      "options": [
+        "A curse placed on her brood",
+        "The eruption of Mount Pyroteos",
+        "One of her spiderlings was crushed under the foot of a clumsy adventurer",
+        "The Vizier stole her magnetic pyramid"
+      ],
+      "explanation": "Black Arachnia’s patience finally snapped when an outsider crushed one of her spiderlings underfoot. She emerged to destroy any intruders. The Vizier built the pyramid himself, and Mount Pyroteos is an extinct volcano.",
+      "imageAlt": "Cobwebs in a dark stone tunnel, no creatures"
+    },
+    "lore-a-009": {
+      "prompt": "For how many days and nights did Brewmaster compete with the elder master for the title?",
+      "options": [
+        "Nine days and nine nights",
+        "Seven days and seven nights",
+        "Three days and three nights",
+        "Forty days and forty nights"
+      ],
+      "explanation": "For nine days Mangix drank and fought with the elder master. For nine nights they staggered and reeled until the old master finally fell into a drunken sleep. Only then was Mangix named the new Brewmaster.",
+      "imageAlt": "Cups and kegs in the half-dark brew hall"
+    },
+    "lore-a-012": {
+      "prompt": "What did Bradwarden feel after winning the belt of Omexee’s undefeated champion?",
+      "options": [
+        "The desire to rule all centaur clans",
+        "Complete satisfaction with his glory",
+        "Shame over the blood he had spilled",
+        "Emptiness, because a warrior without a challenge is worthless"
+      ],
+      "explanation": "After winning Omexee’s great champion’s belt and finding himself without rivals, Warrunner felt only emptiness. He left the arena to prove that he was the greatest fighter who had ever lived.",
+      "imageAlt": "Sand arena at dawn, empty stands"
+    },
+    "lore-a-015": {
+      "prompt": "What reward did Mage-King Sutherex promise to whoever killed the demon Maraxiform?",
+      "options": [
+        "A ring that halts aging",
+        "The throne of the Hoven Kingdom",
+        "Eternal life",
+        "A portion of the demon’s immortal blood"
+      ],
+      "explanation": "The Mage-King announced an unbreakable spell: whoever killed the demon would be granted eternal life. Clinkz knew nothing of the spell when he went into battle; it took effect at the moment of his death.",
+      "imageAlt": "Black tar pits in the dark forest"
+    },
+    "lore-a-013": {
+      "prompt": "Whom does Chaos Knight tirelessly hunt across all planes?",
+      "options": [
+        "A being known to him only as “the Light”",
+        "God-King Damathryx",
+        "Zet, the Warden of the Moon",
+        "Malruun the Tentacular"
+      ],
+      "explanation": "Chaos Knight is the eldest of the ancient Fundamentals, and he hunts a being he knows only as “the Light,” which once fled the primordial realm in defiance of the first pact. Damathryx belongs to Dark Seer’s story, Zet to Arc Warden’s, and Malruun to the stories of Kunkka and Tidehunter.",
+      "imageAlt": "Cracks in the stone floor of the long-abandoned hall"
+    },
+    "lore-a-016": {
+      "prompt": "According to their biographies, which heroes share Rattletrap’s distant ancestry?",
+      "options": [
+        "Gyrocopter and Alchemist",
+        "Tusk and Bristleback",
+        "Meepo and Batrider",
+        "Sniper and Tinker"
+      ],
+      "explanation": "Rattletrap shares a distant lineage with Sniper and Tinker. Like many of the Keenfolk, he makes up for his small stature with machinery and ingenuity.",
+      "imageAlt": "Watchmaker's workshop with disassembled gears on a machine"
+    },
+    "lore-a-014": {
+      "prompt": "What saved Chen when the knights of the Order of the Scroll had already raised their swords against him?",
+      "options": [
+        "He called the desert Lokuts to his aid",
+        "He knelt and offered his own neck to the blade; the executioner, moved by his courage, stopped",
+        "He fled into the desert while the knights were distracted",
+        "He offered the knights his clan’s gold"
+      ],
+      "explanation": "Defeated, Chen knelt and humbly offered his neck to the sword. Impressed by his courage, the executioner stopped the blow and gave him a choice: die or accept the faith. The Lokuts had already been slain by the knights.",
+      "imageAlt": "Desert caravan route under the harsh sun"
+    },
+    "lore-a-017": {
+      "prompt": "What did the ice wizard who took Rylai as an apprentice do when he deemed her ready to practise on her own?",
+      "options": [
+        "He descended into a glacier to sleep for a thousand years",
+        "He left her in the Mizrul Desert",
+        "He transformed himself into an ice golem",
+        "He returned to the King’s Court in Icewrack"
+      ],
+      "explanation": "After a long period of training, the wizard declared Rylai ready to practise independently and left her in his place. He himself descended into the Blueheart Glacier to sleep for a thousand years.",
+      "imageAlt": "Abandoned stone cell with a narrow window"
+    },
+    "lore-a-020": {
+      "prompt": "What was Valora forged from before she became Dawnbreaker?",
+      "options": [
+        "A fragment of the prison moon",
+        "The bone of an ancient titan",
+        "A tear from the first sun",
+        "The heart of a young metal star"
+      ],
+      "explanation": "Valora was forged from the heart of a young metal star and brought to life by the golden breath of the Children of Light. The prison moon is tied to Arc Warden’s story, while the ancient titans belong to Elder Titan’s.",
+      "imageAlt": "Blacksmith's furnace with red-hot metal and sparks"
+    },
+    "lore-a-018": {
+      "prompt": "Whom did Ish’Kafel serve as a general before he arrived in our world?",
+      "options": [
+        "Mage-King Sutherex",
+        "God-King Damathryx",
+        "The Last King of Slom",
+        "The Empress of the Empire"
+      ],
+      "explanation": "Ish’Kafel was a great general of his people and a devoted protector of God-King Damathryx. The Last King of Slom belongs to the stories of Beastmaster and Lycan, the Empress to Kez’s biography, and Sutherex to Clinkz’s.",
+      "imageAlt": "Black stone wall, assembled without mortar"
+    },
+    "lore-a-019": {
+      "prompt": "Who accompanies Dark Willow on her travels after she flees her family estate?",
+      "options": [
+        "Her faerie brother",
+        "A wolf from Tomo’kan",
+        "Her wisp, Jex",
+        "A servant from House Revel"
+      ],
+      "explanation": "Mireska burned down her family estate and set off as a wandering trickster with her wisp, Jex. Her biography mentions no brother, wolf, or servant.",
+      "imageAlt": "The burning of the estate and the abandoned stone gate"
+    },
+    "lore-a-024": {
+      "prompt": "What distinguishes Lucifer from other living beings, according to his biography?",
+      "options": [
+        "He's the only one who can die and come back",
+        "He's the only one who remembers the first light",
+        "He is the only one untouched by magic",
+        "He is the only one who moves freely between the seven dark realms"
+      ],
+      "explanation": "The biography calls Lucifer the only living being able to move freely between the seven dark realms, and adds that he carries his own hell with him. There is no mention of the memory of the first light, invulnerability to magic or returning from the dead.",
+      "imageAlt": "Burnt desert with a crater under an ashen sky"
+    },
+    "lore-a-023": {
+      "prompt": "What has the Disruptor adapted to summon thunder at will?",
+      "options": [
+        "Bone Staff of the Hungry",
+        "Magnetic Stone from Vizier's Tower",
+        "Coil of old design",
+        "Crystal Shard from Nothle Realm"
+      ],
+      "explanation": "The Disruptor found a coil of ancient design in the ancestral ruins and adapted it to control the electrical difference and summon the thunder. Notl's crystals belong to the Dazzle and Huskar stories, and the magnetic tower belongs to the Broodmother.",
+      "imageAlt": "Stone ruins of a library with collapsed shelves"
+    },
+    "lore-a-022": {
+      "prompt": "What prophecy does Krobelus seek to fulfill above all else?",
+      "options": [
+        "That death will finally reveal all its secrets to her",
+        "That the Death Prophet will one day never return from the dead",
+        "That she will bring all the dead back to life",
+        "That she will find a client worthy of her gift"
+      ],
+      "explanation": "Time and time again, death has spewed Krobelus back to life, and this has become her torment: she longs for the one prophecy that eludes her—that the Death Prophet will never return. There is no husband, resurrection of all the dead and new clients in the biography.",
+      "imageAlt": "Melted candle and bones on fortune teller's table"
+    },
+    "lore-a-021": {
+      "prompt": "Why did the elders of the Dezun order deny Dazzle the shadow rite in the first place?",
+      "options": [
+        "He was the youngest to ask for this rite",
+        "He did not belong to any tribe",
+        "He did not study the sacred texts",
+        "He already went through this rite before"
+      ],
+      "explanation": "Dazzle was the youngest in his tribe to ask permission for the Shadow Rite, and the elders refused precisely because of his age. In the end, they gave in, feeling something special about him.",
+      "imageAlt": "Ritual hearth at night, without people"
+    },
+    "lore-a-025": {
+      "prompt": "What did the old and haggard dragon Slyrak ask for when the knight Davion was about to leave and leave him to die?",
+      "options": [
+        "About death in battle, worthy of him",
+        "About medicines for scale rot",
+        "About the last trip to the sea",
+        "About Davion taking his treasure"
+      ],
+      "explanation": "Seeing that it would be no honor to slay the old dragon, Davion wanted to leave, but Slyrak mentally begged him to die in battle. Davion agreed, and this act of kindness marked the beginning of their bond.",
+      "imageAlt": "Rocky Pass at Dusk"
+    },
+    "lore-a-026": {
+      "prompt": "What was carved from the sacred vein of jade and buried at the head of the stone burial army?",
+      "options": [
+        "Figure of the first blacksmith",
+        "Likeness of Grand General Kaolin",
+        "Heavenly Father Statue",
+        "The face of the goddess Selene"
+      ],
+      "explanation": "An effigy of the great general Kaolin was carved from rare jade and buried at the head of a ten thousand stone army. The power of the Earth itself flowed in the vein, and later it broke out into the world.",
+      "imageAlt": "Narrow vein of greenstone in gray rock"
+    },
+    "lore-a-027": {
+      "prompt": "Why, according to biography, does our world look like an island of the abandoned?",
+      "options": [
+        "Because the world was torn from the first sun during the retreat of Kiper",
+        "Because the world was created as a prison for Radiant and Dir",
+        "Because the Elder Titan destroyed the irreparable and fell into his own broken world, where the debris seeped",
+        "Because the world was built on the back of a slain titan"
+      ],
+      "explanation": "The Elder Titan, forging the mountain creations, broke what could not be mended and fell into his own broken world himself. Other lost fragments of the early universe seeped in there - that is why our world resembles the island of those who survived the accident.",
+      "imageAlt": "Cracks in a stone slab through which moss grows"
+    },
+    "lore-a-028": {
+      "prompt": "Who lit Xin's funeral pyre and revived his likeness?",
+      "options": [
+        "Order of Oyo during the",
+        "holiday\nBlacksmiths of Mount Joerlak",
+        "His last students",
+        "Blazing Celestial — the inquisitive aspect of fire"
+      ],
+      "explanation": "Xin, a warrior-poet, taught the students the Bonds of the Wary Flame until he was defeated and killed by his rival. Centuries later, the Flame Celestial, a curious aspect of fire, descended on the Fortress of Flashes and reignited the ashes of its hearth.",
+      "imageAlt": "Empty fortress training halls covered with leaves"
+    },
+    "lore-a-029": {
+      "prompt": "What does Aiushtha do with the stories of the little forest creatures?",
+      "options": [
+        "Carries them from the forest to the world, believing that her sincere joy is also magic",
+        "Keeps them to himself and doesn't tell anyone",
+        "Uses them to lure travelers",
+        "Only passes them on to other forest spirits"
+      ],
+      "explanation": "Aiushtha listens to those who have no other listeners and carries their stories from the forest to the world. She believes that her own good fun is a kind of charm that can bring a green future closer.",
+      "imageAlt": "Young shoot in the forest floor under soft light"
+    },
+    "lore-a-032": {
+      "prompt": "Where did Hoodwink grow up after the forests around Crimvol began to be cut down?",
+      "options": [
+        "In the Mizrul Desert",
+        "In the Ice of Aisrak",
+        "In the Wailing Mountains",
+        "In the Misty Woods of Tomo'kan"
+      ],
+      "explanation": "Fleeing the black powder and steel of Crimvol, Hoodwink found herself in the north and grew up among the dangerous misty forests of Tomo'kan. The Wailing Mountains are the territory of the Oyo Order, Mizrul is the Lina Desert, and Aysrak is the Crystal Maiden's exile.",
+      "imageAlt": "Misty forest with a narrow path between trunks"
+    },
+    "lore-a-030": {
+      "prompt": "Where does Darkterror come from?",
+      "options": [
+        "From Riftshadow",
+        "From the Timeless Clazurem",
+        "From the Earth beyond the wall",
+        "From the Notl Realm"
+      ],
+      "explanation": "The biography calls Darkterror a visitor from Clazurem, a realm beyond time. The Land Beyond the Wall is Dark Seer's homeland, the Notl Realm is associated with Dazzle and Huskar, and the Riftshadow is the ruins where Meepo lives.",
+      "imageAlt": "Star void without landmarks and without figures"
+    },
+    "lore-a-031": {
+      "prompt": "How did the new guardian of Ashkavor escape from the ink taint?",
+      "options": [
+        "Drank the ink to the last drop",
+        "Cut ties with his people",
+        "Directed a stream of ink into a soul nexus that worked both ways",
+        "Burned the runestone along with the brush"
+      ],
+      "explanation": "When the filth had almost swallowed him, the guardian understood: the connection with the Ashkavoru people, intended only for protection, flows in both directions. He channeled the ink into the nexus itself, and it transferred to his men, turning them into inky shadows.",
+      "imageAlt": "Brushes, inkwells and a runestone in the temple courtyard"
+    },
+    "lore-a-033": {
+      "prompt": "Why is Huskar mad at Dazzle for saving his life?",
+      "options": [
+        "Dazzle robbed him of his place among the gods and his own sacred sacrifice",
+        "Dazzle kicked him out of his home",
+        "Dazzle took his power",
+        "Dazzle refused to teach him the Shadow Rite"
+      ],
+      "explanation": "Dazzle saved Huskar's spirit from eternity in the Notl Realm, but in doing so deprived him of his place among the gods and his own sacred sacrifice. That is why the new gift became a source of anger for Huskar, not gratitude.",
+      "imageAlt": "Empty stone hall with tall columns"
+    },
+    "lore-a-035": {
+      "prompt": "What is Io, according to its biography?",
+      "options": [
+        "A timeless echo from the cold primordial void",
+        "A fragment of the original mind, divided into many parts",
+        "The sum of all the forces of attraction and repulsion that hold existence together",
+        "The first star that died out and became a black hole"
+      ],
+      "explanation": "Io is the fundamental that embodies the sum of all the forces of attraction and repulsion in the material field, the charge that stitches existence together. The black hole is one of the Enigma legends, the timeless echo is Kaldr, and the split primordial mind is Zet.",
+      "imageAlt": "Faint glow in the dark, like a distant nebula"
+    },
+    "lore-a-034": {
+      "prompt": "What is the Sempiternal Cantrap that Invoker knew but found unnecessary?",
+      "options": [
+        "A spell that stops time around a mage",
+        "A Longevity Charm so powerful that its original creators are still alive today",
+        "Memory Erasing Spell",
+        "Interplanetary Spell"
+      ],
+      "explanation": "The Sempiternal Cantrap is a longevity spell so powerful that those who cast it in the early days of the world are still alive. The Invoker studied it, but found it unnecessary and discarded it from memory to make room for more practical spells.",
+      "imageAlt": "Dusty Scroll with Unknown Writings on Stone Table"
+    },
+    "lore-a-036": {
+      "prompt": "What was unusual about how Jakiro was born?",
+      "options": [
+        "It was created by dragons from the ashes of the volcano",
+        "He was born from two different dragon mothers",
+        "It hatched from a clutch where all the eggs were twins",
+        "He hatched from a single egg, combining the power of ice and fire"
+      ],
+      "explanation": "Pyrex clutches always have two babies, and they try to kill each other while still in the nest. Jakiro, due to the randomness of nature, hatched from a single egg and combined the entire range of abilities of his species - both ice and fire.",
+      "imageAlt": "Charred rock next to an icy stream"
+    },
+    "lore-a-037": {
+      "prompt": "Under what guise does Ezalor hide his original essence?",
+      "options": [
+        "An old man on a pale horse barely holding on to the saddle",
+        "Traveling Blind Singer",
+        "Crystal Staff Youth",
+        "Faceless Stone Guardian"
+      ],
+      "explanation": "Ezalor has escaped from the plane of the Fundamentals and now travels through all planes at once, carrying his gift at the end of a shining staff. His majestic truth is hidden under the appearance of a slightly dim-witted old man who can barely hold on to the saddle.",
+      "imageAlt": "Dust on dirt road through morning light"
+    },
+    "lore-a-039": {
+      "prompt": "Which squad was close enough to answer the call for help when Stonewall was attacked?",
+      "options": [
+        "Strider Squad",
+        "Army of the Red Mist",
+        "Bronze Legion",
+        "Knights of the Scroll"
+      ],
+      "explanation": "Of the entire military force of Stonehall, only the Bronze Legion under Tresdin was close enough to answer the call. The Crimson Mist Army belongs to Ax's story, and the Knights of the Scroll Order to Chen's biography.",
+      "imageAlt": "City gate in flames, shot from a bird's eye view"
+    },
+    "lore-a-038": {
+      "prompt": "According to Kunkka's biography, who summoned Malraun the Tentacle?",
+      "options": [
+        "Cladd's Suicide Mages",
+        "Tidehunter",
+        "Cataract Demons",
+        "Kunkka himself through the ancestral rite"
+      ],
+      "explanation": "The suicidal mages only summoned the ancestors, the Cataract demons came by themselves, and Malraun rose from the depths during the battle. Kunkka's bio adds that even the Tidehunter who summoned Malraun doesn't know for sure what happened in that storm.",
+      "imageAlt": "Broken ship's keel at the bottom of the shoal"
+    },
+    "lore-a-040": {
+      "prompt": "What changed the philosopher Leshrac forever?",
+      "options": [
+        "Encounter with the Primal Mind in the Void",
+        "Curse of the Dezun Order",
+        "Voice of the Dead God in the Mountains",
+        "Terrible secrets revealed to him by the chronoptic crystals"
+      ],
+      "explanation": "Leshrac was a great philosopher who searched for the meaning of existence and explored nature with the help of chronoptic crystals. The terrible secrets they discovered changed him forever: now he sees only the evil truth of reality.",
+      "imageAlt": "A dusty library with scattered scrolls"
+    },
+    "lore-a-041": {
+      "prompt": "What stopped Etrain from falling into the Black Abyss, which was believed to be bottomless?",
+      "options": [
+        "A rock ledge caught him about a year after the fall",
+        "Magic water stopped the fall and froze it",
+        "He was picked up by the spirit that guarded the hollow",
+        "It was pulled out by loyal subjects even before the bottom"
+      ],
+      "explanation": "The Black Hollow was only thought to be bottomless: Etrain fell for about a year until he was caught by a ledge of rock. There he lay dead, but incorruptible, until the geomancer Angel found him and performed a rite of resurrection.",
+      "imageAlt": "Rusty chains hanging in the dark"
+    },
+    "lore-a-042": {
+      "prompt": "Why did the Free Council curse N'aix with a long life?",
+      "options": [
+        "So that he remembers his past life",
+        "To make his life sentence for theft as painful as possible",
+        "For him to guard the dungeons of Devark",
+        "To serve as a vessel for mages"
+      ],
+      "explanation": "N'aix was a thief who was cursed with longevity by the Free Council precisely so that his life sentence for theft and fraud would be as severe as possible. The shackles eventually rusted along with his mind, and he no longer remembered his past life.",
+      "imageAlt": "Rusty shackles on wet stone wall"
+    },
+    "lore-a-044": {
+      "prompt": "What did Lion take from the demon he caught and killed in Hell?",
+      "options": [
+        "His heart",
+        "His book will be spelled",
+        "His Horns",
+        "His Demon Hand"
+      ],
+      "explanation": "The demon betrayed Lion and made better deals with his enemies, so the enraged mage followed him into hell, tore him apart and took his demonic hand. This demonoplasty turned Lion into something unrecognizable.",
+      "imageAlt": "Empty throne in dilapidated stone hall"
+    },
+    "lore-a-043": {
+      "prompt": "Where did they send Lina when her parents decided to separate the sisters?",
+      "options": [
+        "North to Aysrak",
+        "To the Island of Masks",
+        "To the south, to the aunt in the Mizrul desert",
+        "To the court of the king in Slom"
+      ],
+      "explanation": "The parents lost one house after another - sometimes to fire, sometimes to ice - and decided that life would be easier if the sisters were separate. The elder Lina was sent far south to her long-suffering aunt in the scorching desert of Mizrul, and Rylai was sent to Aysrak.",
+      "imageAlt": "Stone threshold of a house with traces of fire"
+    },
+    "lore-a-045": {
+      "prompt": "Who was Luna before she became a Moon Rider?",
+      "options": [
+        "Ruthless leader of the Devastation of the Plains",
+        "Mercenary from Haysith",
+        "Princess of the Moon Throne",
+        "By the priestess of the temple of Selemena"
+      ],
+      "explanation": "Before meeting Selemena, she was the Desolation of the Plains, a ruthless leader of men and beasts who spread terror. Starving and abandoned by the army, she passed the trials of the Dark Moon without realizing it and chose to serve the goddess.",
+      "imageAlt": "Night sky with full moon over rocky hill"
+    },
+    "lore-a-046": {
+      "prompt": "What did Magnus vow to do before rejoining his kind?",
+      "options": [
+        "Take revenge on the hunters who stood at the blockade",
+        "Find the culprits behind Joerlak's eruption and watch them die on his corner",
+        "Return the stolen horn of your Matriarchy",
+        "Give your horn to master blacksmiths"
+      ],
+      "explanation": "The biography destroys both rumors about the death of Magnus: he did not die and did not simply return to the family. He vowed to join his own only after finding the culprits behind Joerlak's eruption and watching them die at his corner.",
+      "imageAlt": "Rocky plain with dried grass under the wind"
+    },
+    "lore-a-048": {
+      "prompt": "What new goal did Mars choose for himself when war for war's sake ceased to satisfy him?",
+      "options": [
+        "Find the first light and destroy it",
+        "Return to your father's court and become his heir",
+        "Give your power to mortal warriors",
+        "Burn the pantheon of the old age and build a just empire on the ashes"
+      ],
+      "explanation": "For years, Mars fought just like his father until he began to question why he was lifting the spear. He found the answer in burning the pantheon of the old age and building a new, just empire on the ashes of his relatives.",
+      "imageAlt": "Ruined Marble Temple on Hill"
+    },
+    "lore-a-047": {
+      "prompt": "With whom does Marci travel most of the time?",
+      "options": [
+        "Daviona",
+        "Echoes",
+        "Princess Mirana",
+        "Keeper of Light"
+      ],
+      "explanation": "The biography says that Marci mostly travels in the company of Princess Mirana, and the roots of their friendship are shrouded in a secret that neither of them would reveal. The origin of Marci is known to few.",
+      "imageAlt": "Stone bridge over a mountain river"
+    },
+    "lore-a-049": {
+      "prompt": "What did Medusa give in exchange for the power given to her by the mother goddess?",
+      "options": [
+        "Your legendary beauty",
+        "Your immortality",
+        "His sisters",
+        "Your vision"
+      ],
+      "explanation": "Medusa was the youngest and most beautiful of the three Gorgon sisters, but mortal. When the invaders neglected her precisely because of her mortality, she begged the mother-goddess for strength - and she allowed to exchange her legendary beauty for the likeness of terrible power.",
+      "imageAlt": "Seashore with black rocks under a gray sky"
+    },
+    "lore-a-053": {
+      "prompt": "During which war did Morphling appear in our world?",
+      "options": [
+        "Vloy's Ancient War",
+        "Thousand Mountain Lakes Campaign",
+        "Wars for the Nemesian Stones",
+        "Wars of the Great Borders"
+      ],
+      "explanation": "The ice comet in which the Morphling slept fell on the eve of the ancient War of Vloy, and both armies took its fall as an omen. Melting, he took the form of the first general to step into the water and killed him.",
+      "imageAlt": "Melting ice in a puddle on the river bank"
+    },
+    "lore-a-050": {
+      "prompt": "Where does Meepo live, look for food and ancient carvings?",
+      "options": [
+        "In the forests of Tomo'kan",
+        "In the Riftshadow Ruins",
+        "In Khazhdal Desert",
+        "In the tunnels under Mount Piroteos"
+      ],
+      "explanation": "Meepo says that he lives in the ruins of Riftshadow, where it is not easy to find food, and among the ruins there are old carvings and crystals that can be sold profitably. The Piroteos tunnels are owned by Broodmother, Tomo'kan by Hoodwink, and Khajdal Desert by Chen.",
+      "imageAlt": "Mossy stone with a carved pattern"
+    },
+    "lore-a-051": {
+      "prompt": "What does Mirana guard in the Sacred Silverleaf Forests?",
+      "options": [
+        "Entrance to Notl Kingdom",
+        "Lunar Throne",
+        "Sacred Shining Lotus",
+        "Fountain of Eternal Youth"
+      ],
+      "explanation": "As Princess of the Moon, Mirana patrols the Silverleaf Forests and seeks out those who would dare to steal the sacred radiant lotus from the silvery waters of the goddess' sanctuary. The Lunar Throne is a title she has given up, and the Realm of Notl belongs to other stories.",
+      "imageAlt": "Silver lake at night without flowers and figures"
+    },
+    "lore-a-052": {
+      "prompt": "How many years did the Monkey King spend under the stone mountain?",
+      "options": [
+        "100 years",
+        "1000 years",
+        "77 years old",
+        "500 years"
+      ],
+      "explanation": "For five hundred years, the mountain pressed on him, leaving only his head free, whose face was already covered with moss and grass. Most thought he was long dead, but Sun Wukong waited for the gods to offer him redemption.",
+      "imageAlt": "A rock overgrown with moss in the middle of a wild forest"
+    },
+    "lore-b-002": {
+      "prompt": "What did the goddess Verodicia do with the last seed before she died?",
+      "options": [
+        "Gave it to the first druid",
+        "I threw it into the sea",
+        "Buried it at the edge of the forest",
+        "She spoke a word to him and swallowed"
+      ],
+      "explanation": "The goddess of the forests found the last seed in the bag, which she missed during sowing, spoke a single word to it and swallowed it, falling. Nature's Prophet rose from it on the vernal equinox.",
+      "imageAlt": "Spring forest at dawn, sprouts through fallen leaves."
+    },
+    "lore-b-003": {
+      "prompt": "What was Rotundiere doing in Rumusk Cathedral while other monks were saving the sick?",
+      "options": [
+        "Extorted their estates from dying nobles",
+        "Prepared a mutiny against the order",
+        "Healed plagues in dungeon",
+        "Copied the holy books"
+      ],
+      "explanation": "The newly minted cardinal secluded himself in Rumusk Cathedral and persuaded dying noblemen to sign over his earthly possessions to him in exchange for spiritual promises. Later, this attracted the attention of the order.",
+      "imageAlt": "A gloomy stone cathedral in the fog, without people."
+    },
+    "lore-a-054": {
+      "prompt": "What were the names of the two ethereal pistols that Death gave Muerta?",
+      "options": [
+        "Providence and Punishment",
+        "Mercy and Grace",
+        "Judgment and Retribution",
+        "Shadow and Flame"
+      ],
+      "explanation": "Death was so struck by the woman's hatred that she refused to die that he gave her two ethereal pistols—Mercy and Grace—and made her his second patron. Since then, Muerta has been hunting souls whose time has run out.",
+      "imageAlt": "Fresh graves in the cemetery under light rain"
+    },
+    "lore-b-001": {
+      "prompt": "What disappeared from the treasury after the Battle of Crai, causing Naga Siren to be banished from Slytherin Keep?",
+      "options": [
+        "Seal of the guard commander",
+        "Silver Spear",
+        "Jewel Cup",
+        "Pearl Chest"
+      ],
+      "explanation": "When the bodies were removed from the flooded halls, one precious cup was missing from the treasury. The death of the guard did not matter - the only thing that mattered was that the treasure was taken, so the Slitis were banished and condemned to search for the stolen goods.",
+      "imageAlt": "Underwater coral reef at dusk, shoals of small fish, no figures or objects."
+    },
+    "lore-b-006": {
+      "prompt": "What did Purist Thunderrath see in the deepest chamber beneath Emaurakus?",
+      "options": [
+        "An empty altar with nothing inside",
+        "Abstract Embodiment of Wisdom",
+        "A Carved Relic That Had to Be Believed",
+        "An ancient being who, according to her, created the mineral shell of the planet"
+      ],
+      "explanation": "What awaited the \"holy of saints\" was not an abstraction or a carved object, but the ancient being itself (the old one), which, according to her, formed the mineral shell of the planet as protection from the horrors of the cosmos.",
+      "imageAlt": "A deep cave with stairs leading down in dim light."
+    },
+    "lore-b-007": {
+      "prompt": "Where did the rulers of the Great Throne of Tsimurri get their oracles for centuries?",
+      "options": [
+        "From the Ivory Hatchery in the Zealot Ridge",
+        "From the Thorn Nest on the Skyrath Spire",
+        "From the Ultimir Archives",
+        "From the Wastes of Khazkhadal"
+      ],
+      "explanation": "For centuries, oracles were brought exclusively from the Ivory Incubator high in the hollow peaks of the Zealot Ridge: an advance payment was made for the embryo, and the rest for the delivered trained prophet.",
+      "imageAlt": "Snow-capped mountain peaks above the clouds."
+    },
+    "lore-b-005": {
+      "prompt": "Why is every two-horned ogre traditionally called Aggron Stonebreak?",
+      "options": [
+        "This is the title of the leader of all ogre tribes",
+        "This is the name of the first victim of ogre raids",
+        "This is the name of the first and possibly the only wise ogre of their kind",
+        "This is the name of the god who gave ogres luck"
+      ],
+      "explanation": "The two-horned Ogre Magi immediately receive the traditional name of Aggron Stonebreak, the name of the first and perhaps only wise ogre in the history of their kind.",
+      "imageAlt": "Rocky hills and boulders under a gray sky."
+    },
+    "lore-b-004": {
+      "prompt": "According to the biography, what happened to the creatures of the night at the dawn of the First Day?",
+      "options": [
+        "Everyone hid underground",
+        "All but one died",
+        "They turned into humans",
+        "They went blind and scattered"
+      ],
+      "explanation": "Legend has it that at the dawn of the First Day all the creatures of the night died—all but one. This sole survivor was Balanar, the Night Hunter.",
+      "imageAlt": "The dawn sky above the dark forest, without creatures."
+    },
+    "lore-b-008": {
+      "prompt": "What made Harbinger leave his eternal post at the edge of the Void?",
+      "options": [
+        "Revenge for the fallen squad",
+        "The rumble of the Ancients and the sense of a growing threat from within and without",
+        "Search for the missing fellow sentinel",
+        "Order of the Privy Council of Mages"
+      ],
+      "explanation": "The Harbinger was forever peering into the sky beyond the edge of creation, until the clamor of the Ancients and the sense of threat from within and without drove him toward the sun, to the plains of war.",
+      "imageAlt": "Crystalline rocks under a starry sky, without figures."
+    },
+    "lore-b-009": {
+      "prompt": "What rule does this Phantom Assassin break when no one can hear her?",
+      "options": [
+        "Takes orders for money",
+        "Removes the veil in front of the victim",
+        "Whispers own name — Mortred",
+        "Refuses another victim"
+      ],
+      "explanation": "The Sisters of the Veil have no identity other than the order and do not take contracts; but this one alone, when no one is near, whispers the forbidden own name—Mortred.",
+      "imageAlt": "A haze of fog over the stone yard, without people."
+    },
+    "lore-b-011": {
+      "prompt": "Why did the phoenix leave the stars and take an earthly form?",
+      "options": [
+        "Because I saw worlds that need more light than the rays of the fading star",
+        "Because he wanted to take revenge on Kiper",
+        "Because earthly mortals summoned him with a ritual",
+        "Because he was expelled by the older stars"
+      ],
+      "explanation": "The inquisitive descendant of the suns learned that soon the knot of a great war would break out in the worlds, and that this plane needed more influence than the distant rays of a dying star could provide.",
+      "imageAlt": "A desert landscape under a high sun, without creatures."
+    },
+    "lore-b-010": {
+      "prompt": "What happened to the wizard Vorn when Azwraith speared him?",
+      "options": [
+        "He turned to stone",
+        "He escaped through the portal",
+        "He gave Azwraith his power voluntarily",
+        "It exploded with countless shards of light that spawned phantoms"
+      ],
+      "explanation": "Vorn didn't just die, he exploded with countless shards of light that pierced the victor with force, and Azwraith found himself in the midst of a crowd of his phantom doppelgangers.",
+      "imageAlt": "Steep rocks above the sea and seagulls, without people."
+    },
+    "lore-b-013": {
+      "prompt": "Why does Puck seem like a child even after many millennia?",
+      "options": [
+        "Because he was cursed to eternal childhood",
+        "Because he is reborn every time",
+        "Because this is the youthful form of a fairy dragon that lives for eons",
+        "Because he only pretends to be a child, but in reality he is an old mage"
+      ],
+      "explanation": "Puck is the youthful form of a faerie dragon, a creature that lives for eons; therefore he will continue to be young when the cities of the present day turn to dust.",
+      "imageAlt": "A forest clearing with a circle of mushrooms at dusk."
+    },
+    "lore-b-012": {
+      "prompt": "What released the Ancient Beast from its trap in Gleipnir?",
+      "options": [
+        "Hunters who accidentally broke the seal",
+        "Continuum Device Unpredictable Powers",
+        "Mistwood Druid Ritual",
+        "Wrath of the Gods for Unbalancing"
+      ],
+      "explanation": "The beast might have remained in Gleipnir forever, had it not been for the unpredictable powers of the Continuum Device, which plucked it from its trap and transported it far from the Mistwood, closer to the inhabited lands.",
+      "imageAlt": "Scorched earth and fallen trunks, without creatures."
+    },
+    "lore-b-014": {
+      "prompt": "What did the thirteen-month-old Pugna do in front of the priests when they showed him the relics of the abbot?",
+      "options": [
+        "Spoken in the language of oblivion",
+        "Made the abbot's wand glow",
+        "Recognized all relics of the abbot",
+        "Burned the other two children with emerald flames and took the relics"
+      ],
+      "explanation": "The other two children only grabbed the relics: the boy stuck the porphyry rod in his nose, the girl swallowed the amulet. Pugna laughed, burned them with jets of emerald flame and took both things with the words \"Mine!\".",
+      "imageAlt": "Ceremonial hall with a stone throne, without people."
+    },
+    "lore-b-015": {
+      "prompt": "Why couldn't Akasha let Ecclesiarch Elsa die?",
+      "options": [
+        "She was bound by a rune to keep him alive",
+        "This was required by the contract with the demonologists",
+        "She truly loved him",
+        "He kept her real name a secret"
+      ],
+      "explanation": "Akasha could bring the king to the brink of death, but the rune obliged her to keep him alive. When he was thrown from the Tower of Summons, she was finally freed from this power.",
+      "imageAlt": "The stone steps of the tower disappearing into the darkness."
+    },
+    "lore-b-016": {
+      "prompt": "By what criteria are souls sorted in the Narrow Labyrinth?",
+      "options": [
+        "By the number of crimes committed",
+        "By their own wits, cunning and tenacity",
+        "By wealth collected during life",
+        "By decision of the Council of the Dead"
+      ],
+      "explanation": "The Narrow Labyrinth is a network of transitions through which the souls of the dead follow their own innate intelligence, cunning and perseverance. Razor only accelerates this choice with blows of searing electricity.",
+      "imageAlt": "Stone labyrinth from a height, without figures."
+    },
+    "lore-b-017": {
+      "prompt": "How did Ricky survive the night his family was killed?",
+      "options": [
+        "He escaped through a secret tunnel under the throne",
+        "He was redeemed by loyal servants",
+        "Used the smoke as cover and cut his way out of the palace",
+        "He was hidden by his older brother"
+      ],
+      "explanation": "Small and inconspicuous, Ricky escaped thanks to the art of invisibility: cloaked in smoke, he cut his way out of the palace, slitting the throats of his enemies one by one.",
+      "imageAlt": "High stone walls at night, without people."
+    },
+    "lore-b-019": {
+      "prompt": "How did Rubik earn the title of Grand Master?",
+      "options": [
+        "Announced that he would kill the Magister, defeated everyone and petitioned the Privy Council",
+        "Won a tournament in Challenge Arena",
+        "Inherited title from fallen teacher",
+        "Bought the title from Insubstantial Eleven"
+      ],
+      "explanation": "The idea of becoming a Master came to Rubik during the seventh attempt on his life. He announced that he would kill the Magister, defeated all who defended him, and petitioned the Insubstantial Eleven for acceptance.",
+      "imageAlt": "The balcony of a high tower above the night city."
+    },
+    "lore-b-018": {
+      "prompt": "What mistake does the Ringmaster think most maestros make?",
+      "options": [
+        "Perform without music",
+        "They charge too much",
+        "Show tricks too fast",
+        "They expect the public to come themselves"
+      ],
+      "explanation": "The ringmaster believes that the maestro is waiting for the audience in vain: it must be found, drawn to him and forced to watch.",
+      "imageAlt": "Red theater curtain and empty chairs."
+    },
+    "lore-b-021": {
+      "prompt": "Who united to destroy the cult that the Shadow Demon nurtured?",
+      "options": [
+        "Slytherin Keep and Deep",
+        "Shadow Shaman and Razor",
+        "Doom and Shadow Fiend (Nevermore)",
+        "Council of Masters and Veil Sisters"
+      ],
+      "explanation": "After learning of the coup and the threat to the Umbrian Pact, Doom and Shadow Fiend (Nevermore) briefly joined forces and destroyed the cult. The Shadow Demon survived only as a tiny, indestructible sliver of shadow, from which he later resumed his plans.",
+      "imageAlt": "Ritual circle on a stone floor, without figures."
+    },
+    "lore-b-020": {
+      "prompt": "Who forged the magic shell that Crixalis wears?",
+      "options": [
+        "Masters of Ultimir",
+        "Gina Kaldin",
+        "Priests of the Shining Wasteland",
+        "Blacksmiths of Asia"
+      ],
+      "explanation": "The Desert of the Shining Waste releases a piece of itself and fills the shell forged by Kaldin's wily genies; in it she appears as Crixalis, \"Soul of the Sand.\"",
+      "imageAlt": "Desert dunes at sunset."
+    },
+    "lore-b-023": {
+      "prompt": "Why can't Dragonus go against the current Skyrite Queen?",
+      "options": [
+        "His magic only serves the Sworn Protector of the Heiress, so he is powerless against the Nest",
+        "His powers are fed from the queen's throne",
+        "He doesn't know who is really to blame for the coup",
+        "He is bound by an oath of silence"
+      ],
+      "explanation": "Dragonus is sworn to protect whoever sits in the Nest of Thorns, and the Skyrath Mage's magic serves only that duty: to act against the Nest would be to lose power.",
+      "imageAlt": "A tower on a rock above the sea, birds in the sky."
+    },
+    "lore-b-022": {
+      "prompt": "Where does Never-More reach for souls?",
+      "options": [
+        "From the underground city of Aziyog",
+        "From the Narrow Labyrinth",
+        "From the Red Rift at the Edge of the World",
+        "From the Abyss, from among the astral rocks"
+      ],
+      "explanation": "No one has ever looked into the Abyss, whence the Never-More stretches like an eel from among the astral rocks; therefore, the destination of the gathered souls remains unknown.",
+      "imageAlt": "Night hill under the starry sky, without figures."
+    },
+    "lore-b-025": {
+      "prompt": "What role did Slark play in the escape of the Dark Reef Dozen?",
+      "options": [
+        "Was the leader of the conspiracy",
+        "Issued plan to security",
+        "Was the unknown thirteenth to take advantage of the commotion",
+        "Died together with ten fugitives"
+      ],
+      "explanation": "A dozen died or fell back, and Slark—the \"unsung thirteenth\"—took advantage of the commotion and slipped away. He is still the only one who successfully escaped from the Dark Reef.",
+      "imageAlt": "Bars under water in dim light."
+    },
+    "lore-b-024": {
+      "prompt": "Why does Slardar climb into the shallows, even though the light hurts him?",
+      "options": [
+        "To get revenge on Admiral Kuntz",
+        "For scouting and hunting thieves from the Sunken Treasure",
+        "To trade pearls with mainland",
+        "To find a mate among merians"
+      ],
+      "explanation": "He ascends into the shallows to scout, to make sure no one is conspiring against the deep, and sometimes to catch up with the few who have taken something from the Sunken Treasure.",
+      "imageAlt": "Underwater ruins with columns in blue light."
+    },
+    "lore-b-026": {
+      "prompt": "What sign caused Kardel Sharpay's village to fall silent after his test shot?",
+      "options": [
+        "The beast did not fall immediately, but after a day",
+        "The shot rang out twice",
+        "The bullet hit the rock above the beast",
+        "The bullet pierced the beast's shining central eye and lodged in its guts"
+      ],
+      "explanation": "Sharpay survived, but when the carcass was collected, the elders saw that the bullet had pierced the shiny central eye and lodged in the guts. This sign opened the prophecy of glory and exile.",
+      "imageAlt": "Rocky slopes in the morning fog."
+    },
+    "lore-b-027": {
+      "prompt": "What happens to Mercurial when she takes physical form?",
+      "options": [
+        "She loses herself, but not her purpose, and regains her identity in battle",
+        "She loses her ability to see",
+        "She loses her memory forever",
+        "She becomes mortal for one day"
+      ],
+      "explanation": "In each physical incarnation, she suffers a loss of self—but not of purpose: in combat, identity crumbles and reassembles, and in the final moments of battle she returns to her eternal form.",
+      "imageAlt": "An empty battlefield under cold light, without figures."
+    },
+    "lore-b-028": {
+      "prompt": "What does Baratrum's nose ring mean?",
+      "options": [
+        "Award for victory over an opponent",
+        "A reminder that he serves the secret lord",
+        "Sign of belonging to the Council of Elementals",
+        "Wedding ring given by mortal wife"
+      ],
+      "explanation": "Barathrum has assembled his physical likeness from the features of a bull and a monkey, and wears a nose ring as a reminder that he serves a secret master and that this world is but a shadow of the real one.",
+      "imageAlt": "A stormy plain with tall grass."
+    },
+    "lore-b-029": {
+      "prompt": "How did Thunderkeg and Raijin Sky Spirit end up in the same body?",
+      "options": [
+        "The spirit himself entered the body to punish the mortal",
+        "The priests drained their souls during the rain ritual",
+        "The mortal cast a suicide spell and locked the spirit in the cage of his own body",
+        "They made a deal at the elemental council"
+      ],
+      "explanation": "An enraged Raijin ravaged the land, and Thunderkeg, with no other choice, cast a suicidal spell that fused their fates: he locked the celestial spirit in a cage of his own body.",
+      "imageAlt": "Storm clouds over the plain."
+    },
+    "lore-b-030": {
+      "prompt": "What did Sven do on the day that was supposed to be the day of his oath to the Knights of the Watch?",
+      "options": [
+        "Gave father's sword to elders",
+        "Took the oath and became a knight of the order",
+        "Killed the master of the order and escaped",
+        "Took Rogue Sword, smashed Sacred Helmet and burned Codex"
+      ],
+      "explanation": "For thirteen years he studied at his father's school, and on the day that was to be his oath, he took the Rogue's Sword, smashed the Sacred Helmet and burned the Codex in the sacred flame of the Watch.",
+      "imageAlt": "An empty knight's hall with flags, no people."
+    },
+    "lore-b-031": {
+      "prompt": "What device for remote detonation of explosives was invented by a trio of Techies?",
+      "options": [
+        "The button that ignited the buried charge at a distance",
+        "Steam engine for mines",
+        "Barrel with gunpowder on a cart",
+        "Mechanical mine door key"
+      ],
+      "explanation": "Squee, Spleen, and Spoon created a button that triggered a remote device to ignite the wick. During the tests, they stockpiled explosives and caused a disaster that destroyed Dredgers Bight.",
+      "imageAlt": "Abandoned mine with a trolley, without people."
+    },
+    "lore-b-032": {
+      "prompt": "What did Lanaya find by exploring the laws of nature?",
+      "options": [
+        "A way to turn things invisible",
+        "Secret Door Leading to the Most Secret Temple",
+        "Living organism that does not age",
+        "Cave with Abandoned Manuscripts"
+      ],
+      "explanation": "Instead of solving the laws of nature, Lanaya opened a secret door that exists in nature itself - the entrance to the Most Secret Temple, whose inhabitants were already waiting for her.",
+      "imageAlt": "Dusty shelves of scrolls in dim light."
+    },
+    "lore-b-033": {
+      "prompt": "How did Terrorblade escape from Foulfell?",
+      "options": [
+        "He was released due to lack of evidence",
+        "Made a deal with demon overseers",
+        "Conquered his own reflection and destroyed the prison walls",
+        "Bribed the guard of the infernal regions"
+      ],
+      "explanation": "In Foulfell, demons are forever staring into the distorted reflection of their own souls. Terrorblade did not suffer, but became the master of his reflection - and destroyed the fractal walls of the prison.",
+      "imageAlt": "Red rocks under a black sky, without figures."
+    },
+    "lore-b-035": {
+      "prompt": "What was Rizzrak most afraid of when building his suit?",
+      "options": [
+        "Trees that came to life and destroyed Obrysk Bay",
+        "Disease that took neighbors",
+        "The fire that burned down the workshop",
+        "Water that flooded the city"
+      ],
+      "explanation": "The flood was only the beginning: when the city fell, Rizzrak fled from the trees that walked, fought and killed. It was the fear of them that drove him to complete the suit with saws.",
+      "imageAlt": "A workshop with tools on the walls, without people."
+    },
+    "lore-b-034": {
+      "prompt": "Who does Tidehunter consider his old rival?",
+      "options": [
+        "Slardara",
+        "King Ostarion",
+        "Captain Slitis",
+        "Admiral Kunku"
+      ],
+      "explanation": "Leviathan, former champion of the Sunken Isles, is now loyal only to Melravn. He hates Admiral Kunka, who has long been his rival for reasons lost in the deepest gutters.",
+      "imageAlt": "Coastal rocks and surf."
+    },
+    "lore-b-036": {
+      "prompt": "What happened in the Violet Plateau?",
+      "options": [
+        "Flamesol deposits",
+        "were found there for the first time\nThe researchers opened a portal, and a black mist rose from it, covering the area forever",
+        "Underground laboratory exploded",
+        "The magisters sealed all the demons there"
+      ],
+      "explanation": "Bush and his colleagues despised magicians, but they themselves opened a portal to an incomprehensible world. A black mist rose from there and covered the Plateau with eternal darkness, from which sounds of terror can still be heard.",
+      "imageAlt": "An underground laboratory with copper pipes, without people."
+    },
+    "lore-b-037": {
+      "prompt": "What drives Tiny to endless travels around the world?",
+      "options": [
+        "Revenge of the Stone Giants",
+        "The desire to collect all the treasures of the mountains",
+        "Searching for one's origin, parents and one's people",
+        "Order of the Old Goddess of Stone"
+      ],
+      "explanation": "Tiny came to life as a piece of stone and still does not know what he was before. Deep curiosity drives him to search for his origin, parents and people, and along the way he gains weight and grows.",
+      "imageAlt": "Stone quarry with blocks, no creatures."
+    },
+    "lore-b-038": {
+      "prompt": "Why did the Protectors send one of their own to the wide world?",
+      "options": [
+        "To collect seeds to restore the grove",
+        "To find new land to resettle in",
+        "To punish the settlers who cut down the forest",
+        "To monitor changes and detect threats to the sacred land"
+      ],
+      "explanation": "When curiosity overcame caution, it was decided to send one Protector to travel until the glaciers returned, to observe the land and its inhabitants, and learn what unknown dangers threatened the sacred land.",
+      "imageAlt": "Old forest with giant trunks."
+    },
+    "lore-b-039": {
+      "prompt": "Why was Jarakal expelled from his native tribe?",
+      "options": [
+        "He was so grumpy that even the trolls couldn't stand him and claimed the lion's share of the loot",
+        "He killed the leader during the raid",
+        "He refused to fight with his neighbors",
+        "He stole the matriarch's sacred hammer"
+      ],
+      "explanation": "Trolls live on disputes, but even they could not stand Jarakal: after a quarrel where he claimed the lion's share of the loot, he was beaten and banished. The next day he returned with steel weapons and killed them all.",
+      "imageAlt": "Campfire and abandoned things, without people."
+    },
+    "lore-b-040": {
+      "prompt": "Who, according to the biography, did Yumir defeat in a fair fight?",
+      "options": [
+        "Admiral Kunka",
+        "Bristled Bruiser",
+        "King Ostarion",
+        "Frost Brigade Leader"
+      ],
+      "explanation": "Yumir, Tusk, is the only fighter to defeat Bristled Bruiser in a fair fight. It was after that fight in the \"Wolf's Den\" tavern that he was considered the last one standing.",
+      "imageAlt": "A pub with overturned chairs, without people."
+    },
+    "lore-b-041": {
+      "prompt": "What purpose was given to the one who became an Immortal in the belly of the Dead God?",
+      "options": [
+        "Collect the names of the dead in the book",
+        "Lead the legions of the Dead God into the underground cities",
+        "To bear the Bear through the earth and raise the unsleeping dead against the living",
+        "Guard the gate between worlds"
+      ],
+      "explanation": "Destruction was not his destiny: the Dead God demanded war, and in the belly of the great nothingness he was given a new purpose—to carry the Girdle across the earth, to pit the sleeping dead against the living, to rise and fall again.",
+      "imageAlt": "A stone well in a gloomy field, without figures."
+    },
+    "lore-b-042": {
+      "prompt": "Why did Ursa leave his forest?",
+      "options": [
+        "He wanted revenge on the fur hunters",
+        "He was expelled by the elders of the tribe",
+        "He was looking for his missing brother",
+        "Heard rumors of evil spreading and went to destroy it at the source"
+      ],
+      "explanation": "Hearing vague but growing rumors of a spreading evil, Ulfsaar ventured beyond his native forest, intent on finding and destroying the threat at its source before it harmed his people.",
+      "imageAlt": "A snowy forest in winter, without creatures."
+    },
+    "lore-b-043": {
+      "prompt": "How did Shendelzare lose her wings?",
+      "options": [
+        "She broke free from the killer's net and the wings couldn't stand it",
+        "Her wings were cut off by order of her sister",
+        "She herself gave them to the goddess Skre'Auk",
+        "She broke them by falling from the highest perch"
+      ],
+      "explanation": "Shendelzare, first in line for the Nest, was caught in the killer's net and only escaped with the cost of her wings. Then she went on foot - the greatest shame for Skyrat.",
+      "imageAlt": "A tall rock spire above the clouds, without creatures."
+    },
+    "lore-b-044": {
+      "prompt": "How long was Lesal in a coma after being bitten by a poisonous reptile?",
+      "options": [
+        "Three months",
+        "Seventeen years",
+        "Forty years",
+        "Seven Days"
+      ],
+      "explanation": "Lesal injected himself with the compounded antidote and instantly fell into a coma. Something moved in that place as much as seventeen years later - and Venomant appeared from there.",
+      "imageAlt": "Thickets of bright orchids in the humid jungle."
+    },
+    "lore-b-047": {
+      "prompt": "What does Inay see ahead, but cannot see further?",
+      "options": [
+        "The moment when the fabrics of several realities collide",
+        "The place where the first spirit was born",
+        "The Machine That Created the Void",
+        "End of War of the Ancients"
+      ],
+      "explanation": "The Elder of Spirits is focused on a point in time he can't see beyond, when the fabric of multiple realities is doomed to collide. So he emerges from the Hidden Temple to personally intervene.",
+      "imageAlt": "Spiral tunnels with flickering light, no figures."
+    },
+    "lore-b-045": {
+      "prompt": "What helped Viper escape from the wizard's cage?",
+      "options": [
+        "The earthquake that destroyed the cave",
+        "The spell he spied on the wizard",
+        "Own acid that corroded the rods",
+        "Help from another netherdrake"
+      ],
+      "explanation": "Viper only feigned submission as he studied the wizard's magic, then realized that few things were more deadly than his own toxins: the acid quickly ate away at the rods and the netherdrake broke free.",
+      "imageAlt": "A cave with luminescent veins, without creatures."
+    },
+    "lore-b-046": {
+      "prompt": "What is the task of Visage?",
+      "options": [
+        "Sorts souls by their deeds",
+        "Guards the entrance to Heaven",
+        "Collects the fee for the transition to the afterlife",
+        "Brings back souls that escaped from beyond death"
+      ],
+      "explanation": "When a soul escapes from its heavens or hells by deception or trickery, Visage is sent for it, the embodiment of the eternal spirit of the Necro'lik, who relentlessly returns the fugitives to their proper place.",
+      "imageAlt": "Stone gargoyles at the gate, without movement."
+    },
+    "lore-b-048": {
+      "prompt": "Who did Demnock Lannic summon to his dreadwood staff?",
+      "options": [
+        "The creature that lived in the root of the dreadwood",
+        "Captive spirit from the Outer Hells",
+        "The demon that guarded the library",
+        "The soul of a fallen archivist colleague"
+      ],
+      "explanation": "Almost casually, Demnok carved a dreadwood staff and imprisoned a captive spirit from the Outer Hells in it. And now, anticipating the day when he would collect all the lost books, he began to write his own Black Grimoire.",
+      "imageAlt": "Ancient library with high shelves."
+    },
+    "lore-b-051": {
+      "prompt": "What does the Winter Wyvern desire most?",
+      "options": [
+        "Time to write Eldwurm epics",
+        "Return of the Ancient Dragon Dynasty",
+        "Glory of the mightiest dragon",
+        "Revenge of the Lost Cave"
+      ],
+      "explanation": "Aurot, like many great poets, only wants time to write: her life is full of obstacles, and the Eddas of the Eldwurms have not been replenished for a long time.",
+      "imageAlt": "Snow-covered mountain spiers, without creatures."
+    },
+    "lore-b-049": {
+      "prompt": "What have the Guardians done to the world of Skitskurr?",
+      "options": [
+        "Burned it along with the cloth",
+        "Sealed it in another dimension",
+        "Cut it with scissors from the space tapestry and rewoven it without it",
+        "Gave his fabric to another weaver"
+      ],
+      "explanation": "The guards came with scissors, and the world of Skitskurr was cut from the cosmic tapestry that had already been rewoven without it. Instead of the torment of loneliness, he rejoiced in freedom.",
+      "imageAlt": "Thin threads of light in dark space, without figures."
+    },
+    "lore-b-050": {
+      "prompt": "Who saved baby Liralei after the storm that killed her family?",
+      "options": [
+        "The village priest who heard the cry",
+        "The pack of wolves that fed her",
+        "The huntress who found her in the grass",
+        "The very wind that lifted her and carried her to the porch of the neighboring village"
+      ],
+      "explanation": "In the calm after the storm, the wind looked at the baby, lifted it into the sky and placed it on the porch in a nearby village. Later, the wind returned more than once, caring for her from afar.",
+      "imageAlt": "A forest path in the western woods, without people."
+    },
+    "lore-b-052": {
+      "prompt": "What is Wraith-Night?",
+      "options": [
+        "The night when all his dead subjects rose",
+        "The Millennium Solstice, when Ostarion underwent the rite of transformation",
+        "A feast in honor of the first victory of the king",
+        "The rite by which the king collected tribute from the living"
+      ],
+      "explanation": "On the thousand-year solstice known as Ghost Night, Ostarion underwent a rite of transformation, forcing his subjects to collect enough souls. In the morning, the Ghost King had already come down.",
+      "imageAlt": "A stone throne in an empty hall, without people."
+    },
+    "lore-b-053": {
+      "prompt": "Why is Zeus now forced to fight as a mortal?",
+      "options": [
+        "He was deprived of immortality for treason",
+        "He decided to prove that mortals are weaker than gods",
+        "Wife gave an ultimatum: become mortal and prove loyalty",
+        "He lost to God of War Pair"
+      ],
+      "explanation": "After numerous connections with mortal women, Zeus's wife set a condition: if he loves mortals so much, let him become one of them and prove his loyalty - otherwise, let him die among them.",
+      "imageAlt": "A stormy sky over a rocky mountain range, without figures."
+    }
+  },
+  "humanReviewedIds": [
+    "lina-01",
+    "axe-01",
+    "lyc-01",
+    "am-01",
+    "shaman-01",
+    "mir-01",
+    "pudge-01",
+    "ursa-01",
+    "alch-02",
+    "gyro-01",
+    "ld-01",
+    "slardar-01",
+    "doom-01",
+    "am-02",
+    "jug-02",
+    "axe-02",
+    "qop-01",
+    "brew-02",
+    "lore-a-001",
+    "lore-a-002",
+    "lore-a-003",
+    "lore-a-004",
+    "lore-a-005",
+    "lore-a-006",
+    "lore-a-007",
+    "lore-a-008",
+    "lore-a-009",
+    "lore-a-010",
+    "lore-a-011",
+    "lore-a-012",
+    "lore-a-013",
+    "lore-a-014",
+    "lore-a-015",
+    "lore-a-016",
+    "lore-a-017",
+    "lore-a-018",
+    "lore-a-019",
+    "lore-a-020"
+  ]
+}

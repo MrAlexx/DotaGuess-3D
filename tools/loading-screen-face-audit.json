@@ -5,8 +5,8 @@
       "heroName": "Abaddon",
       "slug": "abaddon",
       "folder": "abaddon_endless_night_ls",
-      "image": "/assets/loading-screens/abaddon_endless_night_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/abaddon_endless_night_ls/full.jpg",
+      "image": "/assets/loading-screens/abaddon_endless_night_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/abaddon_endless_night_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -14,8 +14,8 @@
       "heroName": "Abaddon",
       "slug": "abaddon",
       "folder": "abaddon_vlad_von_carstein_ls",
-      "image": "/assets/loading-screens/abaddon_vlad_von_carstein_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/abaddon_vlad_von_carstein_ls/full.jpg",
+      "image": "/assets/loading-screens/abaddon_vlad_von_carstein_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/abaddon_vlad_von_carstein_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -23,8 +23,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "alchemist_convicts_trophy_loading_screen",
-      "image": "/assets/loading-screens/alchemist_convicts_trophy_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/alchemist_convicts_trophy_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/alchemist_convicts_trophy_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/alchemist_convicts_trophy_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -32,8 +32,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "alchemist_jungle_chief_loadingscreen",
-      "image": "/assets/loading-screens/alchemist_jungle_chief_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/alchemist_jungle_chief_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/alchemist_jungle_chief_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/alchemist_jungle_chief_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -41,8 +41,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "alchemist_minotaur_champion_ls_crimson",
-      "image": "/assets/loading-screens/alchemist_minotaur_champion_ls_crimson/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/alchemist_minotaur_champion_ls_crimson/full.jpg",
+      "image": "/assets/loading-screens/alchemist_minotaur_champion_ls_crimson/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/alchemist_minotaur_champion_ls_crimson/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -50,8 +50,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "alchemist_minotaur_champion_ls_regal",
-      "image": "/assets/loading-screens/alchemist_minotaur_champion_ls_regal/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/alchemist_minotaur_champion_ls_regal/full.jpg",
+      "image": "/assets/loading-screens/alchemist_minotaur_champion_ls_regal/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/alchemist_minotaur_champion_ls_regal/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -59,8 +59,8 @@
       "heroName": "Anti-Mage",
       "slug": "antimage",
       "folder": "anti_mage_dragon_fury_loading_screen",
-      "image": "/assets/loading-screens/anti_mage_dragon_fury_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/anti_mage_dragon_fury_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/anti_mage_dragon_fury_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/anti_mage_dragon_fury_loading_screen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -68,8 +68,8 @@
       "heroName": "Broodmother",
       "slug": "broodmother",
       "folder": "araknarok_broodmother_araknarok_broodmother_loading_screen",
-      "image": "/assets/loading-screens/araknarok_broodmother_araknarok_broodmother_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/araknarok_broodmother_araknarok_broodmother_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/araknarok_broodmother_araknarok_broodmother_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/araknarok_broodmother_araknarok_broodmother_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -77,8 +77,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "arlekino_pudge_ls",
-      "image": "/assets/loading-screens/arlekino_pudge_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/arlekino_pudge_ls/full.jpg",
+      "image": "/assets/loading-screens/arlekino_pudge_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/arlekino_pudge_ls/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -86,8 +86,8 @@
       "heroName": "Axe",
       "slug": "axe",
       "folder": "artgerm_axe",
-      "image": "/assets/loading-screens/artgerm_axe/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/artgerm_axe/full.jpg",
+      "image": "/assets/loading-screens/artgerm_axe/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/artgerm_axe/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -95,8 +95,8 @@
       "heroName": "Invoker",
       "slug": "invoker",
       "folder": "artgerm_invoker",
-      "image": "/assets/loading-screens/artgerm_invoker/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/artgerm_invoker/full.jpg",
+      "image": "/assets/loading-screens/artgerm_invoker/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/artgerm_invoker/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -104,8 +104,8 @@
       "heroName": "Axe",
       "slug": "axe",
       "folder": "axe_blackthorn_loadingscreen",
-      "image": "/assets/loading-screens/axe_blackthorn_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/axe_blackthorn_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/axe_blackthorn_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/axe_blackthorn_loadingscreen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -113,8 +113,8 @@
       "heroName": "Axe",
       "slug": "axe",
       "folder": "axe_winter_2025_loading_screen",
-      "image": "/assets/loading-screens/axe_winter_2025_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/axe_winter_2025_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/axe_winter_2025_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/axe_winter_2025_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -122,8 +122,8 @@
       "heroName": "Bloodseeker",
       "slug": "bloodseeker",
       "folder": "bloodseeker_relentless_hunter_loading_screen",
-      "image": "/assets/loading-screens/bloodseeker_relentless_hunter_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bloodseeker_relentless_hunter_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/bloodseeker_relentless_hunter_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bloodseeker_relentless_hunter_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -131,8 +131,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "bogatyr_pudge_loading_screen",
-      "image": "/assets/loading-screens/bogatyr_pudge_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bogatyr_pudge_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/bogatyr_pudge_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bogatyr_pudge_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -140,8 +140,8 @@
       "heroName": "Mirana",
       "slug": "mirana",
       "folder": "bohemian_summer_mirana_bohemian_summer_loading_screen",
-      "image": "/assets/loading-screens/bohemian_summer_mirana_bohemian_summer_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bohemian_summer_mirana_bohemian_summer_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/bohemian_summer_mirana_bohemian_summer_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bohemian_summer_mirana_bohemian_summer_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -149,8 +149,8 @@
       "heroName": "Luna",
       "slug": "luna",
       "folder": "bounch_luna_ls",
-      "image": "/assets/loading-screens/bounch_luna_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bounch_luna_ls/full.jpg",
+      "image": "/assets/loading-screens/bounch_luna_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bounch_luna_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -158,8 +158,8 @@
       "heroName": "Brewmaster",
       "slug": "brewmaster",
       "folder": "brewmaster_hujiang_ls",
-      "image": "/assets/loading-screens/brewmaster_hujiang_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/brewmaster_hujiang_ls/full.jpg",
+      "image": "/assets/loading-screens/brewmaster_hujiang_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/brewmaster_hujiang_ls/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -167,8 +167,8 @@
       "heroName": "Leshrac",
       "slug": "leshrac",
       "folder": "bts_leshrac_loadingscreen",
-      "image": "/assets/loading-screens/bts_leshrac_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bts_leshrac_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/bts_leshrac_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bts_leshrac_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -176,8 +176,8 @@
       "heroName": "Silencer",
       "slug": "silencer",
       "folder": "bts_silencer_loading_screent",
-      "image": "/assets/loading-screens/bts_silencer_loading_screent/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/bts_silencer_loading_screent/full.jpg",
+      "image": "/assets/loading-screens/bts_silencer_loading_screent/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/bts_silencer_loading_screent/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -185,8 +185,8 @@
       "heroName": "Chaos Knight",
       "slug": "chaos_knight",
       "folder": "burning_nightmare_chaos_knight_burning_nightmare_loading_screen",
-      "image": "/assets/loading-screens/burning_nightmare_chaos_knight_burning_nightmare_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/burning_nightmare_chaos_knight_burning_nightmare_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/burning_nightmare_chaos_knight_burning_nightmare_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/burning_nightmare_chaos_knight_burning_nightmare_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -194,8 +194,8 @@
       "heroName": "Centaur Warrunner",
       "slug": "centaur",
       "folder": "centaur_relentless_warbringer_loading_screen",
-      "image": "/assets/loading-screens/centaur_relentless_warbringer_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/centaur_relentless_warbringer_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/centaur_relentless_warbringer_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/centaur_relentless_warbringer_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -203,8 +203,8 @@
       "heroName": "Centaur Warrunner",
       "slug": "centaur",
       "folder": "chaos_champion_for_centaur_chaos_champion_loadingscreen",
-      "image": "/assets/loading-screens/chaos_champion_for_centaur_chaos_champion_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/chaos_champion_for_centaur_chaos_champion_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/chaos_champion_for_centaur_chaos_champion_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/chaos_champion_for_centaur_chaos_champion_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -212,8 +212,8 @@
       "heroName": "Chen",
       "slug": "chen",
       "folder": "chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen",
-      "image": "/assets/loading-screens/chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/chen_eye_of_power_chen_eye_of_power_anubis_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -221,8 +221,8 @@
       "heroName": "Ursa",
       "slug": "ursa",
       "folder": "circus_ursa_ls",
-      "image": "/assets/loading-screens/circus_ursa_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/circus_ursa_ls/full.jpg",
+      "image": "/assets/loading-screens/circus_ursa_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/circus_ursa_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -230,8 +230,8 @@
       "heroName": "Clinkz",
       "slug": "clinkz",
       "folder": "clinkz_the_faith_of_avengers_ls",
-      "image": "/assets/loading-screens/clinkz_the_faith_of_avengers_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/clinkz_the_faith_of_avengers_ls/full.jpg",
+      "image": "/assets/loading-screens/clinkz_the_faith_of_avengers_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/clinkz_the_faith_of_avengers_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -239,8 +239,8 @@
       "heroName": "Dawnbreaker",
       "slug": "dawnbreaker",
       "folder": "dawnbreaker_lady_of_blaze_loading_screen",
-      "image": "/assets/loading-screens/dawnbreaker_lady_of_blaze_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dawnbreaker_lady_of_blaze_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/dawnbreaker_lady_of_blaze_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dawnbreaker_lady_of_blaze_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -248,8 +248,8 @@
       "heroName": "Dazzle",
       "slug": "dazzle",
       "folder": "dazzle_yuwipi",
-      "image": "/assets/loading-screens/dazzle_yuwipi/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dazzle_yuwipi/full.jpg",
+      "image": "/assets/loading-screens/dazzle_yuwipi/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dazzle_yuwipi/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -257,8 +257,8 @@
       "heroName": "Slark",
       "slug": "slark",
       "folder": "deep_sea_dragoon_slark_deep_sea_dragoon_loading_screen",
-      "image": "/assets/loading-screens/deep_sea_dragoon_slark_deep_sea_dragoon_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/deep_sea_dragoon_slark_deep_sea_dragoon_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/deep_sea_dragoon_slark_deep_sea_dragoon_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/deep_sea_dragoon_slark_deep_sea_dragoon_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -266,8 +266,8 @@
       "heroName": "Doom",
       "slug": "doom_bringer",
       "folder": "doom_the_fallen_ls",
-      "image": "/assets/loading-screens/doom_the_fallen_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/doom_the_fallen_ls/full.jpg",
+      "image": "/assets/loading-screens/doom_the_fallen_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/doom_the_fallen_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -275,8 +275,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "dota_keyart_alchemist_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_alchemist_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_alchemist_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_alchemist_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_alchemist_loadingscreen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -284,8 +284,8 @@
       "heroName": "Disruptor",
       "slug": "disruptor",
       "folder": "dota_keyart_disruptor_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_disruptor_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_disruptor_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -293,8 +293,8 @@
       "heroName": "Keeper of the Light",
       "slug": "keeper_of_the_light",
       "folder": "dota_keyart_keeperofthelight_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_keeperofthelight_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_keeperofthelight_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_keeperofthelight_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_keeperofthelight_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -302,8 +302,8 @@
       "heroName": "Lycan",
       "slug": "lycan",
       "folder": "dota_keyart_lycan_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_lycan_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_lycan_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_lycan_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_lycan_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -311,8 +311,8 @@
       "heroName": "Naga Siren",
       "slug": "naga_siren",
       "folder": "dota_keyart_naga_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_naga_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_naga_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_naga_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_naga_loadingscreen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -320,8 +320,8 @@
       "heroName": "Ogre Magi",
       "slug": "ogre_magi",
       "folder": "dota_keyart_ogremagi_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_ogremagi_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_ogremagi_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_ogremagi_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_ogremagi_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -329,8 +329,8 @@
       "heroName": "Outworld Devourer",
       "slug": "obsidian_destroyer",
       "folder": "dota_keyart_outworlddevourer_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_outworlddevourer_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_outworlddevourer_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_outworlddevourer_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_outworlddevourer_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -338,8 +338,8 @@
       "heroName": "Phantom Lancer",
       "slug": "phantom_lancer",
       "folder": "dota_keyart_phantomlancer_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_phantomlancer_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_phantomlancer_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_phantomlancer_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_phantomlancer_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -347,8 +347,8 @@
       "heroName": "Slark",
       "slug": "slark",
       "folder": "dota_keyart_slark_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_slark_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_slark_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_slark_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_slark_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -356,8 +356,8 @@
       "heroName": "Treant Protector",
       "slug": "treant",
       "folder": "dota_keyart_treant_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_treant_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_treant_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_treant_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_treant_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -365,8 +365,8 @@
       "heroName": "Visage",
       "slug": "visage",
       "folder": "dota_keyart_visage_loadingscreen",
-      "image": "/assets/loading-screens/dota_keyart_visage_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dota_keyart_visage_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dota_keyart_visage_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dota_keyart_visage_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -374,8 +374,8 @@
       "heroName": "Sven",
       "slug": "sven",
       "folder": "dotapit3_sven_loadingscreen",
-      "image": "/assets/loading-screens/dotapit3_sven_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dotapit3_sven_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dotapit3_sven_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dotapit3_sven_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -383,8 +383,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "dotapit_s3_pudge_loadingscreen",
-      "image": "/assets/loading-screens/dotapit_s3_pudge_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dotapit_s3_pudge_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/dotapit_s3_pudge_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dotapit_s3_pudge_loadingscreen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -392,8 +392,8 @@
       "heroName": "Gyrocopter",
       "slug": "gyrocopter",
       "folder": "dwarven_gyrocopter_loading_screen",
-      "image": "/assets/loading-screens/dwarven_gyrocopter_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/dwarven_gyrocopter_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/dwarven_gyrocopter_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/dwarven_gyrocopter_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -401,8 +401,8 @@
       "heroName": "Earth Spirit",
       "slug": "earth_spirit",
       "folder": "earth_spirit_loadingscreen_of_the_xuanwu_warriror",
-      "image": "/assets/loading-screens/earth_spirit_loadingscreen_of_the_xuanwu_warriror/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/earth_spirit_loadingscreen_of_the_xuanwu_warriror/full.jpg",
+      "image": "/assets/loading-screens/earth_spirit_loadingscreen_of_the_xuanwu_warriror/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/earth_spirit_loadingscreen_of_the_xuanwu_warriror/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -410,8 +410,8 @@
       "heroName": "Elder Titan",
       "slug": "elder_titan",
       "folder": "eldertitan_worldforger",
-      "image": "/assets/loading-screens/eldertitan_worldforger/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/eldertitan_worldforger/full.jpg",
+      "image": "/assets/loading-screens/eldertitan_worldforger/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/eldertitan_worldforger/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -419,8 +419,8 @@
       "heroName": "Ember Spirit",
       "slug": "ember_spirit",
       "folder": "ember_spirit_loadingscreen_of_the_yanlong_general",
-      "image": "/assets/loading-screens/ember_spirit_loadingscreen_of_the_yanlong_general/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ember_spirit_loadingscreen_of_the_yanlong_general/full.jpg",
+      "image": "/assets/loading-screens/ember_spirit_loadingscreen_of_the_yanlong_general/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ember_spirit_loadingscreen_of_the_yanlong_general/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -428,8 +428,8 @@
       "heroName": "Invoker",
       "slug": "invoker",
       "folder": "envisioning_invoker_loading_screen",
-      "image": "/assets/loading-screens/envisioning_invoker_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_invoker_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_invoker_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_invoker_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -437,8 +437,8 @@
       "heroName": "Juggernaut",
       "slug": "juggernaut",
       "folder": "envisioning_juggernaut_loading_screen",
-      "image": "/assets/loading-screens/envisioning_juggernaut_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_juggernaut_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_juggernaut_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_juggernaut_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -446,8 +446,8 @@
       "heroName": "Legion Commander",
       "slug": "legion_commander",
       "folder": "envisioning_legion_commander_loading_screen",
-      "image": "/assets/loading-screens/envisioning_legion_commander_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_legion_commander_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_legion_commander_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_legion_commander_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -455,8 +455,8 @@
       "heroName": "Meepo",
       "slug": "meepo",
       "folder": "envisioning_meepo_loading_screen",
-      "image": "/assets/loading-screens/envisioning_meepo_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_meepo_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_meepo_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_meepo_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -464,8 +464,8 @@
       "heroName": "Ogre Magi",
       "slug": "ogre_magi",
       "folder": "envisioning_ogre_magi_loading_screen",
-      "image": "/assets/loading-screens/envisioning_ogre_magi_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_ogre_magi_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_ogre_magi_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_ogre_magi_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -473,8 +473,8 @@
       "heroName": "Outworld Devourer",
       "slug": "obsidian_destroyer",
       "folder": "envisioning_outworld_devourer_loading_screen",
-      "image": "/assets/loading-screens/envisioning_outworld_devourer_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_outworld_devourer_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_outworld_devourer_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_outworld_devourer_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -482,8 +482,8 @@
       "heroName": "Phantom Assassin",
       "slug": "phantom_assassin",
       "folder": "envisioning_phantom_assassin_loading_screen",
-      "image": "/assets/loading-screens/envisioning_phantom_assassin_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_phantom_assassin_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_phantom_assassin_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_phantom_assassin_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -491,8 +491,8 @@
       "heroName": "Phantom Lancer",
       "slug": "phantom_lancer",
       "folder": "envisioning_phantom_lancer_loading_screen",
-      "image": "/assets/loading-screens/envisioning_phantom_lancer_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_phantom_lancer_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_phantom_lancer_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_phantom_lancer_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -500,8 +500,8 @@
       "heroName": "Queen of Pain",
       "slug": "queenofpain",
       "folder": "envisioning_queen_of_pain_loading_screen",
-      "image": "/assets/loading-screens/envisioning_queen_of_pain_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_queen_of_pain_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_queen_of_pain_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_queen_of_pain_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -509,8 +509,8 @@
       "heroName": "Tidehunter",
       "slug": "tidehunter",
       "folder": "envisioning_tidehunter_loading_screen",
-      "image": "/assets/loading-screens/envisioning_tidehunter_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_tidehunter_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_tidehunter_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_tidehunter_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -518,8 +518,8 @@
       "heroName": "Treant Protector",
       "slug": "treant",
       "folder": "envisioning_treant_protector_loading_screen",
-      "image": "/assets/loading-screens/envisioning_treant_protector_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_treant_protector_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_treant_protector_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_treant_protector_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -527,8 +527,8 @@
       "heroName": "Weaver",
       "slug": "weaver",
       "folder": "envisioning_weaver_loading_screen",
-      "image": "/assets/loading-screens/envisioning_weaver_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_weaver_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_weaver_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_weaver_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -536,8 +536,8 @@
       "heroName": "Winter Wyvern",
       "slug": "winter_wyvern",
       "folder": "envisioning_winter_wyvern_loading_screen",
-      "image": "/assets/loading-screens/envisioning_winter_wyvern_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_winter_wyvern_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_winter_wyvern_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_winter_wyvern_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -545,8 +545,8 @@
       "heroName": "Witch Doctor",
       "slug": "witch_doctor",
       "folder": "envisioning_witch_doctor_loading_screen",
-      "image": "/assets/loading-screens/envisioning_witch_doctor_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_witch_doctor_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_witch_doctor_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_witch_doctor_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -554,8 +554,8 @@
       "heroName": "Wraith King",
       "slug": "skeleton_king",
       "folder": "envisioning_wraith_king_loading_screen",
-      "image": "/assets/loading-screens/envisioning_wraith_king_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/envisioning_wraith_king_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/envisioning_wraith_king_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/envisioning_wraith_king_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -563,8 +563,8 @@
       "heroName": "Faceless Void",
       "slug": "faceless_void",
       "folder": "faceless_void_finger_of_void_loading_screen",
-      "image": "/assets/loading-screens/faceless_void_finger_of_void_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/faceless_void_finger_of_void_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/faceless_void_finger_of_void_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/faceless_void_finger_of_void_loading_screen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -572,8 +572,8 @@
       "heroName": "Doom",
       "slug": "doom_bringer",
       "folder": "free2play_doom_hyhy",
-      "image": "/assets/loading-screens/free2play_doom_hyhy/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/free2play_doom_hyhy/full.jpg",
+      "image": "/assets/loading-screens/free2play_doom_hyhy/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/free2play_doom_hyhy/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -581,8 +581,8 @@
       "heroName": "Keeper of the Light",
       "slug": "keeper_of_the_light",
       "folder": "frostivus2018_kotl_the_northern_wise_ls",
-      "image": "/assets/loading-screens/frostivus2018_kotl_the_northern_wise_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/frostivus2018_kotl_the_northern_wise_ls/full.jpg",
+      "image": "/assets/loading-screens/frostivus2018_kotl_the_northern_wise_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/frostivus2018_kotl_the_northern_wise_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -590,8 +590,8 @@
       "heroName": "Kunkka",
       "slug": "kunkka",
       "folder": "frostivus2018_kunkka_icebreaking_ls",
-      "image": "/assets/loading-screens/frostivus2018_kunkka_icebreaking_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/frostivus2018_kunkka_icebreaking_ls/full.jpg",
+      "image": "/assets/loading-screens/frostivus2018_kunkka_icebreaking_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/frostivus2018_kunkka_icebreaking_ls/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -599,8 +599,8 @@
       "heroName": "Lich",
       "slug": "lich",
       "folder": "frostivus2018_lich_frozenworlds_ls",
-      "image": "/assets/loading-screens/frostivus2018_lich_frozenworlds_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/frostivus2018_lich_frozenworlds_ls/full.jpg",
+      "image": "/assets/loading-screens/frostivus2018_lich_frozenworlds_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/frostivus2018_lich_frozenworlds_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -608,8 +608,8 @@
       "heroName": "Techies",
       "slug": "techies",
       "folder": "frostivus2018_techies_squad_penguins_ls",
-      "image": "/assets/loading-screens/frostivus2018_techies_squad_penguins_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/frostivus2018_techies_squad_penguins_ls/full.jpg",
+      "image": "/assets/loading-screens/frostivus2018_techies_squad_penguins_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/frostivus2018_techies_squad_penguins_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -617,8 +617,8 @@
       "heroName": "Bane",
       "slug": "bane",
       "folder": "frostivus_2018_bane_beast_of_the_nightmare_ls",
-      "image": "/assets/loading-screens/frostivus_2018_bane_beast_of_the_nightmare_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/frostivus_2018_bane_beast_of_the_nightmare_ls/full.jpg",
+      "image": "/assets/loading-screens/frostivus_2018_bane_beast_of_the_nightmare_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/frostivus_2018_bane_beast_of_the_nightmare_ls/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -626,8 +626,8 @@
       "heroName": "Rubick",
       "slug": "rubick",
       "folder": "gambling_mage_rubick_gambling_mage_loading_screen",
-      "image": "/assets/loading-screens/gambling_mage_rubick_gambling_mage_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/gambling_mage_rubick_gambling_mage_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/gambling_mage_rubick_gambling_mage_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/gambling_mage_rubick_gambling_mage_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -635,8 +635,8 @@
       "heroName": "Huskar",
       "slug": "huskar",
       "folder": "huskar_poseidon_huskar_poseidon_loadingscreen",
-      "image": "/assets/loading-screens/huskar_poseidon_huskar_poseidon_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/huskar_poseidon_huskar_poseidon_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/huskar_poseidon_huskar_poseidon_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/huskar_poseidon_huskar_poseidon_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -644,8 +644,8 @@
       "heroName": "Lion",
       "slug": "lion",
       "folder": "inferno_rambler_for_lion_inferno_rambler_loadingscreen",
-      "image": "/assets/loading-screens/inferno_rambler_for_lion_inferno_rambler_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/inferno_rambler_for_lion_inferno_rambler_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/inferno_rambler_for_lion_inferno_rambler_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/inferno_rambler_for_lion_inferno_rambler_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -653,8 +653,8 @@
       "heroName": "Invoker",
       "slug": "invoker",
       "folder": "invoker_wings_of_wisdom_loading_screen",
-      "image": "/assets/loading-screens/invoker_wings_of_wisdom_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/invoker_wings_of_wisdom_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/invoker_wings_of_wisdom_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/invoker_wings_of_wisdom_loading_screen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -662,8 +662,8 @@
       "heroName": "Keeper of the Light",
       "slug": "keeper_of_the_light",
       "folder": "keeper_of_the_light_light_messenger_keeper_of_the_light_light_messenger_loadingscreen",
-      "image": "/assets/loading-screens/keeper_of_the_light_light_messenger_keeper_of_the_light_light_messenger_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/keeper_of_the_light_light_messenger_keeper_of_the_light_light_messenger_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/keeper_of_the_light_light_messenger_keeper_of_the_light_light_messenger_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/keeper_of_the_light_light_messenger_keeper_of_the_light_light_messenger_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -671,8 +671,8 @@
       "heroName": "Terrorblade",
       "slug": "terrorblade",
       "folder": "knight_of_foulfell_terrorblade_knight_of_foulfell_loadingscreen",
-      "image": "/assets/loading-screens/knight_of_foulfell_terrorblade_knight_of_foulfell_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/knight_of_foulfell_terrorblade_knight_of_foulfell_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/knight_of_foulfell_terrorblade_knight_of_foulfell_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/knight_of_foulfell_terrorblade_knight_of_foulfell_loadingscreen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -680,8 +680,8 @@
       "heroName": "Keeper of the Light",
       "slug": "keeper_of_the_light",
       "folder": "kotl_arcane_griffin_master_loading_screen",
-      "image": "/assets/loading-screens/kotl_arcane_griffin_master_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/kotl_arcane_griffin_master_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/kotl_arcane_griffin_master_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/kotl_arcane_griffin_master_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -689,8 +689,8 @@
       "heroName": "Leshrac",
       "slug": "leshrac",
       "folder": "leshrac_keeper_of_the_caves_loading_screen",
-      "image": "/assets/loading-screens/leshrac_keeper_of_the_caves_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/leshrac_keeper_of_the_caves_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/leshrac_keeper_of_the_caves_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/leshrac_keeper_of_the_caves_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -698,8 +698,8 @@
       "heroName": "Lich",
       "slug": "lich",
       "folder": "lich_lord_of_permafrost_lord_of_permafrost",
-      "image": "/assets/loading-screens/lich_lord_of_permafrost_lord_of_permafrost/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/lich_lord_of_permafrost_lord_of_permafrost/full.jpg",
+      "image": "/assets/loading-screens/lich_lord_of_permafrost_lord_of_permafrost/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/lich_lord_of_permafrost_lord_of_permafrost/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -707,8 +707,8 @@
       "heroName": "Lich",
       "slug": "lich",
       "folder": "lich_rime_lord_loading_screen",
-      "image": "/assets/loading-screens/lich_rime_lord_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/lich_rime_lord_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/lich_rime_lord_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/lich_rime_lord_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -716,8 +716,8 @@
       "heroName": "Outworld Devourer",
       "slug": "obsidian_destroyer",
       "folder": "lightning_harbinger_ls",
-      "image": "/assets/loading-screens/lightning_harbinger_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/lightning_harbinger_ls/full.jpg",
+      "image": "/assets/loading-screens/lightning_harbinger_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/lightning_harbinger_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -725,8 +725,8 @@
       "heroName": "Treant Protector",
       "slug": "treant",
       "folder": "lord_of_ancient_treant_lord_of_ancient_treant_loadingscreen",
-      "image": "/assets/loading-screens/lord_of_ancient_treant_lord_of_ancient_treant_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/lord_of_ancient_treant_lord_of_ancient_treant_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/lord_of_ancient_treant_lord_of_ancient_treant_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/lord_of_ancient_treant_lord_of_ancient_treant_loadingscreen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -734,8 +734,8 @@
       "heroName": "Lifestealer",
       "slug": "life_stealer",
       "folder": "mad_naix_of_the_fury_dungeon_mad_naix_of_the_fury_dungeon_loadingscreen",
-      "image": "/assets/loading-screens/mad_naix_of_the_fury_dungeon_mad_naix_of_the_fury_dungeon_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/mad_naix_of_the_fury_dungeon_mad_naix_of_the_fury_dungeon_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/mad_naix_of_the_fury_dungeon_mad_naix_of_the_fury_dungeon_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/mad_naix_of_the_fury_dungeon_mad_naix_of_the_fury_dungeon_loadingscreen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -743,8 +743,8 @@
       "heroName": "Magnus",
       "slug": "magnataur",
       "folder": "magnus_defender_matriarch_loading_screen",
-      "image": "/assets/loading-screens/magnus_defender_matriarch_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/magnus_defender_matriarch_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/magnus_defender_matriarch_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/magnus_defender_matriarch_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -752,8 +752,8 @@
       "heroName": "Viper",
       "slug": "viper",
       "folder": "malevolent_netherdrake_loading_screen",
-      "image": "/assets/loading-screens/malevolent_netherdrake_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/malevolent_netherdrake_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/malevolent_netherdrake_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/malevolent_netherdrake_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -761,8 +761,8 @@
       "heroName": "Marci",
       "slug": "marci",
       "folder": "marci_boundless_potential_loading_screen",
-      "image": "/assets/loading-screens/marci_boundless_potential_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/marci_boundless_potential_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/marci_boundless_potential_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/marci_boundless_potential_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -770,8 +770,8 @@
       "heroName": "Mars",
       "slug": "mars",
       "folder": "mars_unchained_ls",
-      "image": "/assets/loading-screens/mars_unchained_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/mars_unchained_ls/full.jpg",
+      "image": "/assets/loading-screens/mars_unchained_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/mars_unchained_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -779,8 +779,8 @@
       "heroName": "Lich",
       "slug": "lich",
       "folder": "master_of_jiang_shi_lich_master_of_jiang_shi_loadingscreen",
-      "image": "/assets/loading-screens/master_of_jiang_shi_lich_master_of_jiang_shi_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/master_of_jiang_shi_lich_master_of_jiang_shi_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/master_of_jiang_shi_lich_master_of_jiang_shi_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/master_of_jiang_shi_lich_master_of_jiang_shi_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -788,8 +788,8 @@
       "heroName": "Medusa",
       "slug": "medusa",
       "folder": "medusa_the_goddess_nuwa_ls",
-      "image": "/assets/loading-screens/medusa_the_goddess_nuwa_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/medusa_the_goddess_nuwa_ls/full.jpg",
+      "image": "/assets/loading-screens/medusa_the_goddess_nuwa_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/medusa_the_goddess_nuwa_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -797,8 +797,8 @@
       "heroName": "Meepo",
       "slug": "meepo",
       "folder": "meepo_crystal_scavenger_loading_screen",
-      "image": "/assets/loading-screens/meepo_crystal_scavenger_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/meepo_crystal_scavenger_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/meepo_crystal_scavenger_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/meepo_crystal_scavenger_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -806,8 +806,8 @@
       "heroName": "Sven",
       "slug": "sven",
       "folder": "meranth_dragoon_sven_meranth_dragoon_loadingscreen",
-      "image": "/assets/loading-screens/meranth_dragoon_sven_meranth_dragoon_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/meranth_dragoon_sven_meranth_dragoon_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/meranth_dragoon_sven_meranth_dragoon_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/meranth_dragoon_sven_meranth_dragoon_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -815,8 +815,8 @@
       "heroName": "Monkey King",
       "slug": "monkey_king",
       "folder": "monkey_king_arcana_loadscreen",
-      "image": "/assets/loading-screens/monkey_king_arcana_loadscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/monkey_king_arcana_loadscreen/full.jpg",
+      "image": "/assets/loading-screens/monkey_king_arcana_loadscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/monkey_king_arcana_loadscreen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -824,8 +824,8 @@
       "heroName": "Monkey King",
       "slug": "monkey_king",
       "folder": "monkey_king_king_of_the_dark_reef_loading_screen_ti_2017",
-      "image": "/assets/loading-screens/monkey_king_king_of_the_dark_reef_loading_screen_ti_2017/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/monkey_king_king_of_the_dark_reef_loading_screen_ti_2017/full.jpg",
+      "image": "/assets/loading-screens/monkey_king_king_of_the_dark_reef_loading_screen_ti_2017/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/monkey_king_king_of_the_dark_reef_loading_screen_ti_2017/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -833,8 +833,8 @@
       "heroName": "Beastmaster",
       "slug": "beastmaster",
       "folder": "mpgl_beastmaster_loadingscreen",
-      "image": "/assets/loading-screens/mpgl_beastmaster_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/mpgl_beastmaster_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/mpgl_beastmaster_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/mpgl_beastmaster_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -842,8 +842,8 @@
       "heroName": "Disruptor",
       "slug": "disruptor",
       "folder": "night_goblin_disruptor_night_goblin_loading_screen",
-      "image": "/assets/loading-screens/night_goblin_disruptor_night_goblin_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/night_goblin_disruptor_night_goblin_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/night_goblin_disruptor_night_goblin_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/night_goblin_disruptor_night_goblin_loading_screen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -851,8 +851,8 @@
       "heroName": "Night Stalker",
       "slug": "night_stalker",
       "folder": "nightstalker_night_slaughter_loading_screen",
-      "image": "/assets/loading-screens/nightstalker_night_slaughter_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/nightstalker_night_slaughter_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/nightstalker_night_slaughter_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/nightstalker_night_slaughter_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -860,8 +860,8 @@
       "heroName": "Omniknight",
       "slug": "omniknight",
       "folder": "omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light",
-      "image": "/assets/loading-screens/omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light/full.jpg",
+      "image": "/assets/loading-screens/omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/omniknight_sacred_light_omniknight_loadingscreen_of_the_sacred_light/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -869,8 +869,8 @@
       "heroName": "Oracle",
       "slug": "oracle",
       "folder": "oracle_the_fate_fiddler_ls",
-      "image": "/assets/loading-screens/oracle_the_fate_fiddler_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/oracle_the_fate_fiddler_ls/full.jpg",
+      "image": "/assets/loading-screens/oracle_the_fate_fiddler_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/oracle_the_fate_fiddler_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -878,8 +878,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "pudge_dapper_disguise_ls",
-      "image": "/assets/loading-screens/pudge_dapper_disguise_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/pudge_dapper_disguise_ls/full.jpg",
+      "image": "/assets/loading-screens/pudge_dapper_disguise_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/pudge_dapper_disguise_ls/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -887,8 +887,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017",
-      "image": "/assets/loading-screens/pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017/full.jpg",
+      "image": "/assets/loading-screens/pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/pudge_deep_sea_abomination_pudge_deep_sea_abomination_loading_screen_ti_2017/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -896,8 +896,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "pudge_delicacies_of_butchery",
-      "image": "/assets/loading-screens/pudge_delicacies_of_butchery/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/pudge_delicacies_of_butchery/full.jpg",
+      "image": "/assets/loading-screens/pudge_delicacies_of_butchery/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/pudge_delicacies_of_butchery/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -905,8 +905,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "pudge_frozen_pig_face_ls",
-      "image": "/assets/loading-screens/pudge_frozen_pig_face_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/pudge_frozen_pig_face_ls/full.jpg",
+      "image": "/assets/loading-screens/pudge_frozen_pig_face_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/pudge_frozen_pig_face_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -914,8 +914,8 @@
       "heroName": "Pudge",
       "slug": "pudge",
       "folder": "pudge_lord_of_decay_lord_of_decay_loadingscreen",
-      "image": "/assets/loading-screens/pudge_lord_of_decay_lord_of_decay_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/pudge_lord_of_decay_lord_of_decay_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/pudge_lord_of_decay_lord_of_decay_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/pudge_lord_of_decay_lord_of_decay_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -923,8 +923,8 @@
       "heroName": "Queen of Pain",
       "slug": "queenofpain",
       "folder": "queen_of_pain_loadingscreen",
-      "image": "/assets/loading-screens/queen_of_pain_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/queen_of_pain_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/queen_of_pain_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/queen_of_pain_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -932,8 +932,8 @@
       "heroName": "Clinkz",
       "slug": "clinkz",
       "folder": "redbull_clinkz_loading_screen",
-      "image": "/assets/loading-screens/redbull_clinkz_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/redbull_clinkz_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/redbull_clinkz_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/redbull_clinkz_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -941,8 +941,8 @@
       "heroName": "Sand King",
       "slug": "sand_king",
       "folder": "redbull_sandking_loadingscreen",
-      "image": "/assets/loading-screens/redbull_sandking_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/redbull_sandking_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/redbull_sandking_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/redbull_sandking_loadingscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -950,8 +950,8 @@
       "heroName": "Undying",
       "slug": "undying",
       "folder": "renegade_guard_undying_ls",
-      "image": "/assets/loading-screens/renegade_guard_undying_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/renegade_guard_undying_ls/full.jpg",
+      "image": "/assets/loading-screens/renegade_guard_undying_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/renegade_guard_undying_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -959,8 +959,8 @@
       "heroName": "Monkey King",
       "slug": "monkey_king",
       "folder": "return_of_the_monkey_king_loading",
-      "image": "/assets/loading-screens/return_of_the_monkey_king_loading/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/return_of_the_monkey_king_loading/full.jpg",
+      "image": "/assets/loading-screens/return_of_the_monkey_king_loading/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/return_of_the_monkey_king_loading/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -968,8 +968,8 @@
       "heroName": "Riki",
       "slug": "riki",
       "folder": "riki_cunning_corsair_ti_2017_riki_cunning_corsair_loading_screen_ti_2017",
-      "image": "/assets/loading-screens/riki_cunning_corsair_ti_2017_riki_cunning_corsair_loading_screen_ti_2017/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/riki_cunning_corsair_ti_2017_riki_cunning_corsair_loading_screen_ti_2017/full.jpg",
+      "image": "/assets/loading-screens/riki_cunning_corsair_ti_2017_riki_cunning_corsair_loading_screen_ti_2017/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/riki_cunning_corsair_ti_2017_riki_cunning_corsair_loading_screen_ti_2017/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -977,8 +977,8 @@
       "heroName": "Riki",
       "slug": "riki",
       "folder": "riki_frozen_blood",
-      "image": "/assets/loading-screens/riki_frozen_blood/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/riki_frozen_blood/full.jpg",
+      "image": "/assets/loading-screens/riki_frozen_blood/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/riki_frozen_blood/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -986,8 +986,8 @@
       "heroName": "Riki",
       "slug": "riki",
       "folder": "riki_golden_saboteur_loading_screen",
-      "image": "/assets/loading-screens/riki_golden_saboteur_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/riki_golden_saboteur_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/riki_golden_saboteur_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/riki_golden_saboteur_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -995,8 +995,8 @@
       "heroName": "Riki",
       "slug": "riki",
       "folder": "riki_killer_of_purple_smoke_ls",
-      "image": "/assets/loading-screens/riki_killer_of_purple_smoke_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/riki_killer_of_purple_smoke_ls/full.jpg",
+      "image": "/assets/loading-screens/riki_killer_of_purple_smoke_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/riki_killer_of_purple_smoke_ls/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1004,8 +1004,8 @@
       "heroName": "Sand King",
       "slug": "sand_king",
       "folder": "sandking_jungle_symbiosis_loading_screen",
-      "image": "/assets/loading-screens/sandking_jungle_symbiosis_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/sandking_jungle_symbiosis_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/sandking_jungle_symbiosis_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/sandking_jungle_symbiosis_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -1013,8 +1013,8 @@
       "heroName": "Sand King",
       "slug": "sand_king",
       "folder": "sandking_shrimp_king_sandking_shrimp_loadingscreen",
-      "image": "/assets/loading-screens/sandking_shrimp_king_sandking_shrimp_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/sandking_shrimp_king_sandking_shrimp_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/sandking_shrimp_king_sandking_shrimp_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/sandking_shrimp_king_sandking_shrimp_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1022,8 +1022,8 @@
       "heroName": "Shadow Shaman",
       "slug": "shadow_shaman",
       "folder": "shadow_shaman_horned_ls",
-      "image": "/assets/loading-screens/shadow_shaman_horned_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/shadow_shaman_horned_ls/full.jpg",
+      "image": "/assets/loading-screens/shadow_shaman_horned_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/shadow_shaman_horned_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1031,8 +1031,8 @@
       "heroName": "Silencer",
       "slug": "silencer",
       "folder": "silencer_whisper_tribunal",
-      "image": "/assets/loading-screens/silencer_whisper_tribunal/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/silencer_whisper_tribunal/full.jpg",
+      "image": "/assets/loading-screens/silencer_whisper_tribunal/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/silencer_whisper_tribunal/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1040,8 +1040,8 @@
       "heroName": "Skywrath Mage",
       "slug": "skywrath_mage",
       "folder": "skywrath_mage_corrosion_of_regret_heart_ls",
-      "image": "/assets/loading-screens/skywrath_mage_corrosion_of_regret_heart_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/skywrath_mage_corrosion_of_regret_heart_ls/full.jpg",
+      "image": "/assets/loading-screens/skywrath_mage_corrosion_of_regret_heart_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/skywrath_mage_corrosion_of_regret_heart_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1049,8 +1049,8 @@
       "heroName": "Slark",
       "slug": "slark",
       "folder": "slark_abyssal_loading_screen",
-      "image": "/assets/loading-screens/slark_abyssal_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/slark_abyssal_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/slark_abyssal_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/slark_abyssal_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1058,8 +1058,8 @@
       "heroName": "Slark",
       "slug": "slark",
       "folder": "slark_sword_fish_ls",
-      "image": "/assets/loading-screens/slark_sword_fish_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/slark_sword_fish_ls/full.jpg",
+      "image": "/assets/loading-screens/slark_sword_fish_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/slark_sword_fish_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1067,8 +1067,8 @@
       "heroName": "Lich",
       "slug": "lich",
       "folder": "sltv_lich_loadingscreen",
-      "image": "/assets/loading-screens/sltv_lich_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/sltv_lich_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/sltv_lich_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/sltv_lich_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1076,8 +1076,8 @@
       "heroName": "Snapfire",
       "slug": "snapfire",
       "folder": "snapfire_avalanche_hunteress_loading_screen",
-      "image": "/assets/loading-screens/snapfire_avalanche_hunteress_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/snapfire_avalanche_hunteress_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/snapfire_avalanche_hunteress_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/snapfire_avalanche_hunteress_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1085,8 +1085,8 @@
       "heroName": "Snapfire",
       "slug": "snapfire",
       "folder": "snapfire_royal_blue_witch_loading_screen",
-      "image": "/assets/loading-screens/snapfire_royal_blue_witch_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/snapfire_royal_blue_witch_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/snapfire_royal_blue_witch_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/snapfire_royal_blue_witch_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1094,8 +1094,8 @@
       "heroName": "Sven",
       "slug": "sven",
       "folder": "sven_oni_samurai_ls",
-      "image": "/assets/loading-screens/sven_oni_samurai_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/sven_oni_samurai_ls/full.jpg",
+      "image": "/assets/loading-screens/sven_oni_samurai_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/sven_oni_samurai_ls/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1103,8 +1103,8 @@
       "heroName": "Techies",
       "slug": "techies",
       "folder": "techies_arcana",
-      "image": "/assets/loading-screens/techies_arcana/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/techies_arcana/full.jpg",
+      "image": "/assets/loading-screens/techies_arcana/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/techies_arcana/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -1112,8 +1112,8 @@
       "heroName": "Techies",
       "slug": "techies",
       "folder": "techies_mad_tex_loading_screen",
-      "image": "/assets/loading-screens/techies_mad_tex_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/techies_mad_tex_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/techies_mad_tex_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/techies_mad_tex_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1121,8 +1121,8 @@
       "heroName": "Techies",
       "slug": "techies",
       "folder": "techies_mad_tex_proximity",
-      "image": "/assets/loading-screens/techies_mad_tex_proximity/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/techies_mad_tex_proximity/full.jpg",
+      "image": "/assets/loading-screens/techies_mad_tex_proximity/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/techies_mad_tex_proximity/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1130,8 +1130,8 @@
       "heroName": "Bounty Hunter",
       "slug": "bounty_hunter",
       "folder": "ti6_keyart_bounty_hunter",
-      "image": "/assets/loading-screens/ti6_keyart_bounty_hunter/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_bounty_hunter/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_bounty_hunter/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_bounty_hunter/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1139,8 +1139,8 @@
       "heroName": "Brewmaster",
       "slug": "brewmaster",
       "folder": "ti6_keyart_brewmaster",
-      "image": "/assets/loading-screens/ti6_keyart_brewmaster/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_brewmaster/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_brewmaster/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_brewmaster/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -1148,8 +1148,8 @@
       "heroName": "Crystal Maiden",
       "slug": "crystal_maiden",
       "folder": "ti6_keyart_crystal_maiden",
-      "image": "/assets/loading-screens/ti6_keyart_crystal_maiden/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_crystal_maiden/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_crystal_maiden/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_crystal_maiden/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1157,8 +1157,8 @@
       "heroName": "Faceless Void",
       "slug": "faceless_void",
       "folder": "ti6_keyart_faceless_void",
-      "image": "/assets/loading-screens/ti6_keyart_faceless_void/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_faceless_void/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_faceless_void/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_faceless_void/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1166,8 +1166,8 @@
       "heroName": "Phantom Lancer",
       "slug": "phantom_lancer",
       "folder": "ti6_keyart_phantom_lancer",
-      "image": "/assets/loading-screens/ti6_keyart_phantom_lancer/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_phantom_lancer/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_phantom_lancer/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_phantom_lancer/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1175,8 +1175,8 @@
       "heroName": "Razor",
       "slug": "razor",
       "folder": "ti6_keyart_razor",
-      "image": "/assets/loading-screens/ti6_keyart_razor/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_razor/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_razor/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_razor/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1184,8 +1184,8 @@
       "heroName": "Riki",
       "slug": "riki",
       "folder": "ti6_keyart_riki",
-      "image": "/assets/loading-screens/ti6_keyart_riki/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_riki/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_riki/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_riki/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1193,8 +1193,8 @@
       "heroName": "Skywrath Mage",
       "slug": "skywrath_mage",
       "folder": "ti6_keyart_skywrath_mage",
-      "image": "/assets/loading-screens/ti6_keyart_skywrath_mage/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_skywrath_mage/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_skywrath_mage/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_skywrath_mage/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1202,8 +1202,8 @@
       "heroName": "Timbersaw",
       "slug": "shredder",
       "folder": "ti6_keyart_timbersaw",
-      "image": "/assets/loading-screens/ti6_keyart_timbersaw/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_timbersaw/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_timbersaw/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_timbersaw/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1211,8 +1211,8 @@
       "heroName": "Tusk",
       "slug": "tusk",
       "folder": "ti6_keyart_tusk",
-      "image": "/assets/loading-screens/ti6_keyart_tusk/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_tusk/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_tusk/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_tusk/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1220,8 +1220,8 @@
       "heroName": "Ursa",
       "slug": "ursa",
       "folder": "ti6_keyart_ursa",
-      "image": "/assets/loading-screens/ti6_keyart_ursa/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_ursa/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_ursa/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_ursa/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1229,8 +1229,8 @@
       "heroName": "Vengeful Spirit",
       "slug": "vengefulspirit",
       "folder": "ti6_keyart_vengeful_spirit",
-      "image": "/assets/loading-screens/ti6_keyart_vengeful_spirit/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti6_keyart_vengeful_spirit/full.jpg",
+      "image": "/assets/loading-screens/ti6_keyart_vengeful_spirit/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti6_keyart_vengeful_spirit/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -1238,8 +1238,8 @@
       "heroName": "Axe",
       "slug": "axe",
       "folder": "ti8_axe_violent_prisoner_of_war_ls",
-      "image": "/assets/loading-screens/ti8_axe_violent_prisoner_of_war_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_axe_violent_prisoner_of_war_ls/full.jpg",
+      "image": "/assets/loading-screens/ti8_axe_violent_prisoner_of_war_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_axe_violent_prisoner_of_war_ls/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1247,8 +1247,8 @@
       "heroName": "Clockwerk",
       "slug": "rattletrap",
       "folder": "ti8_clockwerk_molewerk_loading_screen",
-      "image": "/assets/loading-screens/ti8_clockwerk_molewerk_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_clockwerk_molewerk_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/ti8_clockwerk_molewerk_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_clockwerk_molewerk_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1256,8 +1256,8 @@
       "heroName": "Invoker",
       "slug": "invoker",
       "folder": "ti8_invoker_prism_crystal_spellcaster_ls",
-      "image": "/assets/loading-screens/ti8_invoker_prism_crystal_spellcaster_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_invoker_prism_crystal_spellcaster_ls/full.jpg",
+      "image": "/assets/loading-screens/ti8_invoker_prism_crystal_spellcaster_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_invoker_prism_crystal_spellcaster_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1265,8 +1265,8 @@
       "heroName": "Necrophos",
       "slug": "necrolyte",
       "folder": "ti8_necrophos_disaster_of_pestilence_loadingscreen",
-      "image": "/assets/loading-screens/ti8_necrophos_disaster_of_pestilence_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_necrophos_disaster_of_pestilence_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/ti8_necrophos_disaster_of_pestilence_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_necrophos_disaster_of_pestilence_loadingscreen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1274,8 +1274,8 @@
       "heroName": "Oracle",
       "slug": "oracle",
       "folder": "ti8_oracle_riven_regalia_loading_screen",
-      "image": "/assets/loading-screens/ti8_oracle_riven_regalia_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_oracle_riven_regalia_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/ti8_oracle_riven_regalia_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_oracle_riven_regalia_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -1283,8 +1283,8 @@
       "heroName": "Undying",
       "slug": "undying",
       "folder": "ti8_undying_miner_loading_screen_v1",
-      "image": "/assets/loading-screens/ti8_undying_miner_loading_screen_v1/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_undying_miner_loading_screen_v1/full.jpg",
+      "image": "/assets/loading-screens/ti8_undying_miner_loading_screen_v1/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_undying_miner_loading_screen_v1/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1292,8 +1292,8 @@
       "heroName": "Viper",
       "slug": "viper",
       "folder": "ti8_viper_noxious_bollworm_loadingscreen",
-      "image": "/assets/loading-screens/ti8_viper_noxious_bollworm_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti8_viper_noxious_bollworm_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/ti8_viper_noxious_bollworm_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti8_viper_noxious_bollworm_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1301,8 +1301,8 @@
       "heroName": "Axe",
       "slug": "axe",
       "folder": "ti9_cache_axe_dark_knight_ls",
-      "image": "/assets/loading-screens/ti9_cache_axe_dark_knight_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_axe_dark_knight_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_axe_dark_knight_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_axe_dark_knight_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1310,8 +1310,8 @@
       "heroName": "Bane",
       "slug": "bane",
       "folder": "ti9_cache_bane_endless_nightmare_ls",
-      "image": "/assets/loading-screens/ti9_cache_bane_endless_nightmare_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_bane_endless_nightmare_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_bane_endless_nightmare_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_bane_endless_nightmare_ls/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1319,8 +1319,8 @@
       "heroName": "Bane",
       "slug": "bane",
       "folder": "ti9_cache_bane_overgrown_terror_ls",
-      "image": "/assets/loading-screens/ti9_cache_bane_overgrown_terror_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_bane_overgrown_terror_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_bane_overgrown_terror_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_bane_overgrown_terror_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1328,8 +1328,8 @@
       "heroName": "Batrider",
       "slug": "batrider",
       "folder": "ti9_cache_batrider_exploerer_magic_jungle_ls",
-      "image": "/assets/loading-screens/ti9_cache_batrider_exploerer_magic_jungle_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_batrider_exploerer_magic_jungle_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_batrider_exploerer_magic_jungle_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_batrider_exploerer_magic_jungle_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1337,8 +1337,8 @@
       "heroName": "Beastmaster",
       "slug": "beastmaster",
       "folder": "ti9_cache_beastmaster_king_of_beasts_ls",
-      "image": "/assets/loading-screens/ti9_cache_beastmaster_king_of_beasts_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_beastmaster_king_of_beasts_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_beastmaster_king_of_beasts_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_beastmaster_king_of_beasts_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1346,8 +1346,8 @@
       "heroName": "Bloodseeker",
       "slug": "bloodseeker",
       "folder": "ti9_cache_bloodseeker_boiling_blood_ls",
-      "image": "/assets/loading-screens/ti9_cache_bloodseeker_boiling_blood_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_bloodseeker_boiling_blood_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_bloodseeker_boiling_blood_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_bloodseeker_boiling_blood_ls/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1355,8 +1355,8 @@
       "heroName": "Chen",
       "slug": "chen",
       "folder": "ti9_cache_chen_savior_for_jungles_honor_ls",
-      "image": "/assets/loading-screens/ti9_cache_chen_savior_for_jungles_honor_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_chen_savior_for_jungles_honor_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_chen_savior_for_jungles_honor_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_chen_savior_for_jungles_honor_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1364,8 +1364,8 @@
       "heroName": "Dazzle",
       "slug": "dazzle",
       "folder": "ti9_cache_dazzle_trapping_of_the_secret_ls",
-      "image": "/assets/loading-screens/ti9_cache_dazzle_trapping_of_the_secret_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_dazzle_trapping_of_the_secret_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_dazzle_trapping_of_the_secret_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_dazzle_trapping_of_the_secret_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1373,8 +1373,8 @@
       "heroName": "Huskar",
       "slug": "huskar",
       "folder": "ti9_cache_huskar_baptism_of_melting_fire_ls",
-      "image": "/assets/loading-screens/ti9_cache_huskar_baptism_of_melting_fire_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_huskar_baptism_of_melting_fire_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_huskar_baptism_of_melting_fire_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_huskar_baptism_of_melting_fire_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1382,8 +1382,8 @@
       "heroName": "Oracle",
       "slug": "oracle",
       "folder": "ti9_cache_oracle_augury_prophet_ls",
-      "image": "/assets/loading-screens/ti9_cache_oracle_augury_prophet_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_oracle_augury_prophet_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_oracle_augury_prophet_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_oracle_augury_prophet_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1391,8 +1391,8 @@
       "heroName": "Rubick",
       "slug": "rubick",
       "folder": "ti9_cache_rubick_haunted_clairvoyance_ls",
-      "image": "/assets/loading-screens/ti9_cache_rubick_haunted_clairvoyance_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_rubick_haunted_clairvoyance_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_rubick_haunted_clairvoyance_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_rubick_haunted_clairvoyance_ls/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1400,8 +1400,8 @@
       "heroName": "Slardar",
       "slug": "slardar",
       "folder": "ti9_cache_slardar_dragon_gate_ls",
-      "image": "/assets/loading-screens/ti9_cache_slardar_dragon_gate_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_slardar_dragon_gate_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_slardar_dragon_gate_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_slardar_dragon_gate_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1409,8 +1409,8 @@
       "heroName": "Slark",
       "slug": "slark",
       "folder": "ti9_cache_slark_jungle_rule_ls",
-      "image": "/assets/loading-screens/ti9_cache_slark_jungle_rule_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_slark_jungle_rule_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_slark_jungle_rule_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_slark_jungle_rule_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1418,8 +1418,8 @@
       "heroName": "Viper",
       "slug": "viper",
       "folder": "ti9_cache_viper_overgrown_predator_ls",
-      "image": "/assets/loading-screens/ti9_cache_viper_overgrown_predator_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti9_cache_viper_overgrown_predator_ls/full.jpg",
+      "image": "/assets/loading-screens/ti9_cache_viper_overgrown_predator_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti9_cache_viper_overgrown_predator_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1427,8 +1427,8 @@
       "heroName": "Tinker",
       "slug": "tinker",
       "folder": "ti_9_cache_tinker_docto_tinker_ls",
-      "image": "/assets/loading-screens/ti_9_cache_tinker_docto_tinker_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ti_9_cache_tinker_docto_tinker_ls/full.jpg",
+      "image": "/assets/loading-screens/ti_9_cache_tinker_docto_tinker_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ti_9_cache_tinker_docto_tinker_ls/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -1436,8 +1436,8 @@
       "heroName": "Arc Warden",
       "slug": "arc_warden",
       "folder": "time_wanderer_arcwarden_ls",
-      "image": "/assets/loading-screens/time_wanderer_arcwarden_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/time_wanderer_arcwarden_ls/full.jpg",
+      "image": "/assets/loading-screens/time_wanderer_arcwarden_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/time_wanderer_arcwarden_ls/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1445,8 +1445,8 @@
       "heroName": "Tinker",
       "slug": "tinker",
       "folder": "tinker_vagrant_loading_screen",
-      "image": "/assets/loading-screens/tinker_vagrant_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/tinker_vagrant_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/tinker_vagrant_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/tinker_vagrant_loading_screen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1454,8 +1454,8 @@
       "heroName": "Tiny",
       "slug": "tiny",
       "folder": "tiny_astral_order_loading_screen",
-      "image": "/assets/loading-screens/tiny_astral_order_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/tiny_astral_order_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/tiny_astral_order_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/tiny_astral_order_loading_screen/full.webp",
       "safeCropScale": 0.84
     },
     {
@@ -1463,8 +1463,8 @@
       "heroName": "Drow Ranger",
       "slug": "drow_ranger",
       "folder": "traxex_loadingscreen",
-      "image": "/assets/loading-screens/traxex_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/traxex_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/traxex_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/traxex_loadingscreen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1472,8 +1472,8 @@
       "heroName": "Undying",
       "slug": "undying",
       "folder": "undying_tomb_overlord_loading_screen",
-      "image": "/assets/loading-screens/undying_tomb_overlord_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/undying_tomb_overlord_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/undying_tomb_overlord_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/undying_tomb_overlord_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -1481,8 +1481,8 @@
       "heroName": "Undying",
       "slug": "undying",
       "folder": "undying_tomb_overlord_undying_tomb_overlord_loading_screen",
-      "image": "/assets/loading-screens/undying_tomb_overlord_undying_tomb_overlord_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/undying_tomb_overlord_undying_tomb_overlord_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/undying_tomb_overlord_undying_tomb_overlord_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/undying_tomb_overlord_undying_tomb_overlord_loading_screen/full.webp",
       "safeCropScale": 0.36
     },
     {
@@ -1490,8 +1490,8 @@
       "heroName": "Ursa",
       "slug": "ursa",
       "folder": "ursa_cryogenic_embrace_loadscreen",
-      "image": "/assets/loading-screens/ursa_cryogenic_embrace_loadscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/ursa_cryogenic_embrace_loadscreen/full.jpg",
+      "image": "/assets/loading-screens/ursa_cryogenic_embrace_loadscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/ursa_cryogenic_embrace_loadscreen/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1499,8 +1499,8 @@
       "heroName": "Venomancer",
       "slug": "venomancer",
       "folder": "venomancer_death_poison_venomancerloadingscreen",
-      "image": "/assets/loading-screens/venomancer_death_poison_venomancerloadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/venomancer_death_poison_venomancerloadingscreen/full.jpg",
+      "image": "/assets/loading-screens/venomancer_death_poison_venomancerloadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/venomancer_death_poison_venomancerloadingscreen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1508,8 +1508,8 @@
       "heroName": "Venomancer",
       "slug": "venomancer",
       "folder": "venomancer_hydra_switch_color_venomancer_gahz_loadingscreen",
-      "image": "/assets/loading-screens/venomancer_hydra_switch_color_venomancer_gahz_loadingscreen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/venomancer_hydra_switch_color_venomancer_gahz_loadingscreen/full.jpg",
+      "image": "/assets/loading-screens/venomancer_hydra_switch_color_venomancer_gahz_loadingscreen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/venomancer_hydra_switch_color_venomancer_gahz_loadingscreen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1517,8 +1517,8 @@
       "heroName": "Void Spirit",
       "slug": "void_spirit",
       "folder": "void_spirit_ascetic_guardian_loading_screen",
-      "image": "/assets/loading-screens/void_spirit_ascetic_guardian_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/void_spirit_ascetic_guardian_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/void_spirit_ascetic_guardian_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/void_spirit_ascetic_guardian_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1526,8 +1526,8 @@
       "heroName": "Alchemist",
       "slug": "alchemist",
       "folder": "waaagh_alchemist_loading_screen",
-      "image": "/assets/loading-screens/waaagh_alchemist_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/waaagh_alchemist_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/waaagh_alchemist_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/waaagh_alchemist_loading_screen/full.webp",
       "safeCropScale": 0.44
     },
     {
@@ -1535,8 +1535,8 @@
       "heroName": "Warlock",
       "slug": "warlock",
       "folder": "warlock_tailor_of_burning_puppet_loading_screen",
-      "image": "/assets/loading-screens/warlock_tailor_of_burning_puppet_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/warlock_tailor_of_burning_puppet_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/warlock_tailor_of_burning_puppet_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/warlock_tailor_of_burning_puppet_loading_screen/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1544,8 +1544,8 @@
       "heroName": "Weaver",
       "slug": "weaver",
       "folder": "weaver_devil_ripper_ls",
-      "image": "/assets/loading-screens/weaver_devil_ripper_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/weaver_devil_ripper_ls/full.jpg",
+      "image": "/assets/loading-screens/weaver_devil_ripper_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/weaver_devil_ripper_ls/full.webp",
       "safeCropScale": 1.0
     },
     {
@@ -1553,8 +1553,8 @@
       "heroName": "Windranger",
       "slug": "windrunner",
       "folder": "windranger_wild_wind_loading",
-      "image": "/assets/loading-screens/windranger_wild_wind_loading/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/windranger_wild_wind_loading/full.jpg",
+      "image": "/assets/loading-screens/windranger_wild_wind_loading/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/windranger_wild_wind_loading/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1562,8 +1562,8 @@
       "heroName": "Wraith King",
       "slug": "skeleton_king",
       "folder": "wraith_king_the_immortal_glory_wraith_king_loadingscreen_of_immortal_glory",
-      "image": "/assets/loading-screens/wraith_king_the_immortal_glory_wraith_king_loadingscreen_of_immortal_glory/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/wraith_king_the_immortal_glory_wraith_king_loadingscreen_of_immortal_glory/full.jpg",
+      "image": "/assets/loading-screens/wraith_king_the_immortal_glory_wraith_king_loadingscreen_of_immortal_glory/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/wraith_king_the_immortal_glory_wraith_king_loadingscreen_of_immortal_glory/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1571,8 +1571,8 @@
       "heroName": "Wraith King",
       "slug": "skeleton_king",
       "folder": "wraith_king_tyrant_of_the_emerald_abyss_ls",
-      "image": "/assets/loading-screens/wraith_king_tyrant_of_the_emerald_abyss_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/wraith_king_tyrant_of_the_emerald_abyss_ls/full.jpg",
+      "image": "/assets/loading-screens/wraith_king_tyrant_of_the_emerald_abyss_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/wraith_king_tyrant_of_the_emerald_abyss_ls/full.webp",
       "safeCropScale": 0.68
     },
     {
@@ -1580,8 +1580,8 @@
       "heroName": "Zeus",
       "slug": "zuus",
       "folder": "zeus_lord_of_heaven_zeus_lord_of_heaven_loading_screen",
-      "image": "/assets/loading-screens/zeus_lord_of_heaven_zeus_lord_of_heaven_loading_screen/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/zeus_lord_of_heaven_zeus_lord_of_heaven_loading_screen/full.jpg",
+      "image": "/assets/loading-screens/zeus_lord_of_heaven_zeus_lord_of_heaven_loading_screen/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/zeus_lord_of_heaven_zeus_lord_of_heaven_loading_screen/full.webp",
       "safeCropScale": 0.52
     },
     {
@@ -1589,8 +1589,8 @@
       "heroName": "Zeus",
       "slug": "zuus",
       "folder": "zeus_the_olympus_champions_glory_ls",
-      "image": "/assets/loading-screens/zeus_the_olympus_champions_glory_ls/face-free-crop.png",
-      "fullImage": "/assets/loading-screens-full/zeus_the_olympus_champions_glory_ls/full.jpg",
+      "image": "/assets/loading-screens/zeus_the_olympus_champions_glory_ls/face-free-crop.webp",
+      "fullImage": "/assets/loading-screens-full/zeus_the_olympus_champions_glory_ls/full.webp",
       "safeCropScale": 0.68
     }
   ],

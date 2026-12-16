@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const p='D:/DotaGuess-Workspace/Dota 3.0/src/components/HomePage.tsx';
+let s=fs.readFileSync(p,'utf8');
+s=s.replace("import * as THREE from 'three'","import * as THREE from 'three'\nimport { createRealmWorld } from '../game/realmWorld'");
+const a=s.indexOf('function createWorld(');
+const b=s.indexOf('\nexport default function HomePage',a);
+if(a<0||b<0) throw new Error('Could not locate old world function');
+s=s.slice(0,a)+s.slice(b);
+s=s.replace('createWorld(host.current,setActiveId,onNavigate,()=>setSecret(v=>!v))','createRealmWorld(host.current,modes,setActiveId,onNavigate,()=>setSecret(v=>!v))');
+fs.writeFileSync(p,s,'utf8');
+console.log('HomePage wired to new Dota battlefield world module');

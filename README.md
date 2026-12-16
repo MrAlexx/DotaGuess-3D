@@ -1,4 +1,4 @@
-﻿# DotaGuess-3D
+# DotaGuess-3D
 
 **DotaGuess** is a Ukrainian-first Dota 2 hero quiz portal with a cinematic, Dota-inspired interface.
 
@@ -8,10 +8,16 @@
 - **Abilities** — identify heroes from their abilities, with an optional grayscale presentation.
 - **Loading Screens** — identify a hero from a cropped loading screen; reveal the full artwork after a correct answer.
 - **Chronicles** — Dota lore quiz with difficulty selection, four answer choices, question artwork, XP and an archive.
-- **Comics Chronicles** — a separate lore experience focused on official comic material.
 - **Model Gallery** — browse available 3D hero models.
 
 The Chronicles bank combines 27 original questions and 107 reviewed additions (134 total), with 107 corresponding local question images.
+
+## Product status and direction
+
+- The 3D-map concept has been discontinued; do not integrate or rebuild map assets.
+- The homepage is being replanned around interactive Dota 2 hero models. It is not a map, and implementation must wait for the user's approval of the concept.
+- Profile and Achievements / Hall of Fame exist only as initial implementations and are not finished or approved as final.
+- Current priorities and verified status are maintained in `docs/ROADMAP.md` and `docs/STATUS.md`.
 
 ## Tech stack
 - React 19 + TypeScript

@@ -131,3 +131,138 @@
 .hero-lore-options button:nth-child(4),
 .hero-lore-options button:nth-child(4):hover:not(:disabled){background-position:100% 100% !important}
 .hero-lore-options button:hover:not(:disabled){transform:none !important;filter:none !important;background-size:200% 200% !important}
+
+/* DotaGuess 3.0 visual corrections — answer scale, equal image treatment and clear XP hierarchy. */
+.premium-lore-hero { position:relative; isolation:isolate; }
+.premium-lore-hero .premium-lore-ornament { right:20%; top:52%; opacity:.72; pointer-events:none; }
+.premium-lore-hero .hero-lore-title-row { position:relative; z-index:1; }
+.premium-lore-hero .hero-lore-xp {
+  position:relative; z-index:2; flex:0 0 132px; min-width:132px;
+  padding:12px 8px 12px 20px; margin-left:8px;
+  border-left:1px solid rgba(205,168,112,.38);
+  background:linear-gradient(90deg,rgba(17,22,23,.12),rgba(17,22,23,.48));
+}
+.premium-lore-hero .hero-lore-xp strong { font-size:38px; line-height:1.05; white-space:nowrap; }
+.premium-lore-hero .hero-lore-xp span { display:block; margin-top:5px; white-space:nowrap; font-size:9px; }
+
+.premium-lore-game { padding:27px 32px 28px; }
+.premium-lore-game .hero-lore-question { max-width:900px; margin:15px 0 19px; font-size:clamp(24px,2.35vw,30px); line-height:1.25; }
+.premium-lore-game .hero-lore-options {
+  width:100%; max-width:960px; margin:0 auto;
+  grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;
+}
+.premium-lore-game .hero-lore-options button {
+  min-height:0; aspect-ratio:2.75 / 1; padding:15px 17px;
+  align-items:flex-start; gap:11px; font-size:15px;
+}
+.hero-lore-options button::before {
+  z-index:0 !important;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(5,8,12,.22),rgba(5,8,12,.12) 72%,rgba(5,8,12,.08)),
+             linear-gradient(0deg,rgba(3,5,8,.08),rgba(3,5,8,.02)) !important;
+}
+.hero-lore-options button > .hero-lore-option-letter,
+.hero-lore-options button > .hero-lore-option-label {
+  position:relative; z-index:1;
+}
+.hero-lore-options button > .hero-lore-option-letter {
+  flex:0 0 30px; width:30px; height:30px;
+}
+.hero-lore-options button > .hero-lore-option-label {
+  display:block; min-width:0; padding-top:4px; line-height:1.35;
+}
+.hero-lore-options button.dimmed { filter:none !important; opacity:1 !important; }
+.premium-lore-game .hero-lore-options button.dimmed::before { background:linear-gradient(90deg,rgba(5,8,12,.22),rgba(5,8,12,.12) 72%,rgba(5,8,12,.08)),linear-gradient(0deg,rgba(3,5,8,.08),rgba(3,5,8,.02)) !important; }
+
+@media(max-width:900px) {
+  .premium-lore-hero .premium-lore-ornament { right:23%; opacity:.5; }
+  .premium-lore-game .hero-lore-options { max-width:100%; }
+  .premium-lore-game .hero-lore-options button { aspect-ratio:2.2 / 1; }
+}
+@media(max-width:650px) {
+  .premium-lore-hero .premium-lore-ornament { right:18%; opacity:.28; }
+  .premium-lore-hero .hero-lore-xp { flex-basis:88px; min-width:88px; padding:9px 0 9px 10px; }
+  .premium-lore-hero .hero-lore-xp strong { font-size:27px; }
+  .premium-lore-hero .hero-lore-xp span { font-size:7px; letter-spacing:.12em; }
+  .premium-lore-game { padding:22px 18px; }
+  .premium-lore-game .hero-lore-options button { aspect-ratio:1.65 / 1; min-height:112px; padding:12px 10px; }
+}
+/* Answer text is a separate foreground layer; reset the shared letter-badge sizing. */
+.hero-lore-options button > .hero-lore-option-letter {
+  display:grid; place-items:center; flex:0 0 30px;
+  width:30px; height:30px; padding:0;
+  border:1px solid rgba(230,207,169,.65);
+  background:rgba(8,11,15,.72); color:#f3dfbc;
+  font:14px Georgia,serif; text-shadow:none;
+}
+.hero-lore-options button > .hero-lore-option-label {
+  display:block; flex:1 1 auto; width:auto; height:auto; min-width:0;
+  margin:0; padding:4px 0 0; border:0;
+  background:transparent; color:#f0e8d9;
+  font-size:clamp(15px,1.2vw,17px); font-weight:600; line-height:1.35;
+  text-shadow:0 2px 5px #000;
+}
+.hero-lore-options button > b { position:relative; z-index:2; }
+
+/* Balance the naturally darker image quadrants without changing their crop. */
+.hero-lore-options button::after {
+  content:""; position:absolute; inset:0; z-index:1;
+  pointer-events:none; background:rgba(255,255,255,.4);
+  mix-blend-mode:screen; opacity:0;
+}
+.hero-lore-options button:nth-child(2)::after { opacity:.30; }
+.hero-lore-options button:nth-child(3)::after { opacity:.40; }
+.hero-lore-options button:nth-child(4)::after { opacity:.38; }
+/* Hover emphasis belongs to the letter badge only, never the answer text. */
+.hero-lore-options button:hover:not(:disabled) > .hero-lore-option-label {
+  transform:none !important; border:0 !important;
+  background:transparent !important; box-shadow:none !important;
+  color:#f0e8d9 !important;
+}
+.hero-lore-options button:hover:not(:disabled) > .hero-lore-option-letter {
+  transform:translate(1px,-1px) scale(1.06) !important;
+  border-color:#e7bd78; color:#ffe4b4;
+  background:rgba(35,27,18,.94);
+  box-shadow:0 0 0 3px rgba(214,169,99,.14),0 0 14px rgba(214,169,99,.28);
+}
+/* Disabled answer choices keep identical image exposure after a selection. */
+.hero-lore-options button:disabled { opacity:1 !important; }
+/* The active question card owns the upper interaction layer when sections meet. */
+.premium-lore-game { position:relative; z-index:2; }
+.premium-lore-hero { position:relative; z-index:1; }
+/* Every A–D answer marker uses the same illuminated resting state. */
+.hero-lore-options button > .hero-lore-option-letter {
+  border-color:#e7bd78; color:#ffe4b4;
+  background:rgba(35,27,18,.94);
+  box-shadow:0 0 0 3px rgba(214,169,99,.14),0 0 14px rgba(214,169,99,.28);
+  transform:none !important;
+}
+.hero-lore-options button:hover:not(:disabled) > .hero-lore-option-letter {
+  transform:none !important;
+}
+/* Unified Chronicles answer-card treatment: identical tint and layering for A-D. */
+.hero-lore-options button::before {
+  z-index:1 !important;
+  background:linear-gradient(90deg,rgba(5,8,12,.48),rgba(5,8,12,.30) 72%,rgba(5,8,12,.24)),
+             linear-gradient(0deg,rgba(3,5,8,.18),rgba(3,5,8,.08)) !important;
+}
+.hero-lore-options button::after {
+  content:none !important;
+  display:none !important;
+}
+.hero-lore-options button > .hero-lore-option-letter,
+.hero-lore-options button > .hero-lore-option-label,
+.hero-lore-options button > b {
+  position:relative !important;
+  z-index:2 !important;
+}
+.hero-lore-options button > .hero-lore-option-letter {
+  border-color:rgba(231,189,120,.82) !important;
+  color:#ffe4b4 !important;
+  background:rgba(24,20,15,.88) !important;
+  box-shadow:0 0 0 2px rgba(214,169,99,.12),0 2px 8px rgba(0,0,0,.38) !important;
+}
+.hero-lore-options button > .hero-lore-option-label {
+  color:#f0e8d9 !important;
+  text-shadow:0 2px 6px rgba(0,0,0,.95) !important;
+}

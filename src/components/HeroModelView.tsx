@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Hero } from '../types'
+import { useTranslation } from '../i18n'
 
 // Load the viewer code when the current round is known, well before victory.
 let viewerModulePromise: Promise<typeof import('dota-loadout')> | null = null
@@ -20,16 +21,36 @@ export function preloadHeroModel(modelId: string | null | undefined) {
       if (!response.ok) return
       const manifest = await response.json() as Record<string, unknown>
       const files = new Set<string>()
-      const visit = (value: unknown) => {
-        if (typeof value === 'string') {
-          if (/\.(?:glb|webp|png|jpe?g|ktx2|bin)(?:[?#].*)?$/i.test(value)) files.add(value)
-        } else if (Array.isArray(value)) {
-          value.forEach(visit)
-        } else if (value && typeof value === 'object') {
-          Object.values(value as Record<string, unknown>).forEach(visit)
+      const addFile = (value: unknown, prefix = '') => {
+        if (typeof value === 'string' && /\.(?:glb|webp|png|jpe?g|ktx2|bin)(?:[?#].*)?$/i.test(value)) {
+          files.add(prefix + value.replace(/^\/+/, ''))
         }
       }
-      visit(manifest)
+      const values = (value: unknown) => value && typeof value === 'object' && !Array.isArray(value)
+        ? Object.values(value as Record<string, unknown>)
+        : []
+
+      // The loadout service keeps hero models at their manifest paths, hero materials under
+      // textures/, and particle textures under fx/. Resolve each namespace explicitly instead
+      // of treating every filename in the manifest as a file at the hero root.
+      for (const file of values(manifest.models)) addFile(file)
+      for (const material of values(manifest.materials)) {
+        if (!material || typeof material !== 'object') continue
+        const record = material as Record<string, unknown>
+        for (const key of ['color', 'masks', 'specular', 'normal', 'detail', 'fresnel', 'cube']) {
+          addFile(record[key], 'textures/')
+        }
+      }
+      for (const texture of values(manifest.textures)) {
+        if (texture && typeof texture === 'object') addFile((texture as Record<string, unknown>).file, 'fx/')
+      }
+      const extraModels = [
+        ...(Array.isArray(manifest.props) ? manifest.props : []),
+        ...values(manifest.fxModels),
+      ]
+      for (const model of extraModels) {
+        if (model && typeof model === 'object') addFile((model as Record<string, unknown>).file)
+      }
       const urls = [...files].map(file => new URL(file, root).href)
       // Warm the browser HTTP cache before the player wins. A small concurrency
       // limit avoids a burst of requests and keeps the active game responsive.
@@ -55,6 +76,7 @@ type Props = {
 }
 
 export default function HeroModelView({ hero, modelId, showHint = true, onSettled }: Props) {
+  const { t } = useTranslation()
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const [loading, setLoading] = useState(true)
   const [progress, setProgress] = useState(0)
@@ -119,22 +141,22 @@ export default function HeroModelView({ hero, modelId, showHint = true, onSettle
 
   return (
     <div className="hero-model-stage">
-      <canvas ref={canvasRef} aria-label={`3D-модель героя ${hero.name}`} />
+      <canvas ref={canvasRef} aria-label={`${t('3D character model')} ${hero.name}`} />
       {loading && !error && (
         <div className="hero-model-status">
           <span className="model-spinner" />
-          <b>Завантаження 3D-моделі</b>
-          <small>{progress > 0 ? `${Math.round(progress * 100)}%` : 'Підключення до бібліотеки dota-loadout…'}</small>
+          <b>{t('Loading 3D model')}</b>
+          <small>{progress > 0 ? `${Math.round(progress * 100)}%` : t('Connecting to the dota-loadout library…')}</small>
         </div>
       )}
       {error && (
         <div className="hero-model-fallback">
           <img src={hero.image} alt="" />
-          <b>{modelId ? '3D-модель тимчасово недоступна' : 'Для цього героя ще немає готової 3D-моделі'}</b>
-          <small>{modelId ? 'Перевір підключення до бібліотеки.' : 'Цього героя додамо окремо пізніше.'}</small>
+          <b>{modelId ? t('3D model temporarily unavailable') : t('No 3D model is available for this hero yet')}</b>
+          <small>{modelId ? t('Check the library connection.') : t('This hero will be added separately later.')}</small>
         </div>
       )}
-      {showHint && <div className="hero-model-hint">Перетягни мишкою — обертання · Коліщатко — масштаб</div>}
+      {showHint && <div className="hero-model-hint">{t('Drag to rotate · Scroll to zoom')}</div>}
     </div>
   )
 }

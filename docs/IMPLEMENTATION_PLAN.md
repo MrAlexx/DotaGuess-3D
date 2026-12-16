@@ -1,4 +1,7 @@
-# First playable MVP — implementation plan
+# HISTORICAL — First playable MVP implementation plan
+
+> Цей документ описує початковий Classic MVP і зберігається як історична технічна довідка. Він не є актуальним планом розвитку DotaGuess 3.0. Поточний roadmap: `docs/ROADMAP.md`; фактичний стан: `docs/STATUS.md`.
+
 
 ## Goal
 Ship a playable daily Classic mode with accurate hero data, accessible hero search, clear comparison feedback, local stats and shareable results. Keep the app static-first; make the daily answer server-side if answer secrecy is required.

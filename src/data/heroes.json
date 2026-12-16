@@ -2598,7 +2598,7 @@
   },
   {
     "id": 76,
-    "name": "Outworld Devourer",
+    "name": "Outworld Destroyer",
     "slug": "obsidian_destroyer",
     "aliases": [
       "od",
@@ -4245,7 +4245,7 @@
   },
   {
     "id": 131,
-    "name": "Ring Master",
+    "name": "Ringmaster",
     "slug": "ringmaster",
     "aliases": [
       "rm",

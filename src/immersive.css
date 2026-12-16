@@ -1330,7 +1330,7 @@ body{background:#0d0e10!important;color:var(--dota-text)!important;font-family:G
  background:
   linear-gradient(90deg,#111214 0%,#151516 34%,#151516d9 53%,#15151640 100%),
   linear-gradient(0deg,#0c0d0f88,#0c0d0f33),
-  url("/assets/loading-screens-full/artgerm_axe/full.jpg") right 38%/auto 125% no-repeat,
+  url("/assets/loading-screens-full/artgerm_axe/full.webp") right 38%/auto 125% no-repeat,
   linear-gradient(135deg,#29251f,#101214 65%)!important;
  box-shadow:0 22px 60px #000b,inset 0 1px #ffffff1b!important;
 }
@@ -1553,7 +1553,7 @@ body{background:#0d0e10!important;color:var(--dota-text)!important;font-family:G
 
 /* Final ambient composition: existing Dota 2 loading-screen art under the ember loop. */
 html,body{background:#08090b!important}
-.ambient-background{background:#08090b url('/assets/loading-screens-full/artgerm_axe/full.jpg') center 34%/cover no-repeat!important}
+.ambient-background{background:#08090b url('/assets/loading-screens-full/artgerm_axe/full.webp') center 34%/cover no-repeat!important}
 .ambient-background:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#090a0d99 0%,#090a0d70 34%,#090a0d88 72%,#08090beF 100%),linear-gradient(90deg,#08090b99,transparent 28%,transparent 72%,#08090b99);animation:none!important}
 .ambient-background:after{content:"";position:absolute;inset:-12%;background:radial-gradient(ellipse at 52% 38%,#b17a3d18,transparent 44%),radial-gradient(ellipse at 18% 74%,#356d741c,transparent 38%),linear-gradient(110deg,transparent 30%,#d6a15b0a 48%,transparent 66%);filter:blur(28px);animation:ambientMist 26s ease-in-out infinite alternate}
 .ambient-background video{z-index:1;opacity:.12!important;mix-blend-mode:screen;filter:saturate(.6) contrast(1.1)}
@@ -1581,11 +1581,11 @@ html,body{background:#08090b!important}
 @media(max-width:700px){.loading-screen-victory-art{object-fit:cover}.loading-screen-victory-shade{background:linear-gradient(0deg,#07090cf2 0%,#07090cbb 54%,#07090c44 100%)}.loading-screen-victory-content{align-self:end;justify-self:center;margin:0 14px 26px;padding:24px;width:calc(100vw - 28px)}}
 @media(prefers-reduced-motion:reduce){.ambient-background video{display:none}.loading-screen-victory-content{animation:none}}
 
-.ambient-background{background-image:linear-gradient(180deg,#08090bd9 0%,#08090b8c 38%,#08090bce 100%),url('/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.jpg')!important;background-position:center,center 42%!important;background-size:cover,cover!important;background-blend-mode:normal,multiply!important}
+.ambient-background{background-image:linear-gradient(180deg,#08090bd9 0%,#08090b8c 38%,#08090bce 100%),url('/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.webp')!important;background-position:center,center 42%!important;background-size:cover,cover!important;background-blend-mode:normal,multiply!important}
 .ambient-background:before{background:linear-gradient(180deg,#08090b99 0%,#08090b55 35%,#08090bc9 100%),linear-gradient(90deg,#08090b99,transparent 30%,transparent 70%,#08090b99)!important}
 .ambient-background video{opacity:.1!important}
 
-.ambient-background{background-image:linear-gradient(180deg,#08090b66 0%,#08090b3d 38%,#08090b77 100%),url('/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.jpg')!important;background-blend-mode:normal,normal!important}
+.ambient-background{background-image:linear-gradient(180deg,#08090b66 0%,#08090b3d 38%,#08090b77 100%),url('/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.webp')!important;background-blend-mode:normal,normal!important}
 .ambient-background:before{background:linear-gradient(180deg,#08090b40 0%,#08090b22 36%,#08090b70 100%),linear-gradient(90deg,#08090b66,transparent 30%,transparent 70%,#08090b66)!important}
 
 /* HIGH-IMPACT VICTORY CELEBRATION — stronger light, larger bursts, sustained while the result is open */
@@ -1721,3 +1721,63 @@ html,body{background:#08090b!important}
 @media(max-width:650px){.quotes-page.app-shell,.ability-page.app-shell{padding:0 12px 32px}.quotes-page .daily-heading,.ability-page .daily-heading{padding:44px 0 27px;align-items:center;gap:12px}.quotes-page .daily-heading h1,.ability-page .daily-heading h1{font-size:38px}.quotes-page .daily-heading p,.ability-page .daily-heading p{font-size:12px}.quotes-page .quotes-score,.ability-page .ability-score{min-width:72px;padding:9px}.quotes-page .quotes-score strong,.ability-page .ability-score strong{font-size:23px}.quotes-page .round-selector,.ability-page .round-selector{gap:6px;margin-bottom:16px}.quotes-page .round-tab,.ability-page .round-tab{grid-template-columns:1fr;justify-items:center;text-align:center;padding:9px 4px;gap:4px}.quotes-page .round-tab>span:first-child,.ability-page .round-tab>span:first-child{grid-row:auto;width:31px;height:31px}.quotes-page .round-tab b,.ability-page .round-tab b{font-size:12px}.quotes-page .round-tab small,.ability-page .round-tab small{font-size:8px}.quotes-page .game-panel,.ability-page .game-panel{padding:18px 13px}.quotes-page .quotes-panel-title h2,.ability-page .ability-panel-title h2{font-size:22px}}
 
 .home-chronicles-cta{display:flex;justify-content:flex-end;margin-top:16px}
+.secret-shop-clue{display:flex;align-items:center;justify-content:center;gap:34px;max-width:720px;margin:26px auto 24px;padding:24px 28px;background:linear-gradient(145deg,#292923,#171a1a);border:1px solid #8d795744;box-shadow:inset 0 1px #ffffff12,0 12px 30px #0006;clip-path:polygon(2% 0,98% 1%,100% 7%,99% 92%,96% 100%,4% 99%,0 92%,1% 7%)}
+.secret-shop-icon-frame{position:relative;display:grid;place-items:center;flex:0 0 164px;width:164px;height:164px;padding:10px;background:linear-gradient(145deg,#82704f,#292a24 28%,#0d1112 72%,#756044);border:1px solid #c1a16a;box-shadow:inset 0 0 0 3px #0c1111,0 0 24px #c29a4b22}
+.secret-shop-icon-frame:before{content:'';position:absolute;inset:5px;border:1px solid #d5bb8055;pointer-events:none}
+.secret-shop-icon-frame img{width:100%;height:100%;object-fit:cover;image-rendering:auto;border:1px solid #bca16c66}
+.secret-shop-clue-copy{display:grid;gap:9px;min-width:0}
+.secret-shop-clue-copy>span{color:#d4b47b;font-size:9px;font-weight:800;letter-spacing:.2em}
+.secret-shop-clue-copy b{color:#eee9dc;font:500 clamp(22px,3vw,32px) Georgia,serif}
+.secret-shop-clue-copy small{color:#aeb6b3;font-size:12px;line-height:1.5}
+.secret-shop-page .ability-search{max-width:620px}
+.secret-shop-page .ability-suggestions button{min-height:58px}
+.secret-shop-page .ability-suggestions button img{width:42px;height:42px;object-fit:cover;border:1px solid #8f805b66}
+.secret-shop-success{display:flex;align-items:center;gap:14px;max-width:720px;margin:20px auto 4px;padding:15px 18px;border:1px solid #739c6b88;background:linear-gradient(110deg,#1d3026,#17211e);color:#a9d49a}
+.secret-shop-success>div{display:grid;gap:4px;flex:1;min-width:0}
+.secret-shop-success b{color:#dcebd3;font:18px Georgia,serif}
+.secret-shop-success span{color:#b1c2ad;font-size:11px}
+.secret-shop-success button{display:flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #8b9c6d;background:#303a2b;color:#e4d4ad;font-size:11px;cursor:pointer}
+@media(max-width:650px){.secret-shop-clue{flex-direction:column;gap:17px;padding:18px}.secret-shop-icon-frame{flex-basis:148px;width:148px;height:148px}.secret-shop-clue-copy{text-align:center}.secret-shop-success{flex-wrap:wrap}.secret-shop-success button{width:100%;justify-content:center}}
+
+
+/* Shared autocomplete scroll restoration */
+
+.ability-search{position:relative!important;z-index:40!important}
+.ability-suggestions,[class*="suggestions"][role="listbox"],[class*="autocomplete"][role="listbox"]{position:absolute;z-index:1000!important;top:100%;left:0;right:0;max-height:min(38vh,240px)!important;overflow-x:hidden!important;overflow-y:auto!important;clip-path:none!important;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b08a58 #141a1d;box-shadow:0 14px 30px #000d}
+.ability-suggestions::-webkit-scrollbar,[class*="suggestions"][role="listbox"]::-webkit-scrollbar{width:8px}
+.ability-suggestions::-webkit-scrollbar-track,[class*="suggestions"][role="listbox"]::-webkit-scrollbar-track{background:#111719}
+.ability-suggestions::-webkit-scrollbar-thumb,[class*="suggestions"][role="listbox"]::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#c5a16b,#735333);border:2px solid #111719;border-radius:8px}
+.ability-suggestions button,[class*="suggestions"][role="listbox"] button{min-height:48px}
+.game-panel:has(.ability-search),.game-panel:has([role="listbox"]){overflow:visible!important;clip-path:none!important}
+.realm-choice-symbol svg{display:block;width:29px;height:29px;overflow:visible;filter:drop-shadow(0 0 7px #c89b5680)}
+@media(max-width:900px){.realm-portals{grid-template-columns:repeat(6,minmax(124px,1fr))!important}}
+@media(max-width:700px){.realm-portals{grid-template-columns:repeat(6,148px)!important}}
+
+/* Loading-screen autocomplete used to inherit the art-frame clipping mask. */
+.loading-screen-suggestions[role="listbox"]{clip-path:none!important;max-height:min(38vh,240px)!important;overflow-y:auto!important}
+.loading-screen-game:has(.loading-screen-suggestions){clip-path:none!important;overflow:visible!important}
+
+/* Keep hero/item autocomplete in document flow so it never covers history or rules. */
+.quote-search .quote-suggestions,
+.ability-search .ability-suggestions {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 100%;
+  max-height: min(38vh, 240px) !important;
+  margin-top: 6px;
+  z-index: 2 !important;
+}
+.quote-search,
+.ability-search { z-index: 2 !important; }.guess-form .suggestions {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 100%;
+  margin-top: 6px;
+  z-index: 2 !important;
+}

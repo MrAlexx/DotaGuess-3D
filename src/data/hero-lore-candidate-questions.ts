@@ -16,7 +16,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Легіон Мертвого бога був хрестовим походом із метою замінити місцеві культи вченням Невмирущого Владики. Про золото, данину чи знищення магії в біографії не йдеться: покінчити з магією присягнув уже сам уцілілий юнак, майбутній Anti-Mage.",
     "source": "https://www.dota2.com/hero/anti-mage",
-    "image": "/assets/chronicles/questions/lore-a-001.jpg",
+    "image": "/assets/chronicles/questions/lore-a-001.webp",
     "imageAlt": "Монах і храмовий охоронець на тлі гірського монастиря."
   },
   {
@@ -33,7 +33,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Біографія згадує сім років кампанії Тисячі Гірських Озер, під час якої слава Axe зростала, а кількість побратимів неухильно меншала. Війна Великих Кордонів належить до історії Dark Seer, Різанина Відступників — до історії дому Ambry, а Острів Масок — до вигнання Juggernaut.",
     "source": "https://www.dota2.com/hero/axe",
-    "image": "/assets/chronicles/questions/lore-a-002.jpg",
+    "image": "/assets/chronicles/questions/lore-a-002.webp",
     "imageAlt": "Похідний наметовий табір у сухому степу, без людей і прапорів"
   },
   {
@@ -50,7 +50,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Bane, відомий також як Atropos, народився з північних жахів богині Нікташі, вирвався з її сну й викрав собі туманну подобу. Селемена — богиня Місяця з біографій Mirana та Luna, Веродіція — богиня лісів із біографії Nature's Prophet, а морська богиня — мати Medusa.",
     "source": "https://www.dota2.com/hero/bane",
-    "image": "/assets/chronicles/questions/lore-a-003.jpg",
+    "image": "/assets/chronicles/questions/lore-a-003.webp",
     "imageAlt": "Нічне небо з чорнильними хмарами й тонким серпом місяця над кам'янистою пусткою"
   },
   {
@@ -67,7 +67,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Хлопець, який різав стебла на родинному полі, висковзнув із хватки кажана, видерся йому на спину й зарубав його тими самими знаряддями. Саме відчуття польоту в тій сутичці й стало початком його покликання.",
     "source": "https://www.dota2.com/hero/batrider",
-    "image": "/assets/chronicles/questions/lore-a-004.jpg",
+    "image": "/assets/chronicles/questions/lore-a-004.webp",
     "imageAlt": "Поле зі снопами скошеної трави на узліссі джунглів"
   },
   {
@@ -84,7 +84,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Істота говорила без руху вуст і просила лише одного — свободи. Король відповів сміхом, наказав їй розважати двір, а за відмову вдарив її Божевільним Скіпетром і відіслав до загородки.",
     "source": "https://www.dota2.com/hero/beastmaster",
-    "image": "/assets/chronicles/questions/lore-a-005.jpg",
+    "image": "/assets/chronicles/questions/lore-a-005.webp",
     "imageAlt": "Кам'яний двір королівського палацу під похмурим небом"
   },
   {
@@ -101,7 +101,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Зет, третій уламок первісного розуму, зібрав усю свою силу, в один спалах подолав братів і злив ворогуючі аспекти в зоряну сферу, а потім жбурнув її в темряву. Так постала в'язниця, що стала місяцем. Першу угоду порушило Світло, а серце металевої зорі — матеріал, з якого створили Dawnbreaker.",
     "source": "https://www.dota2.com/hero/arcwarden",
-    "image": "/assets/chronicles/questions/lore-a-006.jpg",
+    "image": "/assets/chronicles/questions/lore-a-006.webp",
     "imageAlt": "Кам'яниста рівнина під зоряним небом, без постатей"
   },
   {
@@ -118,7 +118,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Біографія називає Strygwyr ритуально дозволеним мисливцем і Гончаком Здертих Близнюків, які потребують океанів крові. Легіон Мертвого бога — з історії Anti-Mage, орден Ойо — з історії Brewmaster, а Сутерес — король-маг із біографії Clinkz.",
     "source": "https://www.dota2.com/hero/bloodseeker",
-    "image": "/assets/chronicles/questions/lore-a-007.jpg",
+    "image": "/assets/chronicles/questions/lore-a-007.webp",
     "imageAlt": "Кам'яні жертовники на високогірному плато під сухим вітром"
   },
   {
@@ -135,7 +135,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Серед подвигів, які переповідають про Gondar, згадано, що саме він поклав край кар'єрі Soruq the Hunter, засудженого за вбивство улюбленого пекельного змія принца. Голову й скіпетр короля Гоффа приніс Gondar, а не Soruq, і бунтівні табори в Гайсіті теж були справою Gondar.",
     "source": "https://www.dota2.com/hero/bountyhunter",
-    "image": "/assets/chronicles/questions/lore-a-008.jpg",
+    "image": "/assets/chronicles/questions/lore-a-008.webp",
     "imageAlt": "Вузька стежка в сухому лісі під вечірнім світлом"
   },
   {
@@ -152,7 +152,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Дев'ять днів Mangix пив і бився зі старшим майстром, а дев'ять ночей вони хиталися й кружляли, аж поки старий не впав у п'яний сон. Лише тоді Mangix назвали новим Brewmaster.",
     "source": "https://www.dota2.com/hero/brewmaster",
-    "image": "/assets/chronicles/questions/lore-a-009.jpg",
+    "image": "/assets/chronicles/questions/lore-a-009.webp",
     "imageAlt": "Кубки й бочки в напівтемному пивоварному залі"
   },
   {
@@ -169,7 +169,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Після бійки, у якій рахунок так і лишився несплаченим, Bristleback уперше взявся тренуватися і зрозумів: його шипи роблять спину зброєю. Тому «ніколи не повертайся спиною до бійки» для нього перестало бути правилом.",
     "source": "https://www.dota2.com/hero/bristleback",
-    "image": "/assets/chronicles/questions/lore-a-010.jpg",
+    "image": "/assets/chronicles/questions/lore-a-010.webp",
     "imageAlt": "Порожній таверновий стіл із недопитими кухлями під тьмяною лампою"
   },
   {
@@ -186,7 +186,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Терпіння Black Arachnia уривалося не через самого візира, а через те, що один з її павучат загинув під ногою прибульця. Тоді вона вирушила на поверхню, щоб знищити кожного можливого загарбника. Піраміду візир звів сам, а гора Піротеос — згаслий вулкан.",
     "source": "https://www.dota2.com/hero/broodmother",
-    "image": "/assets/chronicles/questions/lore-a-011.jpg",
+    "image": "/assets/chronicles/questions/lore-a-011.webp",
     "imageAlt": "Павутиння в темному кам'яному тунелі, без істот"
   },
   {
@@ -203,7 +203,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Здобувши великий пояс Омексе й лишившись без суперників, Warrunner відчув лише порожнечу. Тому він полишив арену, щоб довести, що є найбільшим бійцем, який будь-коли жив.",
     "source": "https://www.dota2.com/hero/centaurwarrunner",
-    "image": "/assets/chronicles/questions/lore-a-012.jpg",
+    "image": "/assets/chronicles/questions/lore-a-012.webp",
     "imageAlt": "Піщана арена на світанку, порожні трибуни"
   },
   {
@@ -220,7 +220,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Chaos Knight — найстаріший із давніх Фундаменталів, і він полює на істоту, яку знає лише як «Світло»: колись вона пішла з первісного краю всупереч першій угоді. Даматрікс належить до історії Dark Seer, Зет — до Arc Warden, а Мальраун — до Kunkka й Tidehunter.",
     "source": "https://www.dota2.com/hero/chaosknight",
-    "image": "/assets/chronicles/questions/lore-a-013.jpg",
+    "image": "/assets/chronicles/questions/lore-a-013.webp",
     "imageAlt": "Тріщини в кам'яній підлозі давно покинутого залу"
   },
   {
@@ -237,7 +237,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Переможений Chen став на коліна й з покорою підставив шию під меч. Кат зупинив удар, вражений його мужністю, і замість смерті Chen отримав вибір — загинути чи прийняти віру. Локути ж були вже перебиті лицарями.",
     "source": "https://www.dota2.com/hero/chen",
-    "image": "/assets/chronicles/questions/lore-a-014.jpg",
+    "image": "/assets/chronicles/questions/lore-a-014.webp",
     "imageAlt": "Пустельний караванний шлях під жорстким сонцем"
   },
   {
@@ -254,7 +254,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Король-маг оголосив незламне закляття: кожному, хто вб'є демона, буде дароване Життя без кінця. Clinkz не знав про це закляття, коли пішов у бій, і саме воно спрацювало в мить його загибелі.",
     "source": "https://www.dota2.com/hero/clinkz",
-    "image": "/assets/chronicles/questions/lore-a-015.jpg",
+    "image": "/assets/chronicles/questions/lore-a-015.webp",
     "imageAlt": "Чорні смоляні ями серед похмурого лісу"
   },
   {
@@ -271,7 +271,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Біографія прямо каже, що Rattletrap походить із того самого далекого роду, що й Sniper із Tinker, і, як багато представників Кінового народу, компенсує малий зріст механізмами та кмітливістю.",
     "source": "https://www.dota2.com/hero/clockwerk",
-    "image": "/assets/chronicles/questions/lore-a-016.jpg",
+    "image": "/assets/chronicles/questions/lore-a-016.webp",
     "imageAlt": "Майстерня годинникаря з розібраними шестернями на верстаті"
   },
   {
@@ -288,7 +288,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Після довгого навчання чарівник оголосив Rylai готовою до самостійної практики й залишив її замість себе, а сам спустився в Голубий льодовик, щоб проспати там тисячу років.",
     "source": "https://www.dota2.com/hero/crystalmaiden",
-    "image": "/assets/chronicles/questions/lore-a-017.jpg",
+    "image": "/assets/chronicles/questions/lore-a-017.webp",
     "imageAlt": "Покинута кам'яна келія з вузьким вікном"
   },
   {
@@ -305,7 +305,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Ish'Kafel був великим генералом свого народу й відданим захисником бога-короля Даматрікса. Останній Король Слом належить до історій Beastmaster і Lycan, королева Імперія — до біографії Kez, а Сутерес — до Clinkz.",
     "source": "https://www.dota2.com/hero/darkseer",
-    "image": "/assets/chronicles/questions/lore-a-018.jpg",
+    "image": "/assets/chronicles/questions/lore-a-018.webp",
     "imageAlt": "Стіна з чорного каменю, складена без розчину"
   },
   {
@@ -322,7 +322,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Mireska спалила родинний маєток і вирушила в мандри як шахрайка разом зі своїм вогником Jex. Жодного брата, вовка чи слуги в її біографії немає.",
     "source": "https://www.dota2.com/hero/darkwillow",
-    "image": "/assets/chronicles/questions/lore-a-019.jpg",
+    "image": "/assets/chronicles/questions/lore-a-019.webp",
     "imageAlt": "Згарище маєтку й покинута кам'яна брама"
   },
   {
@@ -339,7 +339,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Valora була викувана з серця молодої металевої зорі й оживлена золотим подихом Дітей Світла. Уламок місяця пов'язаний з історією Arc Warden, а давні титани — з Elder Titan.",
     "source": "https://www.dota2.com/hero/dawnbreaker",
-    "image": "/assets/chronicles/questions/lore-a-020.jpg",
+    "image": "/assets/chronicles/questions/lore-a-020.webp",
     "imageAlt": "Ковальське горно з розпеченим металом і іскрами"
   },
   {
@@ -356,7 +356,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Dazzle був наймолодшим у своєму племені, хто просив дозволу на обряд тіней, і старійшини відмовили саме через вік. Зрештою вони поступилися, відчувши в ньому щось особливе.",
     "source": "https://www.dota2.com/hero/dazzle",
-    "image": "/assets/chronicles/questions/lore-a-021.jpg",
+    "image": "/assets/chronicles/questions/lore-a-021.webp",
     "imageAlt": "Ритуальне вогнище вночі, без людей"
   },
   {
@@ -373,7 +373,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Смерть раз за разом вивергала Krobelus назад у життя, і саме це стало її мукою: вона прагне єдиного пророцтва, яке від неї вислизає, — що Death Prophet більше не повернеться. Чоловіка, воскресіння всіх мертвих і нових клієнтів у біографії немає.",
     "source": "https://www.dota2.com/hero/deathprophet",
-    "image": "/assets/chronicles/questions/lore-a-022.jpg",
+    "image": "/assets/chronicles/questions/lore-a-022.webp",
     "imageAlt": "Оплавлена свічка й кістки на столі ворожки"
   },
   {
@@ -390,7 +390,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Disruptor знайшов у руїнах предків котушку давньої конструкції й пристосував її, щоб керувати електричною різницею та кликати грозу. Кристали Нотла належать до історій Dazzle і Huskar, а магнітна вежа — до Broodmother.",
     "source": "https://www.dota2.com/hero/disruptor",
-    "image": "/assets/chronicles/questions/lore-a-023.jpg",
+    "image": "/assets/chronicles/questions/lore-a-023.webp",
     "imageAlt": "Кам'яні руїни бібліотеки з обваленими полицями"
   },
   {
@@ -407,7 +407,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Біографія називає Lucifer єдиною живою істотою, здатною вільно рухатися між сімома темними володіннями, і додає, що він несе власне пекло із собою. Про пам'ять першого світла, невразливість до магії чи повернення зі смерті там не йдеться.",
     "source": "https://www.dota2.com/hero/doom",
-    "image": "/assets/chronicles/questions/lore-a-024.jpg",
+    "image": "/assets/chronicles/questions/lore-a-024.webp",
     "imageAlt": "Випалена пустеля з кратером під попелястим небом"
   },
   {
@@ -424,7 +424,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Побачивши, що вбивати старого дракона не буде честю, Давіон хотів піти, але Слайрак подумки попросив подарувати йому смерть у бою. Давіон погодився — і цей акт милосердя став початком їхнього зв'язку.",
     "source": "https://www.dota2.com/hero/dragonknight",
-    "image": "/assets/chronicles/questions/lore-a-025.jpg",
+    "image": "/assets/chronicles/questions/lore-a-025.webp",
     "imageAlt": "Скелястий перевал у сутінках"
   },
   {
@@ -441,7 +441,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "З рідкісного нефриту висікли подобу великого генерала Каоліна й поховали її на чолі кам'яного війська завбільшки десять тисяч. У жилі текла сила самої Землі, і згодом вона вирвалася на світ.",
     "source": "https://www.dota2.com/hero/earthspirit",
-    "image": "/assets/chronicles/questions/lore-a-026.jpg",
+    "image": "/assets/chronicles/questions/lore-a-026.webp",
     "imageAlt": "Вузька жила зеленого каменю в сірій скелі"
   },
   {
@@ -458,7 +458,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Elder Titan, куючи на горні творіння, розбив те, що неможливо було полагодити, і сам упав у власний розбитий світ. Туди ж просочилися інші втрачені уламки раннього всесвіту — тому наш світ і нагадує острів тих, хто вижив після аварії.",
     "source": "https://www.dota2.com/hero/eldertitan",
-    "image": "/assets/chronicles/questions/lore-a-027.jpg",
+    "image": "/assets/chronicles/questions/lore-a-027.webp",
     "imageAlt": "Тріщини в кам'яній плиті, крізь які проростає мох"
   },
   {
@@ -475,7 +475,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Ксін, воїн-поет, навчав учнів «Зв'язків Обережного Полум'я», доки його не переміг і не вбив суперник. Через століття Полум'яне Небесне, допитливий аспект вогню, зійшло до Фортеці Спалахів і знову запалило попіл його вогнища.",
     "source": "https://www.dota2.com/hero/emberspirit",
-    "image": "/assets/chronicles/questions/lore-a-028.jpg",
+    "image": "/assets/chronicles/questions/lore-a-028.webp",
     "imageAlt": "Порожні тренувальні зали фортеці, вкриті листям"
   },
   {
@@ -492,7 +492,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Aiushtha вислуховує тих, у кого немає інших слухачів, і несе їхні історії з лісу у світ. Вона вірить, що її власні добрі веселощі — це своєрідні чари, здатні наблизити зелене майбутнє.",
     "source": "https://www.dota2.com/hero/enchantress",
-    "image": "/assets/chronicles/questions/lore-a-029.jpg",
+    "image": "/assets/chronicles/questions/lore-a-029.webp",
     "imageAlt": "Молодий пагін у лісовій підстилці під м'яким світлом"
   },
   {
@@ -509,7 +509,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Біографія називає Darkterror відвідувачем із Клазурему — краю поза часом. Земля за стіною — рідний край Dark Seer, Нотлське Царство пов'язане з Dazzle і Huskar, а Ріфтшедоу — руїни, де живе Meepo.",
     "source": "https://www.dota2.com/hero/facelessvoid",
-    "image": "/assets/chronicles/questions/lore-a-030.jpg",
+    "image": "/assets/chronicles/questions/lore-a-030.webp",
     "imageAlt": "Зоряна порожнеча без орієнтирів і без постатей"
   },
   {
@@ -526,7 +526,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Коли скверна вже майже поглинула його, опікун зрозумів: зв'язок із народом Ашкавору, призначений лише для захисту, тече в обидва боки. Він спрямував чорнило у сам зв'язок — і воно перейшло на його людей, перетворивши їх на чорнильних тіней.",
     "source": "https://www.dota2.com/hero/grimstroke",
-    "image": "/assets/chronicles/questions/lore-a-031.jpg",
+    "image": "/assets/chronicles/questions/lore-a-031.webp",
     "imageAlt": "Пензлі, чорнильниці та рунічний камінь у храмовому дворі"
   },
   {
@@ -543,7 +543,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Рятуючись від чорного пороху й сталі Крімволя, Hoodwink опинилася на півночі й виросла серед небезпечних туманних лісів Томо'кан. Гори Вейлінг — край ордену Ойо, Мізрул — пустеля Lina, а Айсрак — заслання Crystal Maiden.",
     "source": "https://www.dota2.com/hero/hoodwink",
-    "image": "/assets/chronicles/questions/lore-a-032.jpg",
+    "image": "/assets/chronicles/questions/lore-a-032.webp",
     "imageAlt": "Туманний ліс із вузькою стежкою між стовбурами"
   },
   {
@@ -560,7 +560,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Dazzle врятував дух Huskar від вічності в Нотлському Царстві, але цим позбавив його місця серед богів і власної священної жертви. Саме тому новий дар став для Huskar джерелом гніву, а не вдячності.",
     "source": "https://www.dota2.com/hero/huskar",
-    "image": "/assets/chronicles/questions/lore-a-033.jpg",
+    "image": "/assets/chronicles/questions/lore-a-033.webp",
     "imageAlt": "Порожня кам'яна зала з високими колонами"
   },
   {
@@ -577,7 +577,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Sempiternal Cantrap — закляття довголіття такої сили, що ті, хто вимовляв його в перші дні світу, живуть досі. Invoker вивчив його, але визнав непотрібним і викинув із пам'яті, щоб звільнити місце для практичніших заклять.",
     "source": "https://www.dota2.com/hero/invoker",
-    "image": "/assets/chronicles/questions/lore-a-034.jpg",
+    "image": "/assets/chronicles/questions/lore-a-034.webp",
     "imageAlt": "Запилений сувій із невідомими письменами на кам'яному столі"
   },
   {
@@ -594,7 +594,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Io — Фундаментал, що втілює суму всіх сил притягання й відштовхування в матеріальному полі, той заряд, який зшиває існування. Чорна діра — одна з легенд про Enigma, відлуння поза часом — Kaldr, а розділений первісний розум — Zet.",
     "source": "https://www.dota2.com/hero/io",
-    "image": "/assets/chronicles/questions/lore-a-035.jpg",
+    "image": "/assets/chronicles/questions/lore-a-035.webp",
     "imageAlt": "Слабке світіння в темряві, схоже на далеку туманність"
   },
   {
@@ -611,7 +611,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "У кладках пірексів завжди двоє малят, і вони намагаються вбити одне одного ще в гнізді. Jakiro ж через випадковість природи вилупився з єдиного яйця й поєднав у собі весь спектр здібностей свого виду — і лід, і вогонь.",
     "source": "https://www.dota2.com/hero/jakiro",
-    "image": "/assets/chronicles/questions/lore-a-036.jpg",
+    "image": "/assets/chronicles/questions/lore-a-036.webp",
     "imageAlt": "Обвуглена скеля поруч із крижаним струмком"
   },
   {
@@ -628,7 +628,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Ezalor утік із площини Фундаменталів і тепер їде всіма площинами одразу, несучи свій дар на кінці сяйного посоха. Його велична істина ховається під виглядом трохи недоумкуватого старого, який ледве втримується в сідлі.",
     "source": "https://www.dota2.com/hero/keeperofthelight",
-    "image": "/assets/chronicles/questions/lore-a-037.jpg",
+    "image": "/assets/chronicles/questions/lore-a-037.webp",
     "imageAlt": "Пил на ґрунтовій дорозі крізь ранкове світло"
   },
   {
@@ -645,7 +645,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Маги-самовбивці викликали лише предків, демони Катаракту прийшли самі, а Мальраун піднявся з глибин під час битви. Біографія Kunkka додає, що навіть Tidehunter, який викликав Мальрауна, не знає напевно, що сталося в тій бурі.",
     "source": "https://www.dota2.com/hero/kunkka",
-    "image": "/assets/chronicles/questions/lore-a-038.jpg",
+    "image": "/assets/chronicles/questions/lore-a-038.webp",
     "imageAlt": "Розбитий корабельний кіль на дні мілини"
   },
   {
@@ -662,7 +662,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Із усієї військової сили Стоунголла лише Бронзовий легіон під командуванням Тресдін був достатньо близько, щоб відповісти на заклик. Армія Червоної Мряки належить до історії Axe, а лицарі Ордену Згортка — до біографії Chen.",
     "source": "https://www.dota2.com/hero/legioncommander",
-    "image": "/assets/chronicles/questions/lore-a-039.jpg",
+    "image": "/assets/chronicles/questions/lore-a-039.webp",
     "imageAlt": "Міська брама в полум'ї, знята з висоти пташиного лету"
   },
   {
@@ -679,7 +679,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Leshrac був великим філософом, який шукав сенс буття, і досліджував природу за допомогою хронооптичних кристалів. Відкриті ними жахливі таємниці змінили його назавжди: тепер він бачить лише злу істину реальності.",
     "source": "https://www.dota2.com/hero/leshrac",
-    "image": "/assets/chronicles/questions/lore-a-040.jpg",
+    "image": "/assets/chronicles/questions/lore-a-040.webp",
     "imageAlt": "Запилена бібліотека з розкиданими сувоями"
   },
   {
@@ -696,7 +696,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Чорна Западина лише вважалася бездонною: Етрейн падав близько року, доки його не зачепив виступ скелі. Там він лежав мертвий, але нетлінний, аж поки геомант Анхіл не знайшов його й не провів обряд воскресіння.",
     "source": "https://www.dota2.com/hero/lich",
-    "image": "/assets/chronicles/questions/lore-a-041.jpg",
+    "image": "/assets/chronicles/questions/lore-a-041.webp",
     "imageAlt": "Іржаві ланцюги, що звисають у темряву"
   },
   {
@@ -713,7 +713,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "N'aix був злодієм, якого Вільна Рада прокляла довголіттям саме для того, щоб його довічний вирок за крадіжку й шахрайство був якнайтяжчим. Кайдани з часом проржавіли разом із його глуздом, і він уже не пам'ятав минулого життя.",
     "source": "https://www.dota2.com/hero/lifestealer",
-    "image": "/assets/chronicles/questions/lore-a-042.jpg",
+    "image": "/assets/chronicles/questions/lore-a-042.webp",
     "imageAlt": "Іржаві кайдани на вологій кам'яній стіні"
   },
   {
@@ -730,7 +730,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Батьки втрачали один дім за одним — то від вогню, то від льоду — і вирішили, що жити буде простіше, якщо сестри будуть окремо. Старшу Lina відправили далеко на південь, до терплячої тітки в розпечену пустелю Мізрул, а Rylai — до Айсраку.",
     "source": "https://www.dota2.com/hero/lina",
-    "image": "/assets/chronicles/questions/lore-a-043.jpg",
+    "image": "/assets/chronicles/questions/lore-a-043.webp",
     "imageAlt": "Камінний поріг будинку зі слідами пожежі"
   },
   {
@@ -747,7 +747,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Демон зрадив Lion і уклав вигідніші угоди з його ворогами, тож розлючений маг пішов за ним у пекло, роздер його на частини й узяв собі його демонічну руку. Ця демонопластика й перетворила Lion на щось невпізнаванне.",
     "source": "https://www.dota2.com/hero/lion",
-    "image": "/assets/chronicles/questions/lore-a-044.jpg",
+    "image": "/assets/chronicles/questions/lore-a-044.webp",
     "imageAlt": "Порожній трон у напівзруйнованому кам'яному залі"
   },
   {
@@ -764,7 +764,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "До зустрічі з Селеменою вона була Спустошенням Рівнин — безжальною провідницею людей і звірів, яка сіяла жах. Голодна й покинута армією, вона пройшла випробування Темного Місяця, не усвідомлюючи цього, і обрала служіння богині.",
     "source": "https://www.dota2.com/hero/luna",
-    "image": "/assets/chronicles/questions/lore-a-045.jpg",
+    "image": "/assets/chronicles/questions/lore-a-045.webp",
     "imageAlt": "Нічне небо з повним місяцем над кам'янистим пагорбом"
   },
   {
@@ -781,7 +781,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Біографія руйнує обидві чутки про загибель Magnus: він не загинув і не просто повернувся до роду. Він поклявся приєднатися до своїх лише після того, як знайде винних у виверженні Джоерлака й побачить, як вони гинуть на його розі.",
     "source": "https://www.dota2.com/hero/magnus",
-    "image": "/assets/chronicles/questions/lore-a-046.jpg",
+    "image": "/assets/chronicles/questions/lore-a-046.webp",
     "imageAlt": "Кам'яниста рівнина з висохлою травою під вітром"
   },
   {
@@ -798,7 +798,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Біографія каже, що Marci здебільшого подорожує в товаристві принцеси Мірани, а коріння їхньої дружби вкрите таємницею, яку жодна з них не стала б розкривати. Походження Marci відоме небагатьом.",
     "source": "https://www.dota2.com/hero/marci",
-    "image": "/assets/chronicles/questions/lore-a-047.jpg",
+    "image": "/assets/chronicles/questions/lore-a-047.webp",
     "imageAlt": "Кам'яний міст над гірською річкою"
   },
   {
@@ -815,7 +815,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Роками Марс воював так само, як і його батько, аж поки не почав питати, заради чого він піднімає спис. Відповідь він знайшов у тому, щоб спалити пантеон старої доби й збудувати на попелищі своїх родичів нову, справедливу імперію.",
     "source": "https://www.dota2.com/hero/mars",
-    "image": "/assets/chronicles/questions/lore-a-048.jpg",
+    "image": "/assets/chronicles/questions/lore-a-048.webp",
     "imageAlt": "Зруйнований мармуровий храм на пагорбі"
   },
   {
@@ -832,7 +832,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Medusa була наймолодшою й найвродливішою з трьох сестер-горгон, але смертною. Коли загарбники знехтували нею саме через смертність, вона випросила в матері-богині силу — і та дозволила обміняти легендарну красу на подобу страшної могутності.",
     "source": "https://www.dota2.com/hero/medusa",
-    "image": "/assets/chronicles/questions/lore-a-049.jpg",
+    "image": "/assets/chronicles/questions/lore-a-049.webp",
     "imageAlt": "Морський берег із чорними скелями під сірим небом"
   },
   {
@@ -849,7 +849,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Meepo розповідає, що живе в руїнах Ріфтшедоу, де знайти їжу буває непросто, а серед уламків трапляються старі різьблення й кристали, які можна вигідно продати. Тунелі під Піротеос належать Broodmother, Томо'кан — Hoodwink, а пустеля Хаждал — Chen.",
     "source": "https://www.dota2.com/hero/meepo",
-    "image": "/assets/chronicles/questions/lore-a-050.jpg",
+    "image": "/assets/chronicles/questions/lore-a-050.webp",
     "imageAlt": "Порослий мохом камінь із вирізьбленим візерунком"
   },
   {
@@ -866,7 +866,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Як Принцеса Місяця, Mirana патрулює Срібнолисті ліси й шукає тих, хто наважиться викрасти священний сяйний лотос із сріблястих водойм заповідника богині. Місячний престол — це титул, від якого вона відмовилася, а Нотлське Царство належить до інших історій.",
     "source": "https://www.dota2.com/hero/mirana",
-    "image": "/assets/chronicles/questions/lore-a-051.jpg",
+    "image": "/assets/chronicles/questions/lore-a-051.webp",
     "imageAlt": "Сріблясте озеро вночі без квітів і постатей"
   },
   {
@@ -883,7 +883,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "П'ятсот років гора тиснула на нього, лишивши вільними тільки голову, обличчя якої вже вкрилося мохом і травою. Більшість уважала його давно мертвим, але Сунь Укун дочекався, поки боги запропонують йому спокуту.",
     "source": "https://www.dota2.com/hero/monkeyking",
-    "image": "/assets/chronicles/questions/lore-a-052.jpg",
+    "image": "/assets/chronicles/questions/lore-a-052.webp",
     "imageAlt": "Заросла мохом скеля серед дикого лісу"
   },
   {
@@ -900,7 +900,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Крижана комета, у якій спав Morphling, упала напередодні стародавньої війни Влоя, і обидві армії сприйняли її падіння за знамення. Розтанувши, він узяв подобу першого генерала, який ступив у воду, і вбив його.",
     "source": "https://www.dota2.com/hero/morphling",
-    "image": "/assets/chronicles/questions/lore-a-053.jpg",
+    "image": "/assets/chronicles/questions/lore-a-053.webp",
     "imageAlt": "Лід, що тане, в калюжі на березі річки"
   },
   {
@@ -917,7 +917,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Смерть був настільки вражений ненавистю жінки, що відмовилася вмирати, що дав їй дві ефірні пістолі — Милосердя й Благодать — і зробив своєю другою заступницею. Відтоді Muerta полює на душі, чий час уже вичерпано.",
     "source": "https://www.dota2.com/hero/muerta",
-    "image": "/assets/chronicles/questions/lore-a-054.jpg",
+    "image": "/assets/chronicles/questions/lore-a-054.webp",
     "imageAlt": "Свіжі могили на цвинтарі під дрібним дощем"
   },
   {
@@ -934,7 +934,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Коли тіла винесли із затоплених залів, у скарбниці не дорахувалися одного коштовного кубка. Загибель варти не мала значення — важливо було лише те, що скарб узято, тому Слітіс вигнали й прирекли шукати вкрадене.",
     "source": "https://www.dota2.com/hero/nagasiren",
-    "image": "/assets/chronicles/questions/lore-b-001.jpg",
+    "image": "/assets/chronicles/questions/lore-b-001.webp",
     "imageAlt": "Підводний кораловий риф у сутінках, зграйки дрібних риб, без фігур і предметів."
   },
   {
@@ -951,7 +951,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Богиня лісів знайшла в торбинці останнє насіння, яке пропустила під час сівби, промовила в нього єдине слово й проковтнула, падаючи. З нього на весняне рівнодення й постав Nature's Prophet.",
     "source": "https://www.dota2.com/hero/nature'sprophet",
-    "image": "/assets/chronicles/questions/lore-b-002.jpg",
+    "image": "/assets/chronicles/questions/lore-b-002.webp",
     "imageAlt": "Весняний ліс на світанку, паростки крізь опале листя."
   },
   {
@@ -968,7 +968,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Новоспечений кардинал усамітнився в соборі Румуск і схиляв умираючих знатних осіб підписувати йому земні володіння в обмін на духовні обіцянки. Згодом це привернуло увагу ордену.",
     "source": "https://www.dota2.com/hero/necrophos",
-    "image": "/assets/chronicles/questions/lore-b-003.jpg",
+    "image": "/assets/chronicles/questions/lore-b-003.webp",
     "imageAlt": "Похмурий кам'яний собор у тумані, без людей."
   },
   {
@@ -985,7 +985,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Переказ каже, що на світанку Першого Дня всі нічні створіння загинули — всі, крім одного. Цим єдиним уцілілим і був Баланар, Нічний Ловець.",
     "source": "https://www.dota2.com/hero/nightstalker",
-    "image": "/assets/chronicles/questions/lore-b-004.jpg",
+    "image": "/assets/chronicles/questions/lore-b-004.webp",
     "imageAlt": "Світанкове небо над темним лісом, без істот."
   },
   {
@@ -1002,7 +1002,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Дворогий Ogre Magi одразу отримує традиційне ім'я Аггрон Стоунбрейк — ім'я першого і, можливо, єдиного мудрого огра в історії їхнього роду.",
     "source": "https://www.dota2.com/hero/ogremagi",
-    "image": "/assets/chronicles/questions/lore-b-005.jpg",
+    "image": "/assets/chronicles/questions/lore-b-005.webp",
     "imageAlt": "Кам'янисті пагорби й валуни під сірим небом."
   },
   {
@@ -1019,7 +1019,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "У «святеє святих» чекала не абстракція й не різьблений предмет, а сама стародавня істота (the old one), яка, за її словами, сформувала мінеральну оболонку планети як захист від жахів космосу.",
     "source": "https://www.dota2.com/hero/omniknight",
-    "image": "/assets/chronicles/questions/lore-b-006.jpg",
+    "image": "/assets/chronicles/questions/lore-b-006.webp",
     "imageAlt": "Глибока печера зі сходами, що ведуть униз, у тьмяному світлі."
   },
   {
@@ -1036,7 +1036,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Оракулів століттями привозили виключно з Івористої Інкубаторії високо в порожнистих піках Зеалотського хребта: передоплату вносили ще за ембріон, а решту — за доставленого навченого пророка.",
     "source": "https://www.dota2.com/hero/oracle",
-    "image": "/assets/chronicles/questions/lore-b-007.jpg",
+    "image": "/assets/chronicles/questions/lore-b-007.webp",
     "imageAlt": "Засніжені гірські піки над хмарами."
   },
   {
@@ -1053,7 +1053,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Харбінгер вічно вдивлявся в небо за краєм творіння, аж поки гомін Стародавніх і відчуття загрози зсередини й ззовні не погнали його до сонця, на рівнини війни.",
     "source": "https://www.dota2.com/hero/outworlddestroyer",
-    "image": "/assets/chronicles/questions/lore-b-008.jpg",
+    "image": "/assets/chronicles/questions/lore-b-008.webp",
     "imageAlt": "Кристалічні скелі під зоряним небом, без фігур."
   },
   {
@@ -1070,7 +1070,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Сестри Вуалі не мають іншої тотожності, крім ордену, і не беруть контрактів; але ця одна, коли поруч нікого немає, шепоче заборонене власне ім'я — Мортред.",
     "source": "https://www.dota2.com/hero/phantomassassin",
-    "image": "/assets/chronicles/questions/lore-b-009.jpg",
+    "image": "/assets/chronicles/questions/lore-b-009.webp",
     "imageAlt": "Серпанок туману над кам'яним двором, без людей."
   },
   {
@@ -1087,7 +1087,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Ворн не просто помер: він вибухнув незліченними уламками світла, які пронизали переможця силою, і Азврейт опинився серед юрби своїх двійників-фантомів.",
     "source": "https://www.dota2.com/hero/phantomlancer",
-    "image": "/assets/chronicles/questions/lore-b-010.jpg",
+    "image": "/assets/chronicles/questions/lore-b-010.webp",
     "imageAlt": "Стрімкі скелі над морем і чайки, без людей."
   },
   {
@@ -1104,7 +1104,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Допитливий нащадок сонць дізнався, що незабаром у світах спалахне вузол великої війни і що цій площині потрібно більше впливу, ніж дають далекі промені зорі, що вмирає.",
     "source": "https://www.dota2.com/hero/phoenix",
-    "image": "/assets/chronicles/questions/lore-b-011.jpg",
+    "image": "/assets/chronicles/questions/lore-b-011.webp",
     "imageAlt": "Пустельний краєвид під високим сонцем, без істот."
   },
   {
@@ -1121,7 +1121,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Звір міг би лишатися в Глейпнірі вічно, якби не непередбачувані сили Пристрою Континууму, що вирвали його з пастки й перенесли далеко від Міствуду, ближче до заселених земель.",
     "source": "https://www.dota2.com/hero/primalbeast",
-    "image": "/assets/chronicles/questions/lore-b-012.jpg",
+    "image": "/assets/chronicles/questions/lore-b-012.webp",
     "imageAlt": "Випалена земля й повалені стовбури, без істот."
   },
   {
@@ -1138,7 +1138,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Пак — юнацька форма фейрі-дракона, істоти, що живе еони; тому він і далі буде юним, коли міста нинішньої доби обернуться на порох.",
     "source": "https://www.dota2.com/hero/puck",
-    "image": "/assets/chronicles/questions/lore-b-013.jpg",
+    "image": "/assets/chronicles/questions/lore-b-013.webp",
     "imageAlt": "Лісова галявина з колом грибів у сутінках."
   },
   {
@@ -1155,7 +1155,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Двоє інших дітей лише хапали реліквії: хлопчик засунув порфіровий жезл у ніс, дівчинка проковтнула амулет. Пугна ж засміявся, спалив їх струменями смарагдового полум'я і забрав обидві речі зі словами «Моє!».",
     "source": "https://www.dota2.com/hero/pugna",
-    "image": "/assets/chronicles/questions/lore-b-014.jpg",
+    "image": "/assets/chronicles/questions/lore-b-014.webp",
     "imageAlt": "Обрядовий зал із кам'яним троном, без людей."
   },
   {
@@ -1172,7 +1172,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Акаша могла довести короля до межі смерті, але руна зобов'язувала її тримати його живим. Коли його скинули з Вежі Викликів, вона нарешті звільнилася з-під цієї влади.",
     "source": "https://www.dota2.com/hero/queenofpain",
-    "image": "/assets/chronicles/questions/lore-b-015.jpg",
+    "image": "/assets/chronicles/questions/lore-b-015.webp",
     "imageAlt": "Кам'яні сходи вежі, що зникають у темряві."
   },
   {
@@ -1189,7 +1189,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Вузький Лабіринт — мережа переходів, якою душі померлих прямують за власним вродженим розумом, хитрістю й наполегливістю. Разор лише прискорює цей вибір ударами пекучої електрики.",
     "source": "https://www.dota2.com/hero/razor",
-    "image": "/assets/chronicles/questions/lore-b-016.jpg",
+    "image": "/assets/chronicles/questions/lore-b-016.webp",
     "imageAlt": "Кам'янистий лабіринт із висоти, без фігур."
   },
   {
@@ -1206,7 +1206,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Малий і непомітний Рікі врятувався завдяки мистецтву невидимості: прикриваючись димом, він вирізав собі шлях із палацу, перерізаючи горло ворогам по одному.",
     "source": "https://www.dota2.com/hero/riki",
-    "image": "/assets/chronicles/questions/lore-b-017.jpg",
+    "image": "/assets/chronicles/questions/lore-b-017.webp",
     "imageAlt": "Високі кам'яні мури вночі, без людей."
   },
   {
@@ -1223,7 +1223,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Рінгмайстер уважає, що маестро даремно чекають на публіку: її треба знайти, притягти до себе й змусити дивитися.",
     "source": "https://www.dota2.com/hero/ringmaster",
-    "image": "/assets/chronicles/questions/lore-b-018.jpg",
+    "image": "/assets/chronicles/questions/lore-b-018.webp",
     "imageAlt": "Червона театральна завіса й порожні крісла."
   },
   {
@@ -1240,7 +1240,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Думка стати Магістром прийшла до Рубіка під час сьомого замаху на його життя. Він оголосив, що вб'є Магістра, переміг усіх, хто став на захист, і подав петицію про прийняття Несуттєвій Одинадцятці.",
     "source": "https://www.dota2.com/hero/rubick",
-    "image": "/assets/chronicles/questions/lore-b-019.jpg",
+    "image": "/assets/chronicles/questions/lore-b-019.webp",
     "imageAlt": "Балкон високої вежі над нічним містом."
   },
   {
@@ -1257,7 +1257,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Пустеля Сяючої Пустки вивільняє часточку себе й заповнює панцир, який викували хитруни-джини Калдіна; у ньому вона постає як Кріксаліс, «Душа Піску».",
     "source": "https://www.dota2.com/hero/sandking",
-    "image": "/assets/chronicles/questions/lore-b-020.jpg",
+    "image": "/assets/chronicles/questions/lore-b-020.webp",
     "imageAlt": "Пустельні дюни на заході сонця."
   },
   {
@@ -1274,7 +1274,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Дізнавшись про переворот і загрозу Умбрійському Пакту, Doom і Shadow Fiend (Nevermore) ненадовго об’єднали сили й знищили культ. Shadow Demon вижив лише як крихітна незнищенна частка тіні, з якої згодом відновив свої плани.",
     "source": "https://www.dota2.com/hero/shadowdemon",
-    "image": "/assets/chronicles/questions/lore-b-021.jpg",
+    "image": "/assets/chronicles/questions/lore-b-021.webp",
     "imageAlt": "Ритуальне коло на кам'яній підлозі, без фігур."
   },
   {
@@ -1291,7 +1291,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Ніхто ніколи не зазирав у Безодню, звідки Ніколи-Більше тягнеться, мов вугор, з-поміж астральних скель; тому призначення зібраних душ лишається невідомим.",
     "source": "https://www.dota2.com/hero/shadowfiend",
-    "image": "/assets/chronicles/questions/lore-b-022.jpg",
+    "image": "/assets/chronicles/questions/lore-b-022.webp",
     "imageAlt": "Нічний пагорб під зоряним небом, без фігур."
   },
   {
@@ -1308,7 +1308,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Драгонус присягнув боронити того, хто сидить у Гнізді Тернів, а магія Скайратського мага служить лише цьому обов'язку: діяти проти Гнізда означало б утратити силу.",
     "source": "https://www.dota2.com/hero/skywrathmage",
-    "image": "/assets/chronicles/questions/lore-b-023.jpg",
+    "image": "/assets/chronicles/questions/lore-b-023.webp",
     "imageAlt": "Вежа на скелі над морем, птахи в небі."
   },
   {
@@ -1325,7 +1325,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Він піднімається в мілководдя, щоб вести розвідку, переконатися, що ніхто не змовляється проти глибин, а іноді — щоб наздогнати тих небагатьох, хто виніс щось із Затонулої скарбниці.",
     "source": "https://www.dota2.com/hero/slardar",
-    "image": "/assets/chronicles/questions/lore-b-024.jpg",
+    "image": "/assets/chronicles/questions/lore-b-024.webp",
     "imageAlt": "Підводні руїни з колонами в синьому світлі."
   },
   {
@@ -1342,7 +1342,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Дюжина загинула або потрапила назад, а Сларк — «неоспіваний тринадцятий» — скористався метушнею й вислизнув. Він досі єдиний, хто успішно втік із Темного Рифу.",
     "source": "https://www.dota2.com/hero/slark",
-    "image": "/assets/chronicles/questions/lore-b-025.jpg",
+    "image": "/assets/chronicles/questions/lore-b-025.webp",
     "imageAlt": "Ґрати під водою в тьмяному світлі."
   },
   {
@@ -1359,7 +1359,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Шарпай уцілив, але коли зібрали тушу, старійшини побачили: куля пробила блискуче центральне око й застрягла в жвалах. Це знамення відкрило пророцтво про славу й вигнання.",
     "source": "https://www.dota2.com/hero/sniper",
-    "image": "/assets/chronicles/questions/lore-b-026.jpg",
+    "image": "/assets/chronicles/questions/lore-b-026.webp",
     "imageAlt": "Кам'янисті схили в ранковому тумані."
   },
   {
@@ -1376,7 +1376,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "У кожному фізичному втіленні її спіткає втрата себе — але не мети: у сутичці тотожність розсипається й знову збирається, і в останні миті бою вона повертається до вічної форми.",
     "source": "https://www.dota2.com/hero/spectre",
-    "image": "/assets/chronicles/questions/lore-b-027.jpg",
+    "image": "/assets/chronicles/questions/lore-b-027.webp",
     "imageAlt": "Порожнє поле бою під холодним світлом, без фігур."
   },
   {
@@ -1393,7 +1393,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Свою фізичну подобу Баратрум зібрав із рис бика й мавпи, а кільце в носі носить як нагадування, що служить таємному володареві й що цей світ — лише тінь справжнього.",
     "source": "https://www.dota2.com/hero/spiritbreaker",
-    "image": "/assets/chronicles/questions/lore-b-028.jpg",
+    "image": "/assets/chronicles/questions/lore-b-028.webp",
     "imageAlt": "Штормова рівнина з високою травою."
   },
   {
@@ -1410,7 +1410,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Розлючений Райдзін спустошив землю, і Тандеркег, не маючи іншої ради, застосував самогубне закляття, яке сплавило їхні долі: він замкнув небесного духа в клітці власного тіла.",
     "source": "https://www.dota2.com/hero/stormspirit",
-    "image": "/assets/chronicles/questions/lore-b-029.jpg",
+    "image": "/assets/chronicles/questions/lore-b-029.webp",
     "imageAlt": "Грозові хмари над рівниною."
   },
   {
@@ -1427,7 +1427,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Тринадцять років він навчався в школі батька, а в день, що мав стати його присягою, взяв Меч Ізгоя, розбив Священний Шолом і спалив Кодекс у священному полум'ї Варти.",
     "source": "https://www.dota2.com/hero/sven",
-    "image": "/assets/chronicles/questions/lore-b-030.jpg",
+    "image": "/assets/chronicles/questions/lore-b-030.webp",
     "imageAlt": "Порожній лицарський зал із прапорами, без людей."
   },
   {
@@ -1444,7 +1444,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Squee, Spleen і Spoon створили кнопку, яка запускала віддалений пристрій для підпалювання ґнота. Під час випробувань вони накопичили вибухівку й спричинили катастрофу, що знищила Дреджерс-Байт.",
     "source": "https://www.dota2.com/hero/techies",
-    "image": "/assets/chronicles/questions/lore-b-031.jpg",
+    "image": "/assets/chronicles/questions/lore-b-031.webp",
     "imageAlt": "Покинута шахта з вагонеткою, без людей."
   },
   {
@@ -1461,7 +1461,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Замість розгадки законів природи Ланая відкрила таємні двері, що існують у самій природі, — вхід до Найпотаємнішого Храму, чиї мешканці вже чекали на неї.",
     "source": "https://www.dota2.com/hero/templarassassin",
-    "image": "/assets/chronicles/questions/lore-b-032.jpg",
+    "image": "/assets/chronicles/questions/lore-b-032.webp",
     "imageAlt": "Запилені полиці з сувоями у тьмяному світлі."
   },
   {
@@ -1478,7 +1478,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "У Фоулфеллі демони вічно дивляться у викривлене відображення власних душ. Террорблейд не страждав, а став володарем свого відображення — і зруйнував фрактальні стіни в'язниці.",
     "source": "https://www.dota2.com/hero/terrorblade",
-    "image": "/assets/chronicles/questions/lore-b-033.jpg",
+    "image": "/assets/chronicles/questions/lore-b-033.webp",
     "imageAlt": "Червоні скелі під чорним небом, без фігур."
   },
   {
@@ -1495,7 +1495,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Левіафан, колишній чемпіон Затонулих островів, тепер вірний лише Мельравну. Він ненавидить адмірала Кунку, який давно є його суперником із причин, що загубилися в найглибших жолобах.",
     "source": "https://www.dota2.com/hero/tidehunter",
-    "image": "/assets/chronicles/questions/lore-b-034.jpg",
+    "image": "/assets/chronicles/questions/lore-b-034.webp",
     "imageAlt": "Прибережні скелі й прибій."
   },
   {
@@ -1512,7 +1512,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Повінь була лише початком: коли місто впало, Різзрак утікав від дерев, що ходили, билися й убивали. Саме страх перед ними гнав його добудовувати костюм із пилами.",
     "source": "https://www.dota2.com/hero/timbersaw",
-    "image": "/assets/chronicles/questions/lore-b-035.jpg",
+    "image": "/assets/chronicles/questions/lore-b-035.webp",
     "imageAlt": "Майстерня з інструментами на стінах, без людей."
   },
   {
@@ -1529,7 +1529,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Буш і його колеги зневажали магів, але самі відкрили портал у незбагненний світ. Звідти піднявся чорний туман і накрив Плато вічною темрявою, з якої досі чути звуки жаху.",
     "source": "https://www.dota2.com/hero/tinker",
-    "image": "/assets/chronicles/questions/lore-b-036.jpg",
+    "image": "/assets/chronicles/questions/lore-b-036.webp",
     "imageAlt": "Підземна лабораторія з мідними трубами, без людей."
   },
   {
@@ -1546,7 +1546,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Tiny ожив як шматок каменю й досі не знає, чим був раніше. Глибока цікавість жене його шукати своє походження, батьків і народ, а дорогою він набирає ваги й росте.",
     "source": "https://www.dota2.com/hero/tiny",
-    "image": "/assets/chronicles/questions/lore-b-037.jpg",
+    "image": "/assets/chronicles/questions/lore-b-037.webp",
     "imageAlt": "Кам'яний кар'єр із брилами, без істот."
   },
   {
@@ -1563,7 +1563,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Коли цікавість перемогла обережність, вирішили відрядити одного Протектора: він мав мандрувати, доки не повернуться льодовики, спостерігати за землею та її мешканцями й довідатися, які невідомі небезпеки загрожують священній землі.",
     "source": "https://www.dota2.com/hero/treantprotector",
-    "image": "/assets/chronicles/questions/lore-b-038.jpg",
+    "image": "/assets/chronicles/questions/lore-b-038.webp",
     "imageAlt": "Старий ліс із велетенськими стовбурами."
   },
   {
@@ -1580,7 +1580,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Троли живуть суперечками, але навіть вони не витримали Джаракала: після сварки, де він заявив права на левову частку здобичі, його побили й вигнали. Наступного дня він повернувся зі сталевою зброєю й перебив їх усіх.",
     "source": "https://www.dota2.com/hero/trollwarlord",
-    "image": "/assets/chronicles/questions/lore-b-039.jpg",
+    "image": "/assets/chronicles/questions/lore-b-039.webp",
     "imageAlt": "Похідне вогнище й кинуті речі, без людей."
   },
   {
@@ -1597,7 +1597,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Юмір, Tusk, — єдиний боєць, який переміг Bristled Bruiser у чесному бою. Саме після тієї бійки в шинку «Вовче лігво» його вважали останнім, хто встояв.",
     "source": "https://www.dota2.com/hero/tusk",
-    "image": "/assets/chronicles/questions/lore-b-040.jpg",
+    "image": "/assets/chronicles/questions/lore-b-040.webp",
     "imageAlt": "Шинок із перекинутими стільцями, без людей."
   },
   {
@@ -1614,7 +1614,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Знищення не було його долею: Мертвий Бог вимагав війни, і в череві великого ніщо йому дали нову мету — нести Дірж землею, збирати несплячих мертвих проти живих, підніматися й падати знову.",
     "source": "https://www.dota2.com/hero/undying",
-    "image": "/assets/chronicles/questions/lore-b-041.jpg",
+    "image": "/assets/chronicles/questions/lore-b-041.webp",
     "imageAlt": "Кам'яний колодязь у похмурому полі, без фігур."
   },
   {
@@ -1631,7 +1631,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Почувши невиразні, але дедалі гучніші чутки про зло, що поширюється, Ульфсаар вирушив за межі рідного лісу, маючи намір знайти й знищити загрозу в її джерелі, поки вона не зашкодила його народові.",
     "source": "https://www.dota2.com/hero/ursa",
-    "image": "/assets/chronicles/questions/lore-b-042.jpg",
+    "image": "/assets/chronicles/questions/lore-b-042.webp",
     "imageAlt": "Засніжений ліс узимку, без істот."
   },
   {
@@ -1648,7 +1648,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Шендельзаре, перша в черзі на Гніздо, потрапила в сітку вбивці й вирвалася лише ціною крил. Далі вона йшла пішки — найбільша ганьба для Скайрата.",
     "source": "https://www.dota2.com/hero/vengefulspirit",
-    "image": "/assets/chronicles/questions/lore-b-043.jpg",
+    "image": "/assets/chronicles/questions/lore-b-043.webp",
     "imageAlt": "Високий скельний шпиль над хмарами, без істот."
   },
   {
@@ -1665,7 +1665,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Лесаль уколов себе складеним антидотом і миттєво впав у кому. Щось ворухнулося на тому місці аж через сімнадцять років — і звідти постав Веномант.",
     "source": "https://www.dota2.com/hero/venomancer",
-    "image": "/assets/chronicles/questions/lore-b-044.jpg",
+    "image": "/assets/chronicles/questions/lore-b-044.webp",
     "imageAlt": "Зарості яскравих орхідей у вологих джунглях."
   },
   {
@@ -1682,7 +1682,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Вайпер лише вдавав покірність, вивчаючи магію чарівника, а тоді зрозумів, що мало що смертельніше за його власні токсини: кислота швидко роз'їла прути, і нетердрейк вирвався на волю.",
     "source": "https://www.dota2.com/hero/viper",
-    "image": "/assets/chronicles/questions/lore-b-045.jpg",
+    "image": "/assets/chronicles/questions/lore-b-045.webp",
     "imageAlt": "Печера з люмінесцентними прожилками, без істот."
   },
   {
@@ -1699,7 +1699,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "Коли душа обманом чи хитрістю тікає зі своїх небес чи пекел, по неї відправляють Візажа — втілення вічного духа Некро'ліка, який невпинно повертає втікачів на належне місце.",
     "source": "https://www.dota2.com/hero/visage",
-    "image": "/assets/chronicles/questions/lore-b-046.jpg",
+    "image": "/assets/chronicles/questions/lore-b-046.webp",
     "imageAlt": "Кам'яні горгуллі на брамі, без руху."
   },
   {
@@ -1716,7 +1716,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Найстарший із духів зосереджений на точці в часі, за яку не бачить, — коли тканини кількох реальностей приречені зіткнутися. Тому він виходить із Прихованого Храму, щоб особисто втрутитися.",
     "source": "https://www.dota2.com/hero/voidspirit",
-    "image": "/assets/chronicles/questions/lore-b-047.jpg",
+    "image": "/assets/chronicles/questions/lore-b-047.webp",
     "imageAlt": "Спіральні тунелі з мерехтливим світлом, без фігур."
   },
   {
@@ -1733,7 +1733,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "Майже між іншим Демнок вирізав посох із дредвуду й ув'язнив у ньому полоненого духа із Зовнішніх Пекел. А тепер, передбачаючи день, коли збере всі втрачені книги, почав писати власну Чорну Гримуару.",
     "source": "https://www.dota2.com/hero/warlock",
-    "image": "/assets/chronicles/questions/lore-b-048.jpg",
+    "image": "/assets/chronicles/questions/lore-b-048.webp",
     "imageAlt": "Старовинна бібліотека з високими стелажами."
   },
   {
@@ -1750,7 +1750,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Вартові прийшли з ножицями, і світ Скітскурра відрізали від космічного гобелену, який переткали вже без нього. Замість муки самотності він зрадів свободі.",
     "source": "https://www.dota2.com/hero/weaver",
-    "image": "/assets/chronicles/questions/lore-b-049.jpg",
+    "image": "/assets/chronicles/questions/lore-b-049.webp",
     "imageAlt": "Тонкі нитки світла в темному космосі, без фігур."
   },
   {
@@ -1767,7 +1767,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 3,
     "explanation": "У тиші після бурі вітер зглянувся на немовля, підняв його в небо й поклав на ґанок у сусідньому селі. Згодом вітер ще не раз повертався, доглядаючи її здалеку.",
     "source": "https://www.dota2.com/hero/windranger",
-    "image": "/assets/chronicles/questions/lore-b-050.jpg",
+    "image": "/assets/chronicles/questions/lore-b-050.webp",
     "imageAlt": "Лісова стежка в західних лісах, без людей."
   },
   {
@@ -1784,7 +1784,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 0,
     "explanation": "Аурот, як і багато великих поетів, хоче лише часу для письма: її життя сповнене перешкод, а Едди Елдвурмів давно не поповнювалися.",
     "source": "https://www.dota2.com/hero/winterwyvern",
-    "image": "/assets/chronicles/questions/lore-b-051.jpg",
+    "image": "/assets/chronicles/questions/lore-b-051.webp",
     "imageAlt": "Засніжені гірські шпилі, без істот."
   },
   {
@@ -1801,7 +1801,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 1,
     "explanation": "На тисячолітньому сонцестоянні, відомому як Ніч Привидів, Остаріон піддався обряду перетворення, змусивши підданих зібрати достатньо душ. Уранці зійшов уже Король Привидів.",
     "source": "https://www.dota2.com/hero/wraithking",
-    "image": "/assets/chronicles/questions/lore-b-052.jpg",
+    "image": "/assets/chronicles/questions/lore-b-052.webp",
     "imageAlt": "Кам'яний трон у порожній залі, без людей."
   },
   {
@@ -1818,7 +1818,7 @@ export const heroLoreCandidateQuestions: HeroLoreQuestion[] = [
     "answer": 2,
     "explanation": "Після численних зв'язків із смертними жінками дружина Зевса поставила умову: якщо він так любить смертних, хай стане одним із них і доведе вірність — інакше нехай помирає серед них.",
     "source": "https://www.dota2.com/hero/zeus",
-    "image": "/assets/chronicles/questions/lore-b-053.jpg",
+    "image": "/assets/chronicles/questions/lore-b-053.webp",
     "imageAlt": "Грозове небо над скелястим узгір'ям, без фігур."
   }
 ]

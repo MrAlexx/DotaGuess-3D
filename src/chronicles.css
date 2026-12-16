@@ -52,4 +52,4 @@
 @media(max-width:700px){.chronicles-page{padding:22px 13px 45px}.chronicles-hero{padding:23px 20px}.chronicles-title-row{align-items:flex-start}.chronicles-title-row h1{font-size:42px}.chronicles-title-row p{font-size:12px;line-height:1.5}.chronicles-xp{min-width:75px;padding:9px}.chronicles-xp strong{font-size:25px}.chronicles-meta{font-size:8px}.chronicles-card,.chronicles-archive{padding:22px 18px}.chronicles-options{grid-template-columns:1fr}.chronicles-options button{min-height:57px}.chronicles-source{flex-direction:column}.chronicles-fact{grid-template-columns:1fr;gap:8px}.chronicles-fact>a{grid-column:1;grid-row:auto}.chronicles-archive-head{align-items:flex-start;flex-direction:column}.chronicles-archive-head select{max-width:100%;width:100%}}
 .home-chronicles-cta{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin-top:16px}
 .home-chronicles-cta .home-primary{margin-top:0}
-.home-chronicles-cta .home-comics-link{background:linear-gradient(180deg,#4a4034,#252522 55%,#1d2021);border-color:#75664f}
+

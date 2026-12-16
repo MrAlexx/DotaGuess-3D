@@ -1,48 +1,47 @@
-# DotaGuess — development status
+# DotaGuess 3.0 — поточний статус
 
-Date: 2026-12-13
+Дата актуалізації: 2026-12-15
 
-## Delivered in this milestone
-- React + TypeScript + Vite application scaffold.
-- Original dark/gold responsive visual identity.
-- Imported and validated 128 OpenDota heroes.
-- Daily Classic puzzle selected deterministically from the UTC date.
-- Searchable hero picker with keyboard navigation and alias matching.
-- Seven comparison properties with exact, partial and directional feedback.
-- Local progress, streaks, statistics and share result.
-- Three future mode cards.
-- Game logic and data validation tests.
-- Playwright-core browser QA script with desktop/mobile screenshots.
+## Загальний стан
 
-## Verification evidence
-- `npm run build`: passed.
-- `npm test`: 11 tests passed across 2 test files.
-- `npm run qa`: passed; two guesses complete a daily game; 390px viewport has no horizontal overflow; zero page errors.
-- `npm audit`: 0 vulnerabilities.
-- QA screenshots: `artifacts/desktop.png`, `artifacts/desktop-after-win.png`, `artifacts/mobile.png`.
+DotaGuess — багаторежимний портал вікторин за Dota 2. Візуальний напрям — Immersive Premium: темна кінематографічна атмосфера, виразна графіка, Dota-подібні деталі та контрольовані ефекти.
 
-## Remaining before public release
-1. Enrich Classic metadata if exact Dotadle parity is required (gender, species, complexity, release year, lane positions).
-2. Add Ukrainian hero names and localization polish.
-3. Confirm asset usage rights and CDN stability.
-4. Move daily answer validation server-side.
-5. Add Quote, Ability and Loading Screen modes.
-6. Do accessibility testing with keyboard and screen reader, then deploy.
+Важливе продуктове рішення: **від 3D-мапи повністю відмовилися**. Не інтегрувати GLB-мапу й не продовжувати роботу над геометрією/текстурами мапи. Нова головна сторінка планується з 3D-моделями героїв, але її концепцію ще потрібно спільно спроєктувати й затвердити.
 
+## Статус функціональних частин
 
-## Chronicles MVP ? 2026-12-13
-- Added a playable official-lore quiz route at /chronicles and a home-page entry.
-- First structured question bank: 6 verified questions from Crownfall Act I comic "Ascension Day"; each item has four options, answer key, explanation, Valve source and panel reference.
-- Added difficulty-based XP, browser-local progress, archive unlocks, responsive layout and QA coverage.
-- npm run build passed; npm test passed (20 tests / 5 files); custom Playwright QA passed (home entry, answer handling, XP, archive gating, mobile 390px, no browser errors).
-- See docs/CHRONICLES_MVP.md for scope, source rules and known limitations.
+| Частина | Поточний статус | Примітка |
+|---|---|---|
+| Classic | Реалізований | Потребує фінального наскрізного QA та полірування |
+| Quotes | Реалізований | Потребує фінального наскрізного QA та полірування |
+| Abilities | Реалізований | Потребує фінального наскрізного QA та полірування |
+| Loading Screens | Реалізований | Потребує візуального й адаптивного QA |
+| Chronicles | Реалізований | Потрібні подальша перевірка балансу й контенту |
+| Потайна лавка | Є реалізація | Потрібна перевірка повного циклу функцій |
+| Галерея 3D-моделей | Є реалізація | Потрібна перевірка повноти, моделей і продуктивності |
+| Профіль | НЕ ЗАВЕРШЕНО | Початкова реалізація; не відповідає статусу фінально затвердженої вкладки |
+| Досягнення / Зала слави | НЕ ЗАВЕРШЕНО | Каталог і логіка існують; UI/UX та інтеграція мають бути доведені до затверджених вимог |
+| Головна сторінка | ПЕРЕПЛАНУВАННЯ | Поточну сцену треба оцінити; новий напрям — 3D-моделі героїв, не мапа |
+| 3D-мапа | СКАСОВАНО | Не інтегрувати й не відновлювати |
 
+## Перевірки та відомі технічні питання
 
-## Hero Lore mode — 2026-12-13
-- Reworked the default /chronicles route into a general Dota 2 hero biography quiz for regular players; no comic knowledge required.
-- Added 12 questions across 8 heroes (Anti-Mage, Juggernaut, Drow Ranger, Lina, Crystal Maiden, Axe, Pudge, Mirana), each with four choices, explanation, difficulty, and direct official Valve biography source.
-- Added a separate /chronicles/comics route preserving the original Crownfall Act I comic quiz.
-- Hero-lore progress uses its own localStorage key and is independent from comic-mode progress; archive can be filtered by hero.
-- Build passed; 21 tests across 6 files passed; Playwright QA passed (answer, XP, archive unlock, separate comic route, mobile 390px, zero page errors).
-- Screenshots: artifacts/hero-lore-desktop.png and artifacts/hero-lore-mobile.png.
-- Details and source policy: docs/HERO_LORE_MVP.md.
+За попереднім аудитом від 2026-12-15:
+- TypeScript/typecheck і тести проходили; у звітах зафіксовано до 123 тестів PASS. Перед релізом потрібен повторний запуск на актуальному стані.
+- Production build був заблокований junction `public/community-map-test`, що вказував на відсутню директорію `D:\DotaGuess-Workspace\map-research\community-map-test`.
+- Оскільки маповий напрям скасовано, потрібно перевірити, чи junction і посилання на нього ще потрібні. Не створювати відсутню папку та не повертати видалені map assets без окремого обґрунтування.
+- Аудит досягнень виявив ризики/недоліки, які необхідно повторно звірити з кодом: синхронізація спільної статистики та XP між App і режимами, валідація стану/ID, секретна категорія, реактивне оновлення сторінки, повний цикл екіпірування косметики.
+- HTTP 200 для `/profile` і `/achievements` не є доказом завершеності цих функцій.
+
+Деталі попередніх перевірок: `docs/ACHIEVEMENTS_AUDIT_REPORT.md`.
+
+## Наступні пріоритети
+
+1. **P0:** повторно перевірити цілісність XP/статистики/збережень і усунути блокер production build після аналізу його залежностей.
+2. **P1:** завершити Залу слави та профіль за затвердженими вимогами, включно з нагородами й екіпіруванням.
+3. **P2:** разом спланувати нову головну сторінку з 3D-моделями героїв. Не починати реалізацію до погодження концепції.
+4. **P3:** загальне полірування, адаптивність, доступність, продуктивність і релізний QA.
+
+## Історичні нотатки
+
+Попередні звіти й MVP-документи описують ранні етапи розробки. Їхні статуси та плани не слід сприймати як поточний roadmap без звірки з цим файлом і `docs/ROADMAP.md`. Документи про мапу залишаються лише історичним записом скасованого напряму.

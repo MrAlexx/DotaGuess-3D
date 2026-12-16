@@ -1,140 +1,90 @@
+import { useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
-import { DotaGlyph } from './DotaGlyph'
+import { createRealmWorld } from '../game/realmWorld'
+import HomeHeroScene from './HomeHeroScene'
+import { useTranslation } from '../i18n'
 
-type Props = {
-  onNavigate: (page: 'classic' | 'gallery' | 'quotes' | 'abilities' | 'loading' | 'chronicles' | 'comics') => void
-}
+type Page = 'classic' | 'gallery' | 'quotes' | 'abilities' | 'loading' | 'chronicles' | 'items'
+type Props = { onNavigate: (page: Page) => void }
+type Mode = { id: string; number: string; title: string; subtitle: string; description: string; action: string; page: Page; color: number; symbol: string }
 
-const modes = [
-  {
-    number: '01',
-    title: 'Класика',
-    category: 'ЩОДЕННИЙ ВИКЛИК',
-    description: 'Зіставляй характеристики, відкривай підказки та знаходь трьох героїв дня.',
-    action: 'ГРАТИ',
-    icon: 'swords' as const,
-    page: 'classic' as const,
-    image: '/assets/chronicles/questions/lore-a-001.jpg',
-  },
-  {
-    number: '02',
-    title: 'Цитати',
-    category: 'ГОЛОСИ ГЕРОЇВ',
-    description: 'Впізнай персонажа за фразами, які стали частиною світу Dota 2.',
-    action: 'СЛУХАТИ',
-    icon: 'voice' as const,
-    page: 'quotes' as const,
-    image: '/assets/chronicles/questions/lore-a-013.jpg',
-  },
-  {
-    number: '03',
-    title: 'Здібності',
-    category: 'ЗНАЙОМІ СИЛИ',
-    description: 'Знайди власника здібності за її іконкою та поступово відкривай підказки.',
-    action: 'ВИПРОБУВАТИ',
-    icon: 'ability' as const,
-    page: 'abilities' as const,
-    image: '/assets/abilities/axe_berserkers_call.png',
-  },
-  {
-    number: '04',
-    title: 'Завантажувальний екран',
-    category: 'ВІЗУАЛЬНИЙ ВИКЛИК',
-    description: 'Розпізнай героя за фрагментом ілюстрації — без текстових підказок.',
-    action: 'ВІДГАДАТИ',
-    icon: 'artwork' as const,
-    page: 'loading' as const,
-    image: '/assets/chronicles/questions/lore-b-004.jpg',
-  },
+const modes: Mode[] = [
+  { id: 'classic', number: '01', title: 'Дедукція', subtitle: 'TRIAL OF KNOWLEDGE', description: 'Перевір знання героїв Dota 2: знаходь правильні відповіді та відкривай нові випробування.', action: 'Увійти у випробування', page: 'classic', color: 0xd8a45d, symbol: '⚔' },
+  { id: 'quotes', number: '02', title: 'Цитати', subtitle: 'VOICES OF THE REALM', description: 'Впізнавай героїв за культовими фразами та голосами світу Dota.', action: 'Впізнати героя', page: 'quotes', color: 0x80b6d0, symbol: '❝' },
+  { id: 'abilities', number: '03', title: 'Здібності', subtitle: 'ARCANE FORGE', description: 'Розпізнавай здібності, їхні ефекти та власників серед героїв Dota 2.', action: 'Відкрити аркану', page: 'abilities', color: 0x9d8ce0, symbol: '✧' },
+  { id: 'art', number: '04', title: 'Арт героя', subtitle: 'THE REVEALED CANVAS', description: 'Відкривай ілюстрації та визначай героїв за деталями їхнього образу.', action: 'Дослідити галерею', page: 'loading', color: 0xd6ad68, symbol: '▧' },
+  { id: 'lore', number: '05', title: 'Лор героїв', subtitle: 'CHRONICLES OF THE ANCIENTS', description: 'Досліджуй історії, зв’язки та таємниці героїв всесвіту Dota.', action: 'Читати хроніки', page: 'chronicles', color: 0x8eb58b, symbol: '✥' },
+  { id: 'items', number: '06', title: 'Потайна лавка', subtitle: 'THE SECRET SHOP', description: 'Впізнавай предмети Dota 2 за іконками та перевіряй знання арсеналу.', action: 'Відкрити крамницю', page: 'items', color: 0xc99b58, symbol: '✦' },
 ]
 
+function SecretShopSigil() {
+  return <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+    <path d="M13 16.5h22l3.2 23H9.8l3.2-23Z" fill="#30271c" stroke="currentColor" strokeWidth="1.6"/>
+    <path d="M17 17c.5-6.1 3-9.2 7-9.2s6.5 3.1 7 9.2" fill="none" stroke="currentColor" strokeWidth="2"/>
+    <path d="M14 21h20M12 35h24" stroke="#e7c17d" strokeWidth="1" opacity=".7"/>
+    <path d="m24 19 7 7-7 8-7-8 7-7Z" fill="#c58d43" stroke="#f4d99d" strokeWidth="1.5"/>
+    <path d="m24 22 3.8 4-3.8 4-3.8-4 3.8-4Z" fill="#f4e2b9"/>
+    <path d="M8 12h5m22 0h5M24 2v4M7 28l-3 2m37-2 3 2" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" opacity=".8"/>
+  </svg>
+}
+
 export default function HomePage({ onNavigate }: Props) {
-  return (
-    <div className="home-page premium-home">
-      <section className="home-hero premium-hero">
-        <div className="home-hero-copy">
-          <span className="premium-eyebrow"><i /> DOTA 2 · THE HERO KNOWLEDGE TRIAL</span>
-          <h1>Знай світ Dota.<br /><em>Відчуй майстерність.</em></h1>
-          <p>DotaGuess — серія випробувань для тих, хто бачить за кожною здібністю, голосом та історією справжнього героя.</p>
-          <div className="premium-hero-actions">
-            <button className="home-primary premium-primary" onClick={() => onNavigate('classic')}>
-              Почати гру <DotaGlyph kind="arrow" size={19} framed={false} />
-            </button>
-            <button className="premium-text-action" onClick={() => onNavigate('chronicles')}>
-              Дослідити лор <span>↗</span>
-            </button>
-          </div>
-          <div className="premium-hero-facts">
-            <div><b>04</b><span>ІГРОВІ РЕЖИМИ</span></div>
-            <div><b>∞</b><span>МОЖЛИВОСТЕЙ ДЛЯ ГРИ</span></div>
-            <div><b>01</b><span>СПІЛЬНИЙ СВІТ DOTA</span></div>
-          </div>
-        </div>
+  const { t } = useTranslation()
+  const host = useRef<HTMLDivElement>(null)
+  const api = useRef<ReturnType<typeof createRealmWorld> | null>(null)
+  const [activeId, setActiveId] = useState('classic')
+  const [webgl, setWebgl] = useState(true)
+  const [secret, setSecret] = useState(false)
+  const active = modes.find(mode => mode.id === activeId) ?? modes[0]
 
-        <div className="home-hero-scene" aria-hidden="true">
-          <div className="premium-scene-art">
-            <img src="/assets/chronicles/questions/lore-a-001.jpg" alt="" />
-          </div>
-          <div className="premium-scene-vignette" />
-          <div className="premium-scene-ring ring-a" />
-          <div className="premium-scene-ring ring-b" />
-          <div className="premium-scene-sigil"><DotaGlyph kind="sigil" size={72} /></div>
-          <div className="premium-scene-caption"><span>FIELD NOTES</span><b>HERO ARCHIVE · 001</b></div>
-          <div className="premium-scene-chip chip-top"><DotaGlyph kind="spark" size={17} /> ЗНАННЯ</div>
-          <div className="premium-scene-chip chip-bottom"><DotaGlyph kind="eye" size={17} /> СПОСТЕРЕЖЕННЯ</div>
-        </div>
-        <div className="premium-hero-corner" aria-hidden="true">DG / 01</div>
-      </section>
+  useEffect(() => {
+    if (!host.current) return
+    try {
+      api.current = createRealmWorld(host.current, modes, setActiveId, onNavigate, () => setSecret(value => !value))
+    } catch (error) {
+      console.error('Не вдалося створити 3D-сцену DotaGuess:', error)
+      setWebgl(false)
+    }
+    return () => { api.current?.cleanup(); api.current = null }
+  }, [onNavigate])
 
-      <section className="home-section premium-modes" id="modes">
-        <div className="section-title premium-section-title">
-          <div><span className="panel-kicker">ОБИРАЙ СВОЄ ВИПРОБУВАННЯ</span><h2>Режими гри</h2></div>
-          <span className="stats-caption">ЧОТИРИ СПОСОБИ ПЕРЕВІРИТИ СЕБЕ</span>
-        </div>
-        <div className="home-mode-list premium-mode-grid">
-          {modes.map(mode => (
-            <button
-              key={mode.number}
-              className="home-mode-card premium-mode-card active"
-              onClick={() => onNavigate(mode.page)}
-              style={{ '--mode-art': `url("${mode.image}")` } as CSSProperties}
-              aria-label={`${mode.title}. ${mode.description} ${mode.action}`}
-            >
-              <span className="premium-mode-art" aria-hidden="true" />
-              <span className="premium-mode-head">
-                <span className="home-mode-number">{mode.number}</span>
-                <span className="premium-mode-category">{mode.category}</span>
-                <span className="home-mode-icon"><DotaGlyph kind={mode.icon} size={30} framed={false} /></span>
-              </span>
-              <span className="home-mode-text"><b>{mode.title}</b><small>{mode.description}</small></span>
-              <span className="home-mode-action">{mode.action} <DotaGlyph kind="arrow" size={17} framed={false} /></span>
-              <span className="premium-mode-index" aria-hidden="true">{mode.number}</span>
-            </button>
-          ))}
-        </div>
-      </section>
+  useEffect(() => { api.current?.setHover(activeId) }, [activeId])
 
-      <section className="premium-discovery-grid">
-        <button className="premium-discovery-card lore" onClick={() => onNavigate('chronicles')}>
-          <span className="premium-discovery-kicker">ЗА МЕЖАМИ МАТЧУ</span>
-          <span className="premium-discovery-title">Лор героїв</span>
-          <span className="premium-discovery-copy">Відкривай історії, походження та приховані зв'язки персонажів.</span>
-          <span className="premium-discovery-link">ДОСЛІДИТИ <DotaGlyph kind="arrow" size={17} framed={false} /></span>
-          <DotaGlyph kind="sigil" size={116} />
-        </button>
-        <button className="premium-discovery-card comics" onClick={() => onNavigate('comics')}>
-          <span className="premium-discovery-kicker">ІСТОРІЇ ТА ПОДІЇ</span>
-          <span className="premium-discovery-title">Комікси та події</span>
-          <span className="premium-discovery-copy">Знайомся з сюжетами, які розширюють всесвіт Dota.</span>
-          <span className="premium-discovery-link">ПЕРЕГЛЯНУТИ <DotaGlyph kind="arrow" size={17} framed={false} /></span>
-          <DotaGlyph kind="dota" size={104} />
-        </button>
-      </section>
-
-      <section className="home-gallery-promo premium-gallery-promo">
-        <div><span className="panel-kicker">ПОГЛЯД З ІНШОГО БОКУ</span><h2>Галерея 3D-моделей</h2><p>Розглядай героїв з усіх боків, досліджуй моделі та відмічай знайдені дефекти.</p></div>
-        <button onClick={() => onNavigate('gallery')}>Відкрити галерею <DotaGlyph kind="cube" size={18} framed={false} /></button>
-      </section>
-    </div>
-  )
+  return <div className="realm-home">
+    <section className="realm-hero">
+      <div className="realm-atmosphere" aria-hidden="true"><span /><span /><span /></div>
+      <div className="realm-title">
+        <div>
+          <div className="realm-eyebrow"><i /> THE ANCIENTS' KNOWLEDGE TRIALS <i /></div>
+          <h1>{t('Випробуй себе.')}<br /><em>{t('Пізнай світ Dota.')}</em></h1>
+          <p>{t('Шість порталів. Шість шляхів до майстерності. Обери своє випробування та вирушай назустріч таємницям Древніх.')}</p>
+        </div>
+        <span className="realm-title-side"><i /> 06 PORTALS <b>✦</b> ONE REALM</span>
+      </div>
+      <div className="realm-world-wrap">
+        <div className="realm-world" ref={host}>
+          {!webgl && <div className="realm-fallback"><b>✦</b><span>THE KNOWLEDGE REALM</span></div>}
+        </div>
+        <HomeHeroScene />
+        <div className="realm-world-vignette" />
+        <div className="realm-world-hint">{t('НАВЕДИ НА ПОРТАЛ, ЩОБ ОБРАТИ ВИПРОБУВАННЯ')}</div>
+      </div>
+      <div className="realm-selection">
+        <div className="realm-selection-head"><span>{t('ОБЕРИ СВІЙ ШЛЯХ')}</span><small>SELECT A TRIAL · 0{modes.findIndex(mode => mode.id === activeId) + 1}/06</small></div>
+        <div className="realm-portals">{modes.map(mode => <button key={mode.id} className={activeId === mode.id ? 'realm-portal-choice active' : 'realm-portal-choice'} onMouseEnter={() => setActiveId(mode.id)} onFocus={() => setActiveId(mode.id)} onClick={() => onNavigate(mode.page)} style={{ '--portal-color': `#${mode.color.toString(16).padStart(6, '0')}` } as CSSProperties}>
+          <span className="realm-choice-number">{mode.number}</span><span className="realm-choice-symbol">{mode.id === 'items' ? <SecretShopSigil /> : mode.symbol}</span><span className="realm-choice-copy"><b>{t(mode.title)}</b><small>{mode.subtitle}</small></span><span className="realm-choice-state">{activeId === mode.id ? t('ОБРАНО') : t('УВІЙТИ')}</span>
+        </button>)}</div>
+        <div className="realm-active-trial"><span className="realm-active-index">TRIAL / {active.number}</span><div className="realm-active-copy"><small>{t(active.subtitle)}</small><h2>{t(active.title)}</h2><p>{t(active.description)}</p></div><button className="realm-enter" onClick={() => onNavigate(active.page)}>{t(active.action)}<b>→</b></button></div>
+      </div>
+      <div className="realm-bottom-mark">MOVE THROUGH THE PORTALS <i /> DISCOVER · LEARN · MASTER</div>
+    </section>
+    <section className="realm-archives" id="realm-archives">
+      <div className="realm-archives-head"><div><small>BEYOND THE TRIALS</small><h2>{t('За межами')} <em>{t('випробувань')}</em></h2><p>{t('Історії, образи та приховані світи, що доповнюють подорож крізь DotaGuess.')}</p></div><span>02 / THE ARCHIVES</span></div>
+      <div className="realm-archive-grid">
+        <button className="realm-archive-card gallery" onClick={() => onNavigate('gallery')}><span /><div><small>HERO EXHIBITION</small><b>{t('3D-галерея')}</b><i>{t('Дослідити героїв →')}</i></div></button>
+        <button className="realm-secret-card" onClick={() => setSecret(value => !value)}><b>✧</b><small>THE HIDDEN CHAMBER</small><strong>{t(secret ? 'Таємницю відкрито' : 'Тут приховано дещо особливе')}</strong><p>{t(secret ? 'Ти знайшов приховану залу. Досліджуй світ уважно — не всі секрети лежать на поверхні.' : 'Знайди кристал у центрі острова та відкрий приховану таємницю.')}</p><i>{secret ? 'SECRET DISCOVERED ✦' : 'REVEAL SECRET →'}</i></button>
+      </div>
+    </section>
+    <footer className="realm-footer"><b>DOTA<span>GUESS</span></b><small>{t('Фанатський проєкт. Не пов’язаний з Valve.')}</small><small>GG WP</small></footer>
+  </div>
 }

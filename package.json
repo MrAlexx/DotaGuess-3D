@@ -1,32 +1,33 @@
 {
-  "name": "dotaguess",
-  "private": true,
-  "version": "0.1.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc -b --pretty",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "qa": "node scripts/qa.mjs"
-  },
-  "dependencies": {
-    "dota-loadout": "^0.1.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "three": "^0.187.0"
-  },
-  "devDependencies": {
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "@types/three": "^0.187.0",
-    "@vitejs/plugin-react": "^6.3.1",
-    "jsdom": "^31.3.0",
-    "playwright-core": "^1.58.2",
-    "typescript": "~5.9.3",
-    "vite": "^8.4.2",
-    "vitest": "^5.1.2"
-  }
+    "name": "dotaguess-3",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "preview": "vite preview",
+        "typecheck": "tsc -b --pretty",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "qa": "node scripts/qa.mjs",
+        "qa:persistence": "node scripts/persistence-qa.mjs"
+    },
+    "dependencies": {
+        "dota-loadout": "^0.1.0",
+        "react": "^19.2.0",
+        "react-dom": "^19.2.0",
+        "three": "^0.187.0"
+    },
+    "devDependencies": {
+        "@types/react": "^19.2.0",
+        "@types/react-dom": "^19.2.0",
+        "@types/three": "^0.187.0",
+        "@vitejs/plugin-react": "^6.3.1",
+        "jsdom": "^31.3.0",
+        "playwright-core": "^1.58.2",
+        "typescript": "~5.9.3",
+        "vite": "^8.4.2",
+        "vitest": "^5.1.2"
+    }
 }

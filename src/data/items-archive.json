@@ -1,0 +1,17 @@
+﻿{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-14T22:56:43.5510365Z",
+    "items":  [
+                  {
+                      "id":  196,
+                      "name":  "diffusal_blade_2",
+                      "displayName":  "Diffusal Blade",
+                      "localizedName":  "Diffusal Blade",
+                      "image":  "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/diffusal_blade_2.png",
+                      "category":  "artifact",
+                      "neutralTier":  0,
+                      "status":  "archived",
+                      "archivedAt":  "2026-12-14T22:56:43.4625255Z"
+                  }
+              ]
+}
