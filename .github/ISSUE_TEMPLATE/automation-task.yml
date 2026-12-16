@@ -1,0 +1,78 @@
+name: DotaGuess automation task
+description: Create a scoped, traceable development or QA task
+title: "[Task]: "
+labels:
+  - automation-task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tasks are free-only. Do not include secrets. No direct pushes to main, destructive resets, unapproved installs, or paid services.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome should this task deliver?
+      placeholder: One clear outcome
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: List the files, features, or areas allowed to change.
+    validations:
+      required: true
+  - type: textarea
+    id: exclusions
+    attributes:
+      label: Exclusions
+      description: What must not be changed? Include adjacent features that are out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Concrete, verifiable conditions for completion.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and references
+      description: Relevant docs, screenshots, issue links, and prior decisions. Never paste credentials.
+    validations:
+      required: false
+  - type: dropdown
+    id: approval
+    attributes:
+      label: Approval gate
+      options:
+        - No additional approval
+        - User approval before changes
+        - User approval before merge
+        - User approval before publish
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options:
+        - Low — isolated docs or tests
+        - Medium — contained application change
+        - High — data, auth, deployment, dependencies, or broad refactor
+    validations:
+      required: true
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Policy confirmation
+      options:
+        - label: This task can be completed without paid services, paid APIs, or local LLMs.
+          required: true
+        - label: This task does not require unapproved installations or new account connections.
+          required: true
+        - label: I have listed the important exclusions and acceptance criteria.
+          required: true
