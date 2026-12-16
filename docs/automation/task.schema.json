@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/MrAlexx/DotaGuess-3D/blob/main/docs/automation/task.schema.json",
+  "title": "DotaGuess Automation Task",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task_id",
+    "created_at",
+    "requested_by",
+    "repository",
+    "base_sha",
+    "scope",
+    "exclusions",
+    "context_refs",
+    "acceptance_criteria",
+    "executor_id",
+    "status",
+    "dependencies",
+    "budget",
+    "approval_gate",
+    "changed_files",
+    "resulting_sha",
+    "test_evidence",
+    "review_result",
+    "blockers",
+    "handoff"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "requested_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repository": {
+      "const": "MrAlexx/DotaGuess-3D"
+    },
+    "base_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "context_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "executor_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "ready",
+        "claimed",
+        "running",
+        "review",
+        "completed",
+        "blocked",
+        "failed",
+        "canceled"
+      ]
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "budget": {
+      "type": "object",
+      "required": [
+        "paid_services_allowed",
+        "local_llm_allowed",
+        "max_parallel_executors"
+      ],
+      "properties": {
+        "paid_services_allowed": {
+          "const": false
+        },
+        "local_llm_allowed": {
+          "const": false
+        },
+        "max_parallel_executors": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        }
+      },
+      "additionalProperties": false
+    },
+    "approval_gate": {
+      "enum": [
+        "none",
+        "user_before_changes",
+        "user_before_merge",
+        "user_before_publish"
+      ]
+    },
+    "changed_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resulting_sha": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "test_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "status",
+          "details"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "passed",
+              "failed",
+              "not_run",
+              "blocked"
+            ]
+          },
+          "details": {
+            "type": "string"
+          },
+          "run_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "review_result": {
+      "enum": [
+        "pending",
+        "approved",
+        "changes_requested",
+        "not_available"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "handoff": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
