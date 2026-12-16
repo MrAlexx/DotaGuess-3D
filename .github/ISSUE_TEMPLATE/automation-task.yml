@@ -1,8 +1,6 @@
 name: DotaGuess automation task
 description: Create a scoped, traceable development or QA task
 title: "[Task]: "
-labels:
-  - automation-task
 body:
   - type: markdown
     attributes:
