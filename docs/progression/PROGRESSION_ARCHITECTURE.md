@@ -8,7 +8,7 @@ Give every player one persistent progression identity across DotaGuess modes, st
 
 ## Boundaries
 In scope: shared XP and derived levels; idempotent reward grants; local versioned persistence; non-destructive Hero Lore migration; future adapters for Classic, Quotes, Abilities, Loading Screens, and Hero Lore; future achievements, statistics, collections, and profile.
-Out of scope for the first block: accounts/authentication/server sync; profile UI; achievements catalogue; mode UI; map/3D/assets/styles; deploy, commit, push, dependency installation.
+Out of scope for the first block: accounts/authentication/server sync; profile UI; achievements catalogue; mode UI; visual assets/styles; deploy, commit, push, dependency installation.
 
 ## Architecture decisions
 1. Progression is a domain module, not component-owned state. Components report verified gameplay outcomes; they do not calculate or persist XP.
@@ -53,4 +53,4 @@ On first central-record creation, import positive old XP as reward ID migration:
 4. Cross-mode statistics and history.
 5. Profile data API and design-direction integration contract.
 6. Account/sync provider only when required.
-Each block requires focused tests, full suite, typecheck, and build where relevant. Do not modify unrelated designer or map work.
+Each block requires focused tests, full suite, typecheck, and build where relevant. Do not modify unrelated designer-owned work.

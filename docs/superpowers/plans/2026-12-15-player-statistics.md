@@ -13,11 +13,10 @@ Create a local-first, shared statistics data layer for the four daily modes. No 
 - [x] TypeScript typecheck passed.
 
 ## Outstanding environment checks
-- [ ] Production build remains blocked before bundling by the pre-existing missing path `public/community-map-test` (Vite `ENOENT`). Map path was not changed.
 - [ ] Browser persistence QA script passed reload checks for Classic, Quotes, Abilities, and Loading Screens, then timed out waiting for its final browser condition (15 seconds). This is incomplete, not a pass.
 
 ## Safety / scope
-No profile UI, map, assets, visual styling, deployment, commit, or push changes were made in this block. Existing unrelated working-tree changes remain untouched.
+No profile UI, assets, visual styling, deployment, commit, or push changes were made in this block. Existing unrelated working-tree changes remain untouched.
 
 ## Next technical block
 Achievement engine: stable achievement IDs, criteria evaluators over progression/statistics read models, one-time XP reward claims, and tests. Profile UI remains owned by the design workflow.
