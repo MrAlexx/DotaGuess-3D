@@ -31,7 +31,7 @@ export function applyWarTableSettings(host) {
     const el = selector ? host.querySelector(selector) : null;
     if (!el || !value || typeof value !== 'object') return;
     const d = value;
-    el.style.translate = (Number(d.x) || 0) + 'px ' + (Number(d.y) || 0) + 'px';
+    el.style.translate = ((Number(d.x) || 0) / 16.48) + 'cqw ' + ((Number(d.y) || 0) / 16.48) + 'cqw';
     el.style.scale = String(Number.isFinite(Number(d.s)) ? d.s : 1);
     el.style.rotate = (Number(d.r) || 0) + 'deg';
     if (d.o !== undefined) el.style.opacity = String(d.o);
@@ -62,8 +62,8 @@ export function applyWarTableSettings(host) {
     const img = el.querySelector('img');
     el.style.left = Number(d.left) + '%';
     el.style.top = Number(d.top) + '%';
-    el.style.width = Number(d.width) + 'px';
-    el.style.height = Number(d.height) ? Number(d.height) + 'px' : 'auto';
+    el.style.width = (Number(d.width) / 16.48) + 'cqw';
+    el.style.height = Number(d.height) ? (Number(d.height) / 16.48) + 'cqw' : 'auto';
     el.style.zIndex = d.z ? String(d.z) : '';
     el.style.opacity = String(d.opacity);
     el.style.pointerEvents = d.enabled ? 'auto' : 'none';
@@ -77,8 +77,8 @@ export function applyWarTableSettings(host) {
       const lift = hover ? Number(d.hoverLift ?? 20) : 0;
       const scale = Number(d.scale ?? 1) * (hover ? Number(d.hoverScale ?? 1.16) : 1);
       el.style.transformOrigin = d.origin || 'center bottom';
-      el.style.transform = 'translate(-50%, calc(-50% - ' + lift + 'px)) perspective(' +
-        Number(d.perspective ?? 720) + 'px) rotateX(' + Number(d.tiltX ?? 0) +
+      el.style.transform = 'translate(-50%, calc(-50% - ' + (lift / 16.48) + 'cqw)) perspective(' +
+        (Number(d.perspective ?? 720) / 16.48) + 'cqw) rotateX(' + Number(d.tiltX ?? 0) +
         'deg) rotateY(' + Number(d.tiltY ?? 0) + 'deg) rotateZ(' + Number(d.rotate ?? 0) +
         'deg) scale(' + scale + ')';
       const brightness = hover ? Number(d.hoverBrightness ?? 1.09) : Number(d.brightness ?? 1);

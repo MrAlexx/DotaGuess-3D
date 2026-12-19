@@ -1,6 +1,6 @@
 /* Full-bleed homepage: align the scene exactly beneath the real global header. */
-.wt-scene-frame{position:relative;width:100vw;height:calc(100svh - 94px);min-height:540px;margin-left:calc(50% - 50vw);overflow:hidden;background:#090c11}
-#wt-scene-host{height:100%;min-height:540px}
+.wt-scene-frame{position:relative;width:100vw;height:auto;aspect-ratio:2.35 / 1;min-height:0;margin-left:calc(50% - 50vw);overflow:hidden;background:#090c11}
+#wt-scene-host{height:100%;min-height:0;container-type:inline-size}
 @media(max-width:760px){.wt-scene-frame{height:calc(100svh - 94px);min-height:540px}}
 @media(max-width:650px){.wt-scene-frame{height:calc(100svh - 62px);min-height:540px}}
 

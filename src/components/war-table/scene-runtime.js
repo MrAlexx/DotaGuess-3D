@@ -187,11 +187,11 @@ if (typeof onNavigate === 'function') { onNavigate(String(sec.id).padStart(2, '0
         pointerSmooth.y += (targetY - pointerSmooth.y) * 0.08;
 
         const z = currentPreset.scale;
-        skyLayer.style.transform = `translate3d(${-pointerSmooth.x * 8}px, ${-pointerSmooth.y * 5}px, 0) scale(${z})`;
-        midLayer.style.transform = `translate3d(${-pointerSmooth.x * 17}px, ${-pointerSmooth.y * 11}px, 0) scale(${z})`;
-        aegisLayer.style.transform = `translate3d(${-pointerSmooth.x * 25}px, ${-pointerSmooth.y * 16}px, 0) scale(${z})`;
-        tableLayer.style.transform = `translate3d(${-pointerSmooth.x * 38}px, ${-pointerSmooth.y * 22}px, 0) scale(${z})`;
-        cardsArc.style.transform = `translate3d(${-pointerSmooth.x * 46}px, ${-pointerSmooth.y * 26}px, 0) scale(${z})`;
+        skyLayer.style.transform = `translate3d(${-pointerSmooth.x * 8 / 16.48}cqw, ${-pointerSmooth.y * 5 / 16.48}cqw, 0) scale(${z})`;
+        midLayer.style.transform = `translate3d(${-pointerSmooth.x * 17 / 16.48}cqw, ${-pointerSmooth.y * 11 / 16.48}cqw, 0) scale(${z})`;
+        aegisLayer.style.transform = `translate3d(${-pointerSmooth.x * 25 / 16.48}cqw, ${-pointerSmooth.y * 16 / 16.48}cqw, 0) scale(${z})`;
+        tableLayer.style.transform = `translate3d(${-pointerSmooth.x * 38 / 16.48}cqw, ${-pointerSmooth.y * 22 / 16.48}cqw, 0) scale(${z})`;
+        cardsArc.style.transform = `translate3d(${-pointerSmooth.x * 46 / 16.48}cqw, ${-pointerSmooth.y * 26 / 16.48}cqw, 0) scale(${z})`;
 
         fxCtx.clearRect(0, 0, w, h);
 
