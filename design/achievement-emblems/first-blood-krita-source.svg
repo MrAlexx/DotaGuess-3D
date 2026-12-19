@@ -1,0 +1,53 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#5b1018"/><stop offset=".62" stop-color="#26090f"/><stop offset="1" stop-color="#090b10"/></radialGradient>
+ <linearGradient id="gold" x2=".9" y2="1"><stop stop-color="#fff0b1"/><stop offset=".18" stop-color="#c99a4d"/><stop offset=".42" stop-color="#57351b"/><stop offset=".62" stop-color="#e2b96d"/><stop offset=".82" stop-color="#6c431f"/><stop offset="1" stop-color="#211a17"/></linearGradient>
+ <linearGradient id="steel" x2="1" y2=".2"><stop stop-color="#111820"/><stop offset=".18" stop-color="#82909a"/><stop offset=".34" stop-color="#202a33"/><stop offset=".53" stop-color="#f2e5c7"/><stop offset=".7" stop-color="#687783"/><stop offset="1" stop-color="#10161d"/></linearGradient>
+ <linearGradient id="blood" x2=".7" y2="1"><stop stop-color="#ffb08b"/><stop offset=".18" stop-color="#d9433b"/><stop offset=".55" stop-color="#8e1025"/><stop offset="1" stop-color="#330912"/></linearGradient>
+ <radialGradient id="ruby"><stop stop-color="#fff0d1"/><stop offset=".22" stop-color="#ff6b62"/><stop offset=".58" stop-color="#b50e31"/><stop offset="1" stop-color="#360b18"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="9"/><feColorMatrix values=".5 0 0 0 .2 .5 0 0 0 .12 .5 0 0 0 .08 0 0 0 .22 0"/><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+ <pattern id="etch" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M4 28L13 19M18 31L29 20M8 6L13 2" stroke="#d8b77b" stroke-opacity=".22" stroke-width="1.4"/><circle cx="25" cy="8" r="1.3" fill="#f4d69a" opacity=".25"/></pattern>
+</defs>
+<!-- atmospheric halo -->
+<circle cx="512" cy="500" r="400" fill="#9a1529" opacity=".35" filter="url(#shadow)"/>
+<path d="M512 56 C690 90 866 242 899 432 C929 611 771 843 512 940 C253 843 95 611 125 432 C158 242 334 90 512 56Z" fill="url(#bg)" stroke="#5b1721" stroke-width="8"/>
+<path d="M512 80 C690 112 835 256 864 434 C891 600 742 806 512 899 C282 806 133 600 160 434 C189 256 334 112 512 80Z" fill="none" stroke="url(#gold)" stroke-width="15"/>
+<path d="M512 102 C684 134 813 270 837 437 C860 587 722 778 512 867 C302 778 164 587 187 437 C211 270 340 134 512 102Z" fill="none" stroke="#171b20" stroke-width="22"/>
+<path d="M512 102 C684 134 813 270 837 437 C860 587 722 778 512 867 C302 778 164 587 187 437 C211 270 340 134 512 102Z" fill="url(#etch)" opacity=".85"/>
+<!-- splintered blood wings -->
+<path d="M494 350 C430 282 410 205 351 178 C365 243 324 259 291 321 C330 314 345 354 298 408 C362 391 390 450 449 419Z" fill="url(#blood)" stroke="#f16b58" stroke-width="8"/>
+<path d="M530 350 C594 282 614 205 673 178 C659 243 700 259 733 321 C694 314 679 354 726 408 C662 391 634 450 575 419Z" fill="url(#blood)" stroke="#f16b58" stroke-width="8"/>
+<g fill="none" stroke="#ffb18b" stroke-width="7" stroke-linecap="round" opacity=".8"><path d="M362 344Q401 306 419 254M384 388Q426 359 438 326M662 344Q623 306 605 254M640 388Q598 359 586 326"/></g>
+<!-- central sword shadow and blade -->
+<path d="M512 135 L590 410 L555 682 L512 746 L469 682 L434 410Z" fill="#05090e" stroke="#07090d" stroke-width="20"/>
+<path d="M512 145 L572 409 L544 674 L512 722 L480 674 L452 409Z" fill="url(#steel)" stroke="url(#gold)" stroke-width="8"/>
+<path d="M512 166 L527 409 L512 690 L497 409Z" fill="#f6e9ca" opacity=".62"/>
+<path d="M467 412L492 640M557 412L532 640" stroke="#e4d4b0" stroke-width="5" opacity=".42"/>
+<path d="M528 294 C507 347 544 377 523 429 C506 469 539 497 522 535" fill="none" stroke="#9d102a" stroke-width="14" stroke-linecap="round"/>
+<path d="M492 366L480 429" stroke="#c71e36" stroke-width="12" stroke-linecap="round"/>
+<!-- crossguard -->
+<path d="M378 659 Q442 594 512 654 Q582 594 646 659 L610 716 Q552 682 512 710 Q472 682 414 716Z" fill="url(#steel)" stroke="#0b1016" stroke-width="18"/>
+<path d="M386 656Q451 615 512 667Q573 615 638 656" fill="none" stroke="url(#gold)" stroke-width="13"/>
+<path d="M410 680Q461 655 495 687M614 680Q563 655 529 687" fill="none" stroke="#f0d69b" stroke-width="5" opacity=".8"/>
+<!-- ornate hilt -->
+<path d="M477 666L512 625L547 666L563 828L512 877L461 828Z" fill="url(#gold)" stroke="#17171a" stroke-width="13"/>
+<path d="M489 677L512 650L535 677L545 814L512 847L479 814Z" fill="#171b20" stroke="#e0bd7a" stroke-width="5"/>
+<path d="M512 694L539 735L512 779L485 735Z" fill="url(#ruby)" stroke="#f1d6a0" stroke-width="6"/>
+<path d="M512 783L541 818L512 844L483 818Z" fill="url(#blood)" stroke="#bd8c50" stroke-width="4"/>
+<!-- guard ornaments -->
+<g fill="none" stroke="url(#gold)" stroke-width="7"><path d="M388 664Q421 621 465 649Q435 646 423 677M636 664Q603 621 559 649Q589 646 601 677"/><path d="M392 701L427 690L447 713M632 701L597 690L577 713"/></g>
+<!-- crown-like top crest -->
+<path d="M512 63L540 112L578 92L570 139L512 161L454 139L446 92L484 112Z" fill="url(#gold)" stroke="#11161d" stroke-width="10"/>
+<path d="M512 86L529 119L512 142L495 119Z" fill="url(#ruby)" stroke="#f7dba4" stroke-width="5"/>
+<!-- blood drops and flecks -->
+<g fill="url(#blood)" stroke="#e96b59" stroke-width="4"><path d="M258 475Q232 515 258 532Q284 515 258 475Z"/><path d="M766 475Q740 515 766 532Q792 515 766 475Z"/><path d="M322 278Q301 310 322 324Q343 310 322 278Z"/><path d="M702 278Q681 310 702 324Q723 310 702 278Z"/></g>
+<g fill="#d9b36e"><circle cx="282" cy="391" r="7"/><circle cx="742" cy="391" r="7"/><circle cx="352" cy="572" r="5"/><circle cx="672" cy="572" r="5"/><circle cx="420" cy="222" r="4"/><circle cx="604" cy="222" r="4"/></g>
+<!-- engraved radial sigils -->
+<g fill="none" stroke="#c8a46a" stroke-width="4" opacity=".8"><path d="M237 610L269 578L301 610L269 642Z M787 610L755 578L723 610L755 642Z"/><path d="M269 586V634M245 610H293M755 586V634M731 610H779"/></g>
+<!-- fine rim glints -->
+<path d="M512 82C681 113 818 266 843 435M180 435C205 266 343 113 512 82" fill="none" stroke="#fff0bf" stroke-width="3" opacity=".7"/>
+<path d="M512 902L535 928L512 951L489 928Z" fill="url(#ruby)" stroke="url(#gold)" stroke-width="8"/>
+<!-- material grain overlay -->
+<rect width="1024" height="1024" fill="transparent" filter="url(#grain)" opacity=".25"/>
+</svg>
