@@ -12,3 +12,8 @@ __pycache__/
 *.py[cod]
 
 tools/loading-screen-fullres/
+
+# Local workspace caches and Krita autosave backups
+.work-cache/
+*.kra~
+

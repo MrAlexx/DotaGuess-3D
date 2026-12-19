@@ -1,0 +1,36 @@
+/* Full-bleed homepage: align the scene exactly beneath the real global header. */
+.wt-scene-frame{position:relative;width:100vw;height:calc(100svh - 94px);min-height:540px;margin-left:calc(50% - 50vw);overflow:hidden;background:#090c11}
+#wt-scene-host{height:100%;min-height:540px}
+@media(max-width:760px){.wt-scene-frame{height:calc(100svh - 94px);min-height:540px}}
+@media(max-width:650px){.wt-scene-frame{height:calc(100svh - 62px);min-height:540px}}
+
+
+/* Private scene constructor: enabled only with ?constructor=1. */
+#wt-scene-host #wt-editor-toggle{position:absolute;top:14px;right:16px;z-index:1002;padding:11px 15px;border:1px solid rgba(231,184,93,.55);border-radius:10px;background:linear-gradient(135deg,rgba(31,27,22,.96),rgba(9,12,17,.97));color:#f7d99a;font:700 11px Inter,Arial,sans-serif;letter-spacing:.09em;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.55);backdrop-filter:blur(12px)}
+#wt-scene-host #wt-editor-toggle:hover,#wt-scene-host #wt-editor-toggle[aria-expanded=true]{border-color:#f5c36b;background:rgba(74,51,25,.96);color:#fff0c8}
+#wt-scene-host #wt-editor-panel{position:absolute;top:62px;right:16px;bottom:16px;z-index:1001;width:min(410px,calc(100% - 32px));overflow:auto;padding:18px;border:1px solid rgba(223,177,95,.38);border-radius:14px;background:linear-gradient(160deg,rgba(17,21,28,.98),rgba(7,10,15,.98));color:#e8e2d8;box-shadow:0 24px 70px rgba(0,0,0,.72);backdrop-filter:blur(18px);font:13px Inter,Arial,sans-serif;user-select:text;scrollbar-width:thin;scrollbar-color:#80633b #141820}
+#wt-scene-host #wt-editor-panel[hidden]{display:none}
+#wt-scene-host #wt-editor-panel h2{margin:0 0 8px;color:#f5d69b;font:700 19px Georgia,serif;letter-spacing:.03em}
+#wt-scene-host #wt-editor-panel .wt-ed-sub,#wt-scene-host #wt-editor-panel .wt-ed-note{margin:5px 0 13px;color:#aeb4bd;font-size:11px;line-height:1.5}
+#wt-scene-host #wt-editor-panel .wt-ed-section{padding:13px 0;border-top:1px solid rgba(255,255,255,.1)}
+#wt-scene-host #wt-editor-panel label{display:block;margin:9px 0 5px;color:#d8d1c5;font-size:11px}
+#wt-scene-host #wt-editor-panel select,#wt-scene-host #wt-editor-panel input:not([type=range]):not([type=checkbox]){max-width:100%;padding:7px 9px;border:1px solid rgba(255,255,255,.16);border-radius:7px;background:#171e28;color:#f2eee7}
+#wt-scene-host #wt-editor-panel select{width:100%}
+#wt-scene-host #wt-editor-panel input[type=range]{display:block;width:100%;accent-color:#d6a653;cursor:pointer}
+#wt-scene-host #wt-editor-panel input[type=checkbox]{accent-color:#d6a653}
+#wt-scene-host #wt-editor-panel .wt-ed-value{float:right;color:#efc77d;font-variant-numeric:tabular-nums}
+#wt-scene-host #wt-editor-panel .wt-ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#wt-scene-host #wt-editor-panel .wt-ed-check{display:flex;align-items:center;gap:8px}
+#wt-scene-host #wt-editor-panel .wt-ed-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+#wt-scene-host #wt-editor-panel button{padding:8px 10px;border:1px solid rgba(221,184,119,.3);border-radius:7px;background:#202832;color:#eee2cc;font-size:11px;cursor:pointer}
+#wt-scene-host #wt-editor-panel button:hover{background:#39404a;border-color:#d6a653}
+#wt-scene-host #wt-editor-panel button.primary{background:#765126;border-color:#c89a55;color:#fff1d4}
+#wt-scene-host #wt-editor-panel .wt-card-editor details{margin:8px 0;border:1px solid rgba(255,255,255,.1);border-radius:8px;background:rgba(255,255,255,.025)}
+#wt-scene-host #wt-editor-panel .wt-card-editor summary{padding:10px;color:#f1d39d;cursor:pointer;font-weight:700}
+#wt-scene-host #wt-editor-panel .wt-card-fields{padding:0 10px 10px}
+#wt-scene-host #wt-editor-panel .wt-card-field{position:relative;padding:5px 0;border-top:1px solid rgba(255,255,255,.05)}
+#wt-scene-host #wt-editor-panel .wt-card-field label{margin:3px 0;font-size:10px}
+#wt-scene-host #wt-editor-panel .wt-card-field.check{display:flex;align-items:center;gap:8px}
+#wt-scene-host .wt-ed-selected{outline:2px dashed rgba(255,205,111,.95)!important;outline-offset:3px}
+#wt-scene-host.wt-editor-picking{cursor:crosshair}
+@media(max-width:650px){#wt-scene-host #wt-editor-panel{left:10px;right:10px;top:58px;bottom:10px;width:auto}}

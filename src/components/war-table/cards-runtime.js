@@ -1,0 +1,38 @@
+import { RECOVERED_SCENE_SETTINGS } from './data/scene-settings.js';
+
+export function mountCardSettings(host) {
+  const panel=document.getElementById('wt-editor-panel');
+  if(!host||!panel||host.dataset.cardEditorReady)return;
+  host.dataset.cardEditorReady='1';
+  const cards=[...host.querySelectorAll('.wt-card-item')];
+  if(!cards.length)return;
+  const key='wt-card-editor-v1';
+  const groups=[
+    ['Розміщення на столі',[['left','X — позиція','range',0,100,.1,'%'],['top','Y — позиція','range',0,110,.1,'%'],['width','Ширина','range',40,260,1,'px'],['height','Висота (0 = авто)','range',0,360,1,'px'],['z','Порядок шару','range',0,100,1,'']]],
+    ['Геометрія та нахил',[['rotate','Кут повороту на столі','range',-180,180,1,'°'],['tiltX','Нахил X','range',-80,80,1,'°'],['tiltY','Нахил Y','range',-80,80,1,'°'],['perspective','Перспектива','range',100,2000,10,'px'],['scale','Масштаб','range',.3,2.5,.01,'×'],['origin','Точка обертання','select',['center bottom','center center','center top','left center','right center'],'']]],
+    ['Зображення та вигляд',[['fit','Вписування зображення','select',['contain','cover','fill','none','scale-down'],''],['imageX','Позиція зображення X','range',0,100,1,'%'],['imageY','Позиція зображення Y','range',0,100,1,'%'],['opacity','Прозорість','range',0,1,.01,'%'],['brightness','Яскравість','range',0,2,.01,'×'],['contrast','Контраст','range',0,2,.01,'×'],['saturation','Насиченість','range',0,2,.01,'×'],['blur','Розмиття','range',0,12,.1,'px'],['radius','Заокруглення кутів','range',0,30,1,'px']]],
+    ['Тіні та підсвічування',[['shadowX','Тінь X','range',-40,40,1,'px'],['shadowY','Тінь Y','range',-40,60,1,'px'],['shadowBlur','Розмиття тіні','range',0,60,1,'px'],['shadowAlpha','Насиченість тіні','range',0,1,.01,''],['glow','Світіння при наведенні','range',0,2,.01,'×']]],
+    ['Поведінка при наведенні',[['hoverLift','Підйом картки','range',0,80,1,'px'],['hoverScale','Збільшення картки','range',1,1.6,.01,'×'],['hoverBrightness','Яскравість при наведенні','range',1,2,.01,'×'],['enabled','Доступна для кліку','check']]],
+  ];
+  const defaults=RECOVERED_SCENE_SETTINGS.cards.map((d)=>({...d}));
+  let state=defaults.map((d,i)=>({...d,...(JSON.parse(localStorage.getItem(key)||'null')?.[i]||{})}));
+  let active=0;
+  const wrap=document.createElement('section');wrap.className='wt-ed-section wt-card-editor';
+  wrap.innerHTML='<strong>Конструктор карток — окреме редагування</strong><div class="wt-ed-sub">Кожна картка має власні параметри. Зміни застосовуються одразу та зберігаються автоматично.</div><label>Картка для редагування</label><select id="wt-card-select"></select><div id="wt-card-controls"></div><div class="wt-ed-actions"><button type="button" id="wt-card-reset">Скинути цю картку</button><button type="button" id="wt-card-export">Експорт карток JSON</button><button type="button" id="wt-card-import">Імпорт карток JSON</button></div><input type="file" id="wt-card-file" accept="application/json" hidden><div class="wt-ed-note" id="wt-card-status">Параметри кожної картки зберігаються окремо.</div>';
+  const anchor=panel.querySelector('.wt-ed-section');
+  anchor?.after(wrap);
+  const sel=wrap.querySelector('#wt-card-select'),box=wrap.querySelector('#wt-card-controls');
+  cards.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent='Картка '+(i+1)+' — '+(c.getAttribute('aria-label')||'Розділ');sel.append(o)});
+  const fmt=(v,unit)=>unit==='%'?Math.round(v*100)+'%':String(v)+unit;
+  function transform(i,hover=false){const d=state[i];const el=cards[i];el.style.transformOrigin=d.origin;el.style.transform='translate(-50%, calc(-50% - '+(hover?d.hoverLift:0)+'px)) perspective('+d.perspective+'px) rotateX('+d.tiltX+'deg) rotateY('+d.tiltY+'deg) rotateZ('+d.rotate+'deg) scale('+(d.scale*(hover?d.hoverScale:1))+')';el.style.filter='brightness('+(hover?d.hoverBrightness:d.brightness)+') contrast('+d.contrast+') saturate('+d.saturation+') blur('+d.blur+'px) drop-shadow('+d.shadowX+'px '+d.shadowY+'px '+d.shadowBlur+'px rgba(0,0,0,'+d.shadowAlpha+'))'+(hover?' drop-shadow(0 0 '+(18*d.glow)+'px rgba(255,198,86,'+(.45*d.glow)+'))':'');}
+  function apply(i){const d=state[i],el=cards[i],img=el.querySelector('img');el.style.left=d.left+'%';el.style.top=d.top+'%';el.style.width=d.width+'px';el.style.height=d.height?d.height+'px':'auto';el.style.zIndex=d.z?d.z:'';el.style.opacity=d.opacity;el.style.pointerEvents=d.enabled?'auto':'none';el.style.setProperty('--wt-card-active','1');img.style.objectFit=d.fit;img.style.objectPosition=d.imageX+'% '+d.imageY+'%';img.style.borderRadius=d.radius+'px';transform(i,false);}
+  function persist(){localStorage.setItem(key,JSON.stringify(state));wrap.querySelector('#wt-card-status').textContent='Збережено автоматично · '+new Date().toLocaleTimeString('uk-UA');}
+  function build(){box.innerHTML='';groups.forEach(([title,fields],gi)=>{const det=document.createElement('details');det.open=gi===0;det.innerHTML='<summary>'+title+'</summary><div class="wt-card-fields"></div>';const area=det.querySelector('.wt-card-fields');fields.forEach(([id,label,type,...args])=>{const row=document.createElement('div');row.className='wt-card-field';const lab=document.createElement('label');lab.textContent=label;const val=state[active][id];let input;if(type==='select'){input=document.createElement('select');args[0].forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;input.append(o)});input.value=val;}else if(type==='check'){input=document.createElement('input');input.type='checkbox';input.checked=!!val;}else{input=document.createElement('input');input.type='range';[input.min,input.max,input.step]=args;input.value=val;}const output=document.createElement('span');output.className='wt-ed-value';output.textContent=type==='check'?(val?'Так':'Ні'):type==='select'?val:fmt(val,args.at(-1));if(type==='check')row.classList.add('check');else row.append(output);row.append(lab,input);input.addEventListener('input',()=>{const v=type==='check'?input.checked:type==='select'?input.value:Number(input.value);state[active][id]=v;output.textContent=type==='check'?(v?'Так':'Ні'):type==='select'?v:fmt(v,args.at(-1));apply(active);persist()});area.append(row)});box.append(det)})}
+  sel.addEventListener('change',()=>{active=Number(sel.value);build()});
+  cards.forEach((el,i)=>{el.addEventListener('mouseenter',()=>transform(i,true));el.addEventListener('mouseleave',()=>transform(i,false));apply(i)});
+  wrap.querySelector('#wt-card-reset').addEventListener('click',()=>{state[active]={...defaults[active]};apply(active);build();persist()});
+  wrap.querySelector('#wt-card-export').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='dotaguess-cards-config.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+  wrap.querySelector('#wt-card-import').addEventListener('click',()=>wrap.querySelector('#wt-card-file').click());
+  wrap.querySelector('#wt-card-file').addEventListener('change',async e=>{try{const v=JSON.parse(await e.target.files[0].text());if(!Array.isArray(v)||v.length!==cards.length)throw Error();state=v.map((d,i)=>({...defaults[i],...d}));cards.forEach((_,i)=>apply(i));build();persist();}catch{wrap.querySelector('#wt-card-status').textContent='Помилка: JSON має містити налаштування всіх карток.'}e.target.value=''});
+  build();
+}

@@ -1,7 +1,7 @@
 # Achievement System — Architecture
 
 ## Scope
-The engine is data-only. It does not render profile UI, alter visual assets, touch the 3D map, or deploy. It consumes the existing statistics event ledger and Lore completion claims.
+The engine is data-only. It does not render profile UI, alter visual assets, or deploy. It consumes the existing statistics event ledger and Lore completion claims.
 
 ## Stable contracts
 - Storage: `dotaguess.achievements.v1`, schema version 1.

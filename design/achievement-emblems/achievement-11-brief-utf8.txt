@@ -1,0 +1,45 @@
+{
+  "achievementId": "seven-active-days",
+  "name": "Звичка перемагати",
+  "description": "Грай у сім різних днів за UTC.",
+  "category": "consistency",
+  "rarity": "uncommon",
+  "metric": "activeDays",
+  "target": 7,
+  "hidden": false,
+  "visualBrief": {
+    "theme": "артефакт часу, ритуалу або витривалості",
+    "focalObject": "Сонячний календар",
+    "objectTreatment": "астролябія, кільце календаря, золоті мітки та патинована латунь",
+    "materials": "бронза, емаль і декоративні вставки",
+    "palette": [
+      "#a66b35",
+      "#d6a24e",
+      "#385d70"
+    ],
+    "progressMotif": "кілька зарубок або сегментів: 7",
+    "secondaryMotif": "кільця часу, ланки, повторювані мітки",
+    "silhouette": "великий центральний предмет, виразний асиметричний силует; не пласка кругла плашка",
+    "composition": "три глибини: передній артефакт, середній рельєфний ореол, задні уламки й контрольовані частинки",
+    "lighting": "теплий верхньо-лівий ключ, холодний контровий, локальне світіння ядра",
+    "surface": "мальована PBR-подібна фактура: подряпини, сколи, мікрорельєф, патина, відбиті відблиски",
+    "uniqueness": "форма предмета, напрямок силуету й вторинний символ мають бути індивідуальними; не змінювати лише колір шаблону",
+    "approvedStyleDirection": "Render as a standalone premium fantasy object/creature asset matching samples-10-krita: semi-realistic high-detail 3D/painterly finish, sculpted material surfaces, believable metal/stone/leather/crystal, directional highlights, restrained magical glow, strong readable silhouette, isolated against a clean opaque dark-fantasy background. The focal subject must directly express this achievement; do not use a generic medal, shield, trophy frame or flat icon.",
+    "uniquenessRule": "Do not reuse another achievement image or merely recolor it. For tiered achievements, evolve the physical design and silhouette while preserving the shared theme; each tier must remain visually distinct at 96px.",
+    "KritaLayerPlan": [
+      "opaque dark-fantasy background",
+      "focal artwork",
+      "material highlights and edge reflections",
+      "surface wear and engraved detail",
+      "secondary fragments or magic accents",
+      "final contrast and edge cleanup"
+    ]
+  },
+  "export": {
+    "size": 512,
+    "format": "PNG RGBA",
+    "background": "transparent",
+    "safeMargin": 24,
+    "webDerivative": 256
+  }
+}
