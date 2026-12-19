@@ -1,4 +1,4 @@
-import { chromium } from 'playwright-core'
+﻿import { chromium } from 'playwright-core'
 import { mkdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import heroData from '../src/data/heroes.json' with { type: 'json' }
@@ -55,7 +55,7 @@ try {
 
   // Route smoke tests: every supported route must mount its own page root without JS exceptions.
   const routes = [
-    ['/', '.realm-home'],
+    ['/', '.home-reset'],
     ['/classic', '#hero-search'],
     ['/quotes', '#quote-hero-search'],
     ['/abilities', '#ability-hero-search'],
@@ -292,3 +292,4 @@ try {
 } finally {
   await browser.close()
 }
+

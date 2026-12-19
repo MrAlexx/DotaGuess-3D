@@ -1,4 +1,4 @@
-/* Dota HUD inspired Immersive Premium layer */
+﻿/* Dota HUD inspired Immersive Premium layer */
 :root{
   --bg:#07090c;--panel:#101318;--panel2:#151920;--line:rgba(190,164,122,.22);
   --muted:#96969a;--gold:#c5a16b;--red:#a84338;--green:#4e9b77;--amber:#bd914e;
@@ -921,7 +921,7 @@ p, small, label, th, td, button, input {
   }
 }
 
-/* REAL STONE UI — replace geometric HUD frames with carved, weathered surfaces */
+/* REAL STONE UI вЂ” replace geometric HUD frames with carved, weathered surfaces */
 :root{
   --rock-base:#171817;
   --rock-mid:#24231f;
@@ -946,7 +946,7 @@ p, small, label, th, td, button, input {
   box-shadow:inset 0 1px 0 rgba(224,204,165,.12),inset 0 -12px 24px rgba(0,0,0,.34),0 18px 42px rgba(0,0,0,.55)!important;
   position:relative;
 }
-/* Irregular chipped silhouettes — no rectangular outlines */
+/* Irregular chipped silhouettes вЂ” no rectangular outlines */
 .game-panel,.how-to,.level-win-card,.loading-screen-game,.loading-screen-history,.loading-screen-reveal{
   clip-path:polygon(2.1% 0,97.1% 1.1%,98.4% 3.8%,100% 7.4%,99.2% 91.8%,96.9% 98.7%,91.8% 100%,5.3% 98.9%,1.3% 95.8%,0 9.2%);
 }
@@ -1588,7 +1588,7 @@ html,body{background:#08090b!important}
 .ambient-background{background-image:linear-gradient(180deg,#08090b66 0%,#08090b3d 38%,#08090b77 100%),url('/assets/loading-screens-full/dota_keyart_disruptor_loadingscreen/full.webp')!important;background-blend-mode:normal,normal!important}
 .ambient-background:before{background:linear-gradient(180deg,#08090b40 0%,#08090b22 36%,#08090b70 100%),linear-gradient(90deg,#08090b66,transparent 30%,transparent 70%,#08090b66)!important}
 
-/* HIGH-IMPACT VICTORY CELEBRATION — stronger light, larger bursts, sustained while the result is open */
+/* HIGH-IMPACT VICTORY CELEBRATION вЂ” stronger light, larger bursts, sustained while the result is open */
 .unified-victory-overlay{
   background:
     radial-gradient(ellipse at 50% 44%,rgba(255,190,91,.28),transparent 48%),
@@ -1749,9 +1749,6 @@ html,body{background:#08090b!important}
 .ability-suggestions::-webkit-scrollbar-thumb,[class*="suggestions"][role="listbox"]::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#c5a16b,#735333);border:2px solid #111719;border-radius:8px}
 .ability-suggestions button,[class*="suggestions"][role="listbox"] button{min-height:48px}
 .game-panel:has(.ability-search),.game-panel:has([role="listbox"]){overflow:visible!important;clip-path:none!important}
-.realm-choice-symbol svg{display:block;width:29px;height:29px;overflow:visible;filter:drop-shadow(0 0 7px #c89b5680)}
-@media(max-width:900px){.realm-portals{grid-template-columns:repeat(6,minmax(124px,1fr))!important}}
-@media(max-width:700px){.realm-portals{grid-template-columns:repeat(6,148px)!important}}
 
 /* Loading-screen autocomplete used to inherit the art-frame clipping mask. */
 .loading-screen-suggestions[role="listbox"]{clip-path:none!important;max-height:min(38vh,240px)!important;overflow-y:auto!important}

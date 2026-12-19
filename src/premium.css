@@ -1,4 +1,4 @@
-/* DotaGuess Immersive Premium layer — 2026-12 */
+﻿/* DotaGuess Immersive Premium layer вЂ” 2026-12 */
 :root {
   --dg-ink: #080b0e;
   --dg-panel: #11171b;
@@ -60,7 +60,6 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible { 
 .premium-hero-facts div { display:grid; gap:4px; }
 .premium-hero-facts b { color:#e3c795; font:24px Georgia,serif; }
 .premium-hero-facts span { color:#837d73; font-size:8px; font-weight:700; letter-spacing:.14em; }
-.home-hero-scene { position:relative; isolation:isolate; min-height:390px; display:grid; place-items:center; overflow:hidden; margin:-22px -22px -22px 0; }
 .premium-scene-art { position:absolute; inset:8% 4% 7% 8%; overflow:hidden; clip-path:polygon(13% 0,88% 2%,100% 16%,95% 86%,81% 100%,8% 95%,0 75%,4% 13%); border:1px solid rgba(210,176,120,.42); box-shadow:0 22px 60px #0009; }
 .premium-scene-art::before { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,#11171b 0%,rgba(13,17,20,.35) 30%,rgba(9,12,15,.05) 70%,rgba(9,12,15,.55)),linear-gradient(0deg,rgba(7,10,13,.7),transparent 40%,rgba(7,10,13,.12)); }
 .premium-scene-art img { width:100%; height:100%; display:block; object-fit:cover; object-position:center; filter:saturate(.82) contrast(1.08); opacity:.86; transform:scale(1.04); animation:dg-art-drift 18s ease-in-out infinite alternate; }
@@ -195,14 +194,12 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible { 
 .hero-lore-options button.incorrect { box-shadow:inset 0 0 0 2px rgba(189,117,107,.75),0 0 26px rgba(189,117,107,.13)!important; }
 @media(max-width:900px) {
   .premium-hero { grid-template-columns:1fr minmax(260px,.8fr); padding:36px 32px; }
-  .home-hero-scene { min-height:320px; }
   .premium-mode-card { min-height:245px; }
 }
 @media(max-width:700px) {
   .dota-topnav { padding:0 16px; }
   .site-main { padding:0 16px; }
   .premium-hero { grid-template-columns:1fr; padding:30px 24px; }
-  .home-hero-scene { min-height:245px; margin:12px 0 -12px; }
   .premium-hero-facts { gap:18px; }
   .premium-mode-grid,.premium-discovery-grid { grid-template-columns:1fr; }
   .premium-mode-card { min-height:225px; }
@@ -225,7 +222,6 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible { 
   min-height:500px;
 }
 .premium-hero-copy { position:relative; z-index:5; max-width:610px; }
-.home-hero-scene { min-height:430px; margin:0 -12px 0 0; width:100%; }
 .premium-scene-art { inset:3% 2% 3% 2%; }
 .premium-scene-art::before { background:linear-gradient(90deg,rgba(10,14,16,.12),transparent 45%,rgba(9,12,15,.12)),linear-gradient(0deg,rgba(7,10,13,.52),transparent 38%,rgba(7,10,13,.08)); }
 .premium-mode-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -235,17 +231,15 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible { 
 .premium-archive-promo:hover { transform:none; border-color:rgba(188,151,98,.3); }
 @media (max-width:1050px) {
   .premium-hero { grid-template-columns:minmax(0,1fr) minmax(320px,.9fr) !important; padding:40px 34px; }
-  .home-hero-scene { min-height:360px; }
   .premium-hero h1 { font-size:clamp(42px,5vw,62px); }
 }
 @media (max-width:760px) {
   .premium-hero { grid-template-columns:1fr !important; }
-  .home-hero-scene { min-height:280px; margin:8px 0 0; }
   .premium-mode-card:nth-child(5) { grid-column:auto; }
 }
 
 
-/* Featured challenge — clear, functional artwork panel */
+/* Featured challenge вЂ” clear, functional artwork panel */
 .premium-hero {
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(390px,.88fr);
@@ -340,7 +334,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible { 
 }
 
 
-/* DotaGuess 3.0 — coherent type system and game-hub landing */
+/* DotaGuess 3.0 вЂ” coherent type system and game-hub landing */
 :root {
   --dg-font-ui: "Segoe UI", Arial, sans-serif;
   --dg-font-display: Georgia, "Times New Roman", serif;
@@ -477,7 +471,7 @@ body, .site-main, .site-main button, .site-main input, .site-main textarea, .sit
   .hub-mode-card,.hub-world-card,.hub-primary,.hub-secondary { transition:none!important; }
 }
 
-/* DotaGuess 3.0 — grand 3D hero stage */
+/* DotaGuess 3.0 вЂ” grand 3D hero stage */
 .hub-page-3d { width:min(100%,1600px); padding-top:20px; }
 .hub-hero-3d { min-height:690px; padding:65px clamp(34px,5vw,76px) 76px; display:grid; grid-template-columns:minmax(420px,.9fr) minmax(480px,1.1fr); align-items:center; gap:0; background:radial-gradient(ellipse at 74% 48%,rgba(101,63,35,.22),transparent 42%),linear-gradient(115deg,#090d11 0%,#111519 55%,#0a0d11 100%); border-color:rgba(211,174,117,.34); }
 .hub-hero-3d::after { content:""; position:absolute; inset:0; z-index:-1; opacity:.22; background-image:linear-gradient(rgba(197,161,109,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(197,161,109,.08) 1px,transparent 1px); background-size:58px 58px; mask-image:linear-gradient(90deg,transparent,black 45%,black); }
